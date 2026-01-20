@@ -1,0 +1,48 @@
+paths:
+  raw:
+    amas_dir: data/raw/amas
+    funds_dir: data/raw/funds
+  preprocessed:
+    amas_dir: data/preprocessed/amas
+    funds_dir: data/preprocessed/funds
+  intermediate:
+    amas_dir: data/intermediate/amas
+    funds_dir: data/intermediate/funds
+  outputs_dir: data/outputs
+  metrics_dir: data/metrics
+  logs_dir: data/logs
+
+amas:
+  languages: ["EN", "FR", "DE"]
+  # if you want to pick only one:
+  # languages: ["EN"]
+
+funds:
+  limit: null            # set e.g. 3 to iterate fast
+  glob: "*.json"         # in data/raw/funds
+  # optionally filter by ISIN prefix:
+  isin_prefix: null      # e.g. "CH" or null
+
+preprocess:
+  normalize_whitespace: true
+  strip_headers_footers: true
+
+markdown:
+  # whatever your pipeline uses (markitdown / pymupdf / custom)
+  page_marker: "--- PAGE {page} / {page_count} ---"
+  chunk_tokens: 800
+  chunk_overlap: 120
+
+retrieval:
+  use_isin_keyword_scan: true
+  top_k_candidates: 40
+  alias_llm_top_k: 12
+
+llm:
+  provider: openai
+  model: "gpt-4o-mini"   # change
+  temperature: 0.0
+
+answering:
+  questions_file: "src/esg_funds_analysis/amas/questions_cleaned.yml"
+  output_format: "json"

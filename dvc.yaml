@@ -1,0 +1,62 @@
+stages:
+  preprocess_amas_questions:
+    cmd: python -m esg_funds_analysis.amas.preprocess_questions
+    deps:
+      - src/esg_funds_analysis/amas
+    params:
+      - paths.preprocessed.amas_dir
+      - answering.questions_file
+    outs:
+      - data/preprocessed/amas
+
+  preprocess_funds_json:
+    cmd: python -m esg_funds_analysis.prospectus.preprocess_funds_json
+    deps:
+      - src/esg_funds_analysis/prospectus
+      - data/raw/funds
+    params:
+      - paths.raw.funds_dir
+      - paths.preprocessed.funds_dir
+      - funds.limit
+      - funds.glob
+      - funds.isin_prefix
+      - preprocess
+    outs:
+      - data/preprocessed/funds
+
+  build_markdown_corpus:
+    cmd: python -m esg_funds_analysis.prospectus.build_markdown_corpus
+    deps:
+      - src/esg_funds_analysis/prospectus
+      - data/raw/amas
+      - data/preprocessed/funds
+    params:
+      - paths.raw.amas_dir
+      - paths.intermediate.amas_dir
+      - paths.intermediate.funds_dir
+      - markdown
+      - amas.languages
+    outs:
+      - data/intermediate/amas
+      - data/intermediate/funds
+
+  answer_questions:
+    cmd: python -m esg_funds_analysis.answer_amas_questions
+    deps:
+      - src/esg_funds_analysis
+      - data/intermediate/amas
+      - data/intermediate/funds
+      - data/preprocessed/amas
+    params:
+      - llm
+      - retrieval
+      - answering
+      - paths.outputs_dir
+      - paths.metrics_dir
+      - paths.logs_dir
+    outs:
+      - data/outputs
+      - data/logs
+    metrics:
+      - data/metrics/metrics.json:
+          cache: false
