@@ -1,6 +1,6 @@
 stages:
   preprocess_amas_questions:
-    cmd: python -m esg_funds_analysis.amas.preprocess_questions
+    cmd: python -m esg_funds_analysis.amas.main
     deps:
       - src/esg_funds_analysis/amas
     params:

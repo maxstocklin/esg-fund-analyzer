@@ -2,15 +2,13 @@ paths:
   raw:
     amas_dir: data/raw/amas
     funds_dir: data/raw/funds
-  preprocessed:
-    amas_dir: data/preprocessed/amas
-    funds_dir: data/preprocessed/funds
   intermediate:
     amas_dir: data/intermediate/amas
     funds_dir: data/intermediate/funds
-  outputs_dir: data/outputs
-  metrics_dir: data/metrics
-  logs_dir: data/logs
+  preprocessed:
+    amas_dir: data/preprocessed/amas
+    funds_dir: data/preprocessed/funds
+  questions_dir: data/questions
 
 amas:
   languages: ["EN", "FR", "DE"]
