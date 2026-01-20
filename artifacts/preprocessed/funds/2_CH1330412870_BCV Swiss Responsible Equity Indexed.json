@@ -1,0 +1,235 @@
+{
+  "doc": {
+    "md_path": "/Users/maximestocklin/Azure Hackathon/starter-solution-3/artifacts/intermediate/funds/fonds_md_pymu_pages/2_CH1330412870_BCV Swiss Responsible Equity Indexed.md",
+    "page_count": 31,
+    "generated_at": "2026-01-20T12:29:34.716178Z"
+  },
+  "product": {
+    "isin": "CH1330412870",
+    "name": "BCV Swiss Responsible Equity Indexed",
+    "aliases": []
+  },
+  "retrieval": {
+    "candidate_chunks": 0,
+    "kept_chunks": 18,
+    "regions": 7
+  },
+  "evidence_regions": [
+    {
+      "region_id": 1,
+      "start_page": 1,
+      "end_page": 2,
+      "sources": [
+        {
+          "chunk_id": "p1-p2",
+          "pages": [
+            1,
+            2
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p2-p2",
+          "pages": [
+            2
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "direct",
+      "text": "**- BCV Swiss Responsible Equity Indexed**\n\n|BCV Swiss Responsible Equity Indexed|A, B, BP, C, CP, D, DP, E, EP, Z, ZP|"
+    },
+    {
+      "region_id": 2,
+      "start_page": 6,
+      "end_page": 11,
+      "sources": [
+        {
+          "chunk_id": "p6-p6",
+          "pages": [
+            6
+          ],
+          "relevance": "direct",
+          "confidence": 0.9
+        },
+        {
+          "chunk_id": "p7-p7",
+          "pages": [
+            7
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p8-p8",
+          "pages": [
+            8
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p9-p9",
+          "pages": [
+            9
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p10-p10",
+          "pages": [
+            10
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p11-p11",
+          "pages": [
+            11
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "direct",
+      "text": "**1.10.3 Compartiment BCV Swiss Responsible Equity Indexed**\nL'objectif du compartiment est d’obtenir, par une gestion passive, une performance équivalente, dividendes réinvestis, à celle de\nson indice de référence, le Swiss Responsible Equity Index TR. Ce dernier mesure la performance des actions suisses en\ntenant compte des critères environnementaux, sociaux et de gouvernance (ESG). Des informations concernant les\ninvestissements ESG figurent sous le chiffre 1.10.5. Le compartiment applique une réplication physique des composants de\nl’indice de référence. Aucune garantie ne peut être donnée quant à la réalisation de l’objectif de placement du compartiment.\na) Le compartiment investit au moins deux tiers de sa fortune en titres de participation et droits-valeurs (actions, bons de\n\njouissance, parts sociales, bons de participation et assimilés) de sociétés qui font partie de l’indice Swiss Responsible\nEquity Index.\nb) Le compartiment peut, en outre, investir au maximum un tiers de sa fortune en:\n\nba) instruments financiers dérivés (y compris les warrants) sur les placements ou indices selon lettre a) ci-dessus;\nbb) avoirs en banque à vue ou à terme.\nc) Par ailleurs, le compartiment peut investir:\n\nca) au maximum 10% de sa fortune en titres de participation et droits-valeurs (actions, bons de jouissance, parts sociales,\n\nbons de participation et assimilés) de sociétés ne satisfaisant pas aux exigences selon lettre a) ci-dessus;\ncb) au maximum 10% de sa fortune en obligations et autres titres ou droits de créance (y compris obligations convertibles,\n\nnotes convertibles et emprunts à option). Les obligations et autres titres ou droits de créance sont détenus de manière\ntemporaire dans le portefeuille suite à une opération sur titres (Corporate Actions).\nd) Le compartiment doit respecter les limites de placement ci-après, qui se réfèrent à sa fortune:\n\n  - avoirs en banque à vue: au maximum 20%;\n\n  - instruments financiers dérivés à des fins d’investissement: au maximum 20% d’exposition.\ne) Le compartiment n’investit pas en parts de placements collectifs de capitaux.\n\n**Compartiment BCV Swiss Responsible Equity Indexed**\nLe compartiment BCV Swiss Responsible Equity Indexed réplique son indice de référence, le Swiss Responsible Equity Index\n(SREI) Total Return (ISIN CH1311566223). Pour répliquer la performance de l’indice de référence, le gestionnaire de fortune\napplique une réplication physique des composants de l’indice.\nLes critères ESG sont pris en compte par le fournisseur de l’indice Swiss Responsible Equity Index (SREI) lors de la sélection\ndes composants de l’indice et de leur pondération dans celui-ci.\nLe profil ESG du compartiment est amélioré, comparé à un indice standard.\n\n**1.10.6 Restrictions de placement des compartiments**\nLa direction du fonds peut, y compris les instruments financiers dérivés et les produits structurés, placer au maximum 20% de la\nfortune des compartiments BCV SPI Indexed, BCV SPI 20 Indexed et BCV Swiss Responsible Equity Indexed, respectivement\nau maximum 10% de la fortune du compartiment BCV Swiss Responsible Bond Indexed, dans des valeurs mobilières d'un\nmême émetteur.\nPour les compartiments BCV SPI Indexed, BCV SPI 20 Indexed et BCV Swiss Responsible Equity Indexed, la limite de 20% est\naugmentée à 35% pour un même émetteur qui domine largement sur un marché réglementé. L’émetteur pouvant dépasser la\nlimite susmentionnée de 20% est exclusivement soit Nestle SA, soit Novartis AG, soit Roche Holding AG.\n\n**Compartiment BCV Swiss Responsible Equity Indexed et BCV Swiss Responsible Bond Indexed**\\nLes titres des sociétés de petite et moyenne capitalisation peuvent être plus volatils et moins liquides que ceux des grandes\\nsociétés, ce qui pourrait avoir un impact négatif sur leur prix.\\nPar ailleurs, la stratégie de durabilité mise en œuvre est dépendante de sources de données externes fournies par des\\nfournisseurs d’indices reconnus. Le gestionnaire de fortune ne contrôle pas les critères de sélection appliqués par le fournisseur\\nde l’indice qu’il a sélectionné, ni n’évalue l’exactitude des notes liées aux critères ESG attribuées aux différents composants\\ndudit indice.\n\n- 0.10% au maximum de la valeur nette d’inventaire lors l’émission et du rachat des parts des compartiments BCV SPI Indexed, BCV SPI 20 Indexed et BCV Swiss Responsible Equity Indexed;\n\n- 0.30% pour BCV SPI Indexed, BCV SPI 20 Indexed, BCV Swiss Responsible Equity Indexed et BCV Swiss Responsible Bond Indexed.\n\n- 0.20% pour BCV SPI Indexed, BCV SPI 20 Indexed, BCV Swiss Responsible Equity Indexed et BCV Swiss Responsible Bond Indexed.\n\n- 0.14% pour BCV SPI Indexed, BCV SPI 20 Indexed et BCV Swiss Responsible Equity Indexed;\n\n- 0.12% pour BCV SPI Indexed, BCV SPI 20 Indexed et BCV Swiss Responsible Equity Indexed;\n\n- 0.12% pour BCV SPI Indexed, BCV SPI 20 Indexed et BCV Swiss Responsible Equity Indexed;\n\n- 0.00% pour BCV SPI Indexed, BCV SPI 20 Indexed, BCV Swiss Responsible Equity Indexed et BCV Swiss Responsible Bond Indexed.\n\n|BCV Swiss Responsible Equity Indexed - A|0.19%|\n|BCV Swiss Responsible Equity Indexed - B|0.12%|\n|BCV Swiss Responsible Equity Indexed - C|0.08%|\n|BCV Swiss Responsible Equity Indexed - Z|0.01%|"
+    },
+    {
+      "region_id": 3,
+      "start_page": 13,
+      "end_page": 13,
+      "sources": [
+        {
+          "chunk_id": "p13-p13",
+          "pages": [
+            13
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "|BCV INDEX FUND|BCV SPI Indexed|BCV SPI 20 Indexed|BCV Swiss<br>Responsible Equity<br>Indexed|BCV Swiss<br>Responsible Bond<br>Indexed|\n|---|---|---|---|---|\n|Numéros de valeur|A 132250568|A 132250633|A 133041286|A 134774445|\n|Numéros de valeur|B 132250569|B 132250634|B 133041287|AR 145305531|\n|Numéros de valeur|BP 132250570|BP 132250635|BP 133041288|B 134774446|\n|Numéros de valeur|C 132250571|C 132250636|C 133041289|BR 145305532|\n|Numéros de valeur|CP 132250572|CP 132250637|CP 133041290|BP 134774447|\n|Numéros de valeur|D 132250573|D 132250638|D 133041291|C 134774448|\n|Numéros de valeur|DP 132250574|DP 132250639|DP 133041292|CR 145305533|\n|Numéros de valeur|E 132250575|E 132250640|E 133041293|CP 134774449|\n|Numéros de valeur|EP 132250576|EP 132250641|EP 133041294|D 134774450|\n|Numéros de valeur|Z 132250577|Z 132250642|Z 133041295|DR 145305534|\n|Numéros de valeur|ZP 132250578|ZP 132250643|ZP 133041296|DP 134774451|\n|Numéros de valeur||||E 134774452|\n|Numéros de valeur||||ER 145305535|\n|Numéros de valeur||||EP 134774453|\n|Numéros de valeur||||Z 134774454|\n|Numéros de valeur||||ZR 145305536|\n|Numéros de valeur||||ZP 134774455|"
+    },
+    {
+      "region_id": 4,
+      "start_page": 15,
+      "end_page": 16,
+      "sources": [
+        {
+          "chunk_id": "p15-p16",
+          "pages": [
+            15,
+            16
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        },
+        {
+          "chunk_id": "p16-p16",
+          "pages": [
+            16
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.9,
+      "relevance": "annex",
+      "text": "| BCV Swiss Responsible Equity Indexed - A | 0.58% |\n| BCV Swiss Responsible Equity Indexed - B | 0.64% |\n| BCV Swiss Responsible Equity Indexed - C | 0.67% |\n| BCV Swiss Responsible Equity Indexed - Z | -2.84% |\n| Performance de l’indice de référence:<br>Swiss Responsible Equity Index TR ||\n| BCV Swiss Responsible Equity Indexed - A | 0.74% |\n| BCV Swiss Responsible Equity Indexed - B | 0.74% |\n| BCV Swiss Responsible Equity Indexed - C | 0.74% |\n| BCV Swiss Responsible Equity Indexed - Z | -2.83% |\n\n- BCV Swiss Responsible Equity Indexed"
+    },
+    {
+      "region_id": 5,
+      "start_page": 18,
+      "end_page": 18,
+      "sources": [
+        {
+          "chunk_id": "p18-p18",
+          "pages": [
+            18
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.9,
+      "relevance": "annex",
+      "text": "|BCV Swiss Responsible Equity Indexed|A, B, BP, C, CP, D, DP, E, EP, Z, ZP|"
+    },
+    {
+      "region_id": 6,
+      "start_page": 22,
+      "end_page": 23,
+      "sources": [
+        {
+          "chunk_id": "p22-p22",
+          "pages": [
+            22
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p23-p23",
+          "pages": [
+            23
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "direct",
+      "text": "4. **Compartiment BCV Swiss Responsible Equity Indexed**\nL’objectif du compartiment est d’obtenir, par une gestion passive, une performance équivalente, dividendes réinvestis, à celle de son indice de référence, le Swiss Responsible Equity Index TR. Ce dernier mesure la performance des actions suisses en tenant compte des critères environnementaux, sociaux et de gouvernance (ESG). Les critères ESG sont pris en compte par le fournisseur de l’indice Swiss Responsible Equity Index (SREI) lors de la sélection des composants de l’indice et de leur pondération dans celui-ci. L’indice Swiss Responsible Equity Index (SREI) mesure l’évolution des actions suisses sur la base d’une évaluation ESG fournie par la société ETHOS SERVICES SA (www.ethosfund.ch). L’indice est constitué des composants du SPI ayant une note ESG (Ethos ESG Rating) de B+ au moins, sur une échelle de A+ à C (approche Best-in-Class). De plus, les émetteurs ne doivent pas tomber dans le champ des exclusions sectorielles et normatives ressortant des Principes d’Ethos pour l’investissement socialement responsable publiés par Ethos - Fondation suisse pour un développement durable, et ne pas figurer non plus sur la liste d’exclusion de l’Association suisse pour des investissements responsables (approche de l’exclusion). Le compartiment est géré passivement. Pour répliquer la performance de l’indice de référence, le gestionnaire de fortune applique une réplication physique des composants de l’indice. Le profil ESG du compartiment est amélioré, comparé à un indice standard. Pour le surplus, le prospectus contient des informations concernant les investissements ESG.\na) La direction du fonds investit au moins deux tiers de la fortune du compartiment en titres de participation et droits valeurs (actions, bons de jouissance, parts sociales, bons de participation et assimilés) de sociétés qui font partie de l’indice Swiss Responsible Equity Index.\nb) La direction du fonds peut, en outre, investir au maximum un tiers de la fortune du compartiment en:\n\nba) instruments financiers dérivés (y compris les warrants) sur les placements ou indices selon lettre a) ci-dessus;\nbb) avoirs en banque à vue ou à terme.\nc) Par ailleurs, la direction du fonds peut investir:\n\nca) au maximum 10% de la fortune du compartiment en titres de participation et droits-valeurs (actions, bons de\n\njouissance, parts sociales, bons de participation et assimilés) de sociétés ne satisfaisant pas aux exigences selon lettre a) ci-dessus;\ncb) au maximum 10% de la fortune du compartiment en obligations et autres titres ou droits de créance (y compris\n\nobligations convertibles, notes convertibles et emprunts à option). Les obligations et autres titres ou droits de créance sont détenus de manière temporaire dans le portefeuille suite à une opération sur titres (Corporate Actions).\nd) La direction du fonds doit respecter les limites de placement ci-après, qui se réfèrent à la fortune du compartiment:\n\n- avoirs en banque à vue: au maximum 20%;\n\n- instruments financiers dérivés à des fins d’investissement: au maximum 20% d’exposition.\ne) Le compartiment n’investit pas en parts de placements collectifs de capitaux.\n\nPour les compartiments BCV SPI Indexed, BCV SPI 20 Indexed et BCV Swiss Responsible Equity Indexed, les dérivés servent principalement aux fins de couverture des placements et du risque de change. Ils ne servent que de manière accessoire à des fins de stratégie de placement."
+    },
+    {
+      "region_id": 7,
+      "start_page": 25,
+      "end_page": 28,
+      "sources": [
+        {
+          "chunk_id": "p25-p25",
+          "pages": [
+            25
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p26-p26",
+          "pages": [
+            26
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p27-p27",
+          "pages": [
+            27
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p28-p28",
+          "pages": [
+            28
+          ],
+          "relevance": "annex",
+          "confidence": 0.85
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "direct",
+      "text": "3. La direction du fonds peut, y compris les instruments financiers dérivés et les produits structurés, placer au maximum 20% de la fortune des compartiments BCV SPI Indexed, BCV SPI 20 Indexed et BCV Swiss Responsible Equity Indexed dans des valeurs mobilières d'un même émetteur. La limite est augmentée à 35% pour un même émetteur qui domine largement sur un marché réglementé. L’émetteur doit être mentionné dans le prospectus.\n\n- 0.10% au maximum de la valeur nette d’inventaire lors l’émission et du rachat des parts des compartiments BCV SPI Indexed, BCV SPI 20 Indexed et BCV Swiss Responsible Equity Indexed;\n\n- 0.10% au maximum de la valeur nette d’inventaire lors l’émission et du rachat des parts des compartiments BCV SPI Indexed, BCV SPI 20 Indexed et BCV Swiss Responsible Equity Indexed;\n\n- 0.30% pour BCV SPI Indexed, BCV SPI 20 Indexed, BCV Swiss Responsible Equity Indexed et BCV Swiss Responsible Bond Indexed.\n\n- 0.20% pour BCV SPI Indexed, BCV SPI 20 Indexed, BCV Swiss Responsible Equity Indexed et BCV Swiss Responsible Bond Indexed.\n\n- 0.14% pour BCV SPI Indexed, BCV SPI 20 Indexed et BCV Swiss Responsible Equity Indexed;\n\n- 0.12% pour BCV SPI Indexed, BCV SPI 20 Indexed et BCV Swiss Responsible Equity Indexed;"
+    }
+  ]
+}

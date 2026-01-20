@@ -1,0 +1,420 @@
+{
+  "doc": {
+    "md_path": "/Users/maximestocklin/Azure Hackathon/starter-solution-3/artifacts/intermediate/funds/fonds_md_pymu_pages/2_IE00BHZPJ239_iShares MSCI Emerging Markets ESG Enhanced CTB UCITS ETF.md",
+    "page_count": 668,
+    "generated_at": "2026-01-20T12:34:55.430211Z"
+  },
+  "product": {
+    "isin": "IE00BHZPJ239",
+    "name": "iShares MSCI Emerging Markets ESG Enhanced CTB UCITS ETF",
+    "aliases": []
+  },
+  "retrieval": {
+    "candidate_chunks": 0,
+    "kept_chunks": 25,
+    "regions": 19
+  },
+  "evidence_regions": [
+    {
+      "region_id": 1,
+      "start_page": 1,
+      "end_page": 1,
+      "sources": [
+        {
+          "chunk_id": "p1-p1",
+          "pages": [
+            1
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "iShares MSCI EM ESG Enhanced CTB UCITS ETF"
+    },
+    {
+      "region_id": 2,
+      "start_page": 10,
+      "end_page": 10,
+      "sources": [
+        {
+          "chunk_id": "p10-p10",
+          "pages": [
+            10
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "iShares MSCI EM ESG Enhanced CTB UCITS ETF"
+    },
+    {
+      "region_id": 3,
+      "start_page": 15,
+      "end_page": 16,
+      "sources": [
+        {
+          "chunk_id": "p15-p16",
+          "pages": [
+            15,
+            16
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p16-p16",
+          "pages": [
+            16
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "iShares MSCI EM ESG Enhanced CTB UCITS ETF\n\niShares MSCI EM ESG Enhanced CTB UCITS ETF"
+    },
+    {
+      "region_id": 4,
+      "start_page": 21,
+      "end_page": 23,
+      "sources": [
+        {
+          "chunk_id": "p21-p22",
+          "pages": [
+            21,
+            22
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        },
+        {
+          "chunk_id": "p22-p23",
+          "pages": [
+            22,
+            23
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.9,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM ESG Enhanced CTB UCITS ETF|USD|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|L|L|\n\n|iShares MSCI EM ESG Enhanced CTB UCITS ETF|USD|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|L|L|"
+    },
+    {
+      "region_id": 5,
+      "start_page": 25,
+      "end_page": 25,
+      "sources": [
+        {
+          "chunk_id": "p25-p25",
+          "pages": [
+            25
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.9,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM ESG Enhanced CTB UCITS ETF|USD|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|-|-|"
+    },
+    {
+      "region_id": 6,
+      "start_page": 30,
+      "end_page": 31,
+      "sources": [
+        {
+          "chunk_id": "p30-p31",
+          "pages": [
+            30,
+            31
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p31-p31",
+          "pages": [
+            31
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "direct",
+      "text": "iShares MSCI EM ESG Enhanced CTB UCITS ETF, iShares MSCI EMU ESG Enhanced CTB UCITS ETF, iShares MSCI Europe ESG Enhanced CTB UCITS ETF, iShares MSCI Japan ESG Enhanced CTB UCITS ETF, iShares MSCI USA ESG Enhanced CTB UCITS ETF and iShares MSCI World ESG Enhanced CTB UCITS ETF. Where an index provider has labelled the Benchmark Index as an EU Climate Transition benchmark, the methodology of the Benchmark Index has to be constructed in accordance with the minimum standards prescribed by the Benchmarks Regulation in respect of the criteria for the selection, weighting and, where applicable, exclusion of the underlying assets, to align with the climate commitments laid down in the Paris Agreement.\n\niShares MSCI EM ESG Enhanced CTB UCITS ETF, iShares MSCI EMU ESG Enhanced CTB UCITS ETF, iShares MSCI Europe ESG Enhanced CTB UCITS ETF, iShares MSCI Japan ESG Enhanced CTB UCITS ETF, iShares MSCI USA ESG Enhanced CTB UCITS ETF and iShares MSCI World ESG Enhanced CTB UCITS ETF. Where an index provider has labelled the Benchmark Index as an EU Climate Transition benchmark, the methodology of the Benchmark Index has to be constructed in accordance with the minimum standards prescribed by the Benchmarks Regulation in respect of the criteria for the selection, weighting and, where applicable, exclusion of the underlying assets, to align with the climate commitments laid down in the Paris Agreement."
+    },
+    {
+      "region_id": 7,
+      "start_page": 61,
+      "end_page": 61,
+      "sources": [
+        {
+          "chunk_id": "p61-p61",
+          "pages": [
+            61
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "direct",
+      "text": "_**iShares MSCI EM ESG Enhanced CTB UCITS ETF**_\n\n_Investment Objective_\nThe investment objective of the Fund is to seek to provide investors with a total return, taking into account both\ncapital and income returns, which reflects the return of the MSCI EM ESG Enhanced Focus CTB Index.\n\n_Investment Policy_\nIn order to achieve this investment objective, the investment policy of the Fund is to invest in a portfolio of equity\nsecurities that as far as possible and practicable consists of the component securities of the MSCI EM ESG Enhanced\nFocus CTB Index, the Fund’s Benchmark Index. The Fund intends to replicate the constituents of the Benchmark\nIndex by holding all of the securities comprising the Benchmark Index in a similar proportion to their weightings\nin the Benchmark Index. **In order to replicate its Benchmark Index, this Fund may invest up to 20% of**\n**its Net Asset Value in shares issued by the same body. This limit may be raised to 35% for a single**\n**issuer when exceptional market conditions apply (as set out in section 4 of Schedule III).**\n\nIt is intended that the Fund's direct investments will only be in securities of issuers that comply with the index\nprovider’s environmental, social and governance (“ **ESG** ”) requirements.\n\nThe Fund's direct investments will, at the time of purchase, comply with the ESG requirements of the Fund's\nBenchmark Index. The Fund may hold securities which do not comply with the ESG requirements of the Fund's\nBenchmark Index until such time as the relevant securities cease to form part of the Benchmark Index and it is\npossible and practicable (in the Investment Manager's view) to liquidate the position.\n\nFor the purposes of complying with AMF ESG Rules, the Fund will adopt a binding and significant ESG optimisation\napproach to sustainable investing. As part of this approach, the Fund will aim to invest in a portfolio of securities\nthat, as far as possible and practicable, consists of the component securities of the Benchmark Index, optimises\nexposure to issuers in order to achieve a higher ESG rating and reduces exposure to carbon emissions compared\nto the Parent Index while meeting other constraints of the ESG optimisation. More than 90% of the net assets of\nthe Fund, excluding Cash Holdings and daily dealing money market collective investment schemes, are rated or\nanalysed in accordance with the ESG criteria of the Benchmark Index. For FDI, any such analyses will apply only\nto the underlying securities. By adopting the ESG methodology of the Benchmark Index, the Fund applies the\nextra-financial indicator upgrade approach for the purposes of the AMF ESG Rules, which means that the weighted\naverage environmental indicator of the Fund (being the relevant extra-financial indicator of the Fund) will be at\nleast 20% better than the weighted average environmental indicator of the Parent Index (as defined below) based\non a reduction of carbon emission intensity.\n\nThe Base Currency of iShares MSCI EM ESG Enhanced CTB UCITS ETF is US Dollar ($)."
+    },
+    {
+      "region_id": 8,
+      "start_page": 99,
+      "end_page": 99,
+      "sources": [
+        {
+          "chunk_id": "p99-p99",
+          "pages": [
+            99
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.9,
+      "relevance": "annex",
+      "text": "iShares MSCI EM ESG Enhanced CTB UCITS ETF"
+    },
+    {
+      "region_id": 9,
+      "start_page": 102,
+      "end_page": 102,
+      "sources": [
+        {
+          "chunk_id": "p102-p102",
+          "pages": [
+            102
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.9,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM ESG Enhanced CTB UCITS ETF|Up to 0.500%|"
+    },
+    {
+      "region_id": 10,
+      "start_page": 105,
+      "end_page": 106,
+      "sources": [
+        {
+          "chunk_id": "p105-p106",
+          "pages": [
+            105,
+            106
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM ESG Enhanced CTB UCITS ETF|0%-19%|20%|"
+    },
+    {
+      "region_id": 11,
+      "start_page": 109,
+      "end_page": 109,
+      "sources": [
+        {
+          "chunk_id": "p109-p109",
+          "pages": [
+            109
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "direct",
+      "text": "_Additional risks specific to iShares MSCI EM ESG Enhanced CTB UCITS ETF, iShares MSCI EMU ESG Enhanced CTB UCITS ETF, iShares MSCI Europe ESG Enhanced CTB UCITS ETF, iShares MSCI Japan ESG Enhanced CTB UCITS ETF, iShares MSCI USA ESG Enhanced CTB UCITS ETF and iShares MSCI World ESG Enhanced CTB UCITS ETF_\n\nThe Benchmark Index is labelled by the index provider as an EU Climate Transition benchmark within the meaning of the Benchmarks Regulation. The Benchmark Index seeks to provide exposure to a portfolio that is on a trajectory towards reducing carbon emissions in a manner consistent with the long-term global warming objectives of the Paris Agreement.\n\nScreening of issuers for inclusion within the Benchmark Index is carried out by the index provider based on the index provider’s ESG ratings and / or screening criteria. This may be dependent upon information and data obtained from third-party data providers which may on occasion be incomplete, inaccurate or inconsistent. As certain climate transition targets of the Climate Transition benchmarks are forward looking, it is especially difficult to ensure and/or ascertain that the relevant issuers will be able to achieve such climate transition targets and, by extension, that the relevant Benchmark Index, and the Fund tracking such Benchmark Index, will also be able to achieve such targets. None of the Fund, the Manager nor the Investment Manager makes any representation or warranty, express or implied, with respect to the fairness, correctness, accuracy, reasonableness or completeness of the index provider’s information/data providers, ESG ratings, screening criteria or the way they are implemented. In the event that the status of a security previously deemed eligible for inclusion in the Benchmark Index should change, none of the Fund, the Manager nor the Investment Manager accepts liability in relation to such change. For the avoidance of doubt, none of the Fund, the Manager nor the Investment Manager is responsible for monitoring the securities that comprise the Benchmark Index against the screening criteria applied by the index provider or assessing the validity of the ESG ratings given by the index provider to each security, or assessing the validity of any label attributed to the Benchmark Index by the index provider."
+    },
+    {
+      "region_id": 12,
+      "start_page": 147,
+      "end_page": 147,
+      "sources": [
+        {
+          "chunk_id": "p147-p147",
+          "pages": [
+            147
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.9,
+      "relevance": "annex",
+      "text": "iShares MSCI EM ESG Enhanced CTB UCITS ETF"
+    },
+    {
+      "region_id": 13,
+      "start_page": 161,
+      "end_page": 164,
+      "sources": [
+        {
+          "chunk_id": "p161-p163",
+          "pages": [
+            161,
+            162,
+            163
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p163-p164",
+          "pages": [
+            163,
+            164
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM ESG Enhanced CTB UCITS ETF|11.00 pm|4.00am***|\n\n|iShares MSCI EM ESG Enhanced CTB UCITS ETF|11.00 pm|4.00am***|"
+    },
+    {
+      "region_id": 14,
+      "start_page": 177,
+      "end_page": 177,
+      "sources": [
+        {
+          "chunk_id": "p177-p177",
+          "pages": [
+            177
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM ESG Enhanced CTB UCITS ETF|Unhedged Share Classes|0.23%|\n|iShares MSCI EM ESG Enhanced CTB UCITS ETF|Currency Hedged Share Classes|Up to 1.00%*|"
+    },
+    {
+      "region_id": 15,
+      "start_page": 179,
+      "end_page": 180,
+      "sources": [
+        {
+          "chunk_id": "p179-p180",
+          "pages": [
+            179,
+            180
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p180-p180",
+          "pages": [
+            180
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM ESG Enhanced CTB UCITS ETF|Semi-Annually|June and December|\n\n|iShares MSCI EM ESG Enhanced CTB UCITS ETF|Semi-Annually|June and December|"
+    },
+    {
+      "region_id": 16,
+      "start_page": 208,
+      "end_page": 209,
+      "sources": [
+        {
+          "chunk_id": "p208-p209",
+          "pages": [
+            208,
+            209
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.9,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM ESG Enhanced CTB UCITS ETF|56%|"
+    },
+    {
+      "region_id": 17,
+      "start_page": 222,
+      "end_page": 222,
+      "sources": [
+        {
+          "chunk_id": "p222-p222",
+          "pages": [
+            222
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.9,
+      "relevance": "annex",
+      "text": "ISHARES MSCI EM ESG ENHANCED CTB UCITS ETF"
+    },
+    {
+      "region_id": 18,
+      "start_page": 372,
+      "end_page": 373,
+      "sources": [
+        {
+          "chunk_id": "p372-p373",
+          "pages": [
+            372,
+            373
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p373-p373",
+          "pages": [
+            373
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "direct",
+      "text": "|Col1|Col2|What environmental and/or social characteristics are promoted by this<br>financial product?|\n|---|---|---|\n|<br>||The Fund is passively managed and seeks to promote the following environmental and<br>social characteristics by tracking the performance of the MSCI EM ESG Enhanced Focus<br>CTB Index, its Benchmark Index:<br>1.<br>exclusion of issuers deemed to be involved in certain activities considered to<br>have negative environmental and/or social outcomes;<br>2.<br>exclusion of issuers deemed to have violated United Nations Global Compact<br>principles;<br>3.<br>exclusion of issuers deemed to be involved in very severe ESG related<br>controversies or severe environmental controversies;<br>4.<br>exposure to issuers with higher environmental, social and governance (ESG)<br>scores;|\n\n|Col1|Col2|What environmental and/or social characteristics are promoted by this<br>financial product?|\n|---|---|---|\n|<br>||The Fund is passively managed and seeks to promote the following environmental and<br>social characteristics by tracking the performance of the MSCI EM ESG Enhanced Focus<br>CTB Index, its Benchmark Index:<br>1.<br>exclusion of issuers deemed to be involved in certain activities considered to<br>have negative environmental and/or social outcomes;<br>2.<br>exclusion of issuers deemed to have violated United Nations Global Compact<br>principles;<br>3.<br>exclusion of issuers deemed to be involved in very severe ESG related<br>controversies or severe environmental controversies;<br>4.<br>exposure to issuers with higher environmental, social and governance (ESG)<br>scores;|"
+    },
+    {
+      "region_id": 19,
+      "start_page": 660,
+      "end_page": 660,
+      "sources": [
+        {
+          "chunk_id": "p660-p660",
+          "pages": [
+            660
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM ESG Enhanced CTB UCITS ETF - USD<br>(Acc)|46193176|IE00BHZPJ239|USD|"
+    }
+  ]
+}

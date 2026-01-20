@@ -1,0 +1,37 @@
+{
+  "doc": {
+    "md_path": "/Users/maximestocklin/Azure Hackathon/test/data/fonds_md_pymu_pages/2_IE00BHZPJ239_iShares MSCI Emerging Markets ESG Enhanced CTB UCITS ETF.md",
+    "page_count": 668,
+    "generated_at": "2026-01-19T23:46:54.370910Z"
+  },
+  "product": {
+    "isin": "IE00BHZPJ239",
+    "name": "iShares MSCI Emerging Markets ESG Enhanced CTB UCITS ETF",
+    "aliases": []
+  },
+  "retrieval": {
+    "candidate_chunks": 0,
+    "kept_chunks": 1,
+    "regions": 1
+  },
+  "evidence_regions": [
+    {
+      "region_id": 1,
+      "start_page": 660,
+      "end_page": 660,
+      "sources": [
+        {
+          "chunk_id": "p660-p660",
+          "pages": [
+            660
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM ESG Enhanced CTB UCITS ETF - USD<br>(Acc)|46193176|IE00BHZPJ239|USD|"
+    }
+  ]
+}

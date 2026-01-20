@@ -1,0 +1,66 @@
+{
+  "doc": {
+    "md_path": "/Users/maximestocklin/Azure Hackathon/test/data/fonds_md_pymu_pages/2_LU1852211215-UBS (Lux) Fund Solutions UBS Sustainable Development Bank Bonds UCITS ETF.md",
+    "page_count": 640,
+    "generated_at": "2026-01-19T23:49:53.469598Z"
+  },
+  "product": {
+    "isin": "LU1852211215",
+    "name": "UBS (Lux) Fund Solutions UBS Sustainable Development Bank Bonds UCITS ETF",
+    "aliases": []
+  },
+  "retrieval": {
+    "candidate_chunks": 0,
+    "kept_chunks": 3,
+    "regions": 2
+  },
+  "evidence_regions": [
+    {
+      "region_id": 1,
+      "start_page": 290,
+      "end_page": 293,
+      "sources": [
+        {
+          "chunk_id": "p290-p292",
+          "pages": [
+            290,
+            291,
+            292
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p292-p293",
+          "pages": [
+            292,
+            293
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "direct",
+      "text": "|**USD acc**|**USD acc**|\n|_ISIN Code/Common Code_|LU1852211215 / 185221121|\n|_Management Fee_|Up to 0.15% (i.e. 15bps) per annum|\n|_Initial Dealing Day_|To be determined by the directors of the Company|\n\n|**USD acc**|**USD acc**|\n|_ISIN Code/Common Code_|LU1852211215 / 185221121|\n|_Management Fee_|Up to 0.15% (i.e. 15bps) per annum|\n|_Initial Dealing Day_|To be determined by the directors of the Company|"
+    },
+    {
+      "region_id": 2,
+      "start_page": 635,
+      "end_page": 635,
+      "sources": [
+        {
+          "chunk_id": "p635-p635",
+          "pages": [
+            635
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "LU1852211215"
+    }
+  ]
+}

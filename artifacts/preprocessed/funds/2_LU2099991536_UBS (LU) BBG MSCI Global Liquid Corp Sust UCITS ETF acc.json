@@ -1,0 +1,131 @@
+{
+  "doc": {
+    "md_path": "/Users/maximestocklin/Azure Hackathon/starter-solution-3/artifacts/intermediate/funds/fonds_md_pymu_pages/2_LU2099991536_UBS (LU) BBG MSCI Global Liquid Corp Sust UCITS ETF acc.md",
+    "page_count": 640,
+    "generated_at": "2026-01-20T12:44:17.299317Z"
+  },
+  "product": {
+    "isin": "LU2099991536",
+    "name": "UBS (LU) BBG MSCI Global Liquid Corp Sust UCITS ETF acc",
+    "aliases": []
+  },
+  "retrieval": {
+    "candidate_chunks": 0,
+    "kept_chunks": 7,
+    "regions": 5
+  },
+  "evidence_regions": [
+    {
+      "region_id": 1,
+      "start_page": 3,
+      "end_page": 3,
+      "sources": [
+        {
+          "chunk_id": "p3-p3",
+          "pages": [
+            3
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.9,
+      "relevance": "annex",
+      "text": "UBS BBG MSCI Global Liquid Corp Sustainable UCITS ETF .......................................................................... 263"
+    },
+    {
+      "region_id": 2,
+      "start_page": 6,
+      "end_page": 6,
+      "sources": [
+        {
+          "chunk_id": "p6-p6",
+          "pages": [
+            6
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "Annex 20 – UBS BBG MSCI Global Liquid Corp Sustainable UCITS ETF ........................................................ 561"
+    },
+    {
+      "region_id": 3,
+      "start_page": 52,
+      "end_page": 53,
+      "sources": [
+        {
+          "chunk_id": "p52-p53",
+          "pages": [
+            52,
+            53
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.9,
+      "relevance": "annex",
+      "text": "|**UBS BBG MSCI Global Liquid Corp Sustainable**<br>**UCITS ETF**|**USD dis**|SIX Swiss Exchange*|\n|**UBS BBG MSCI Global Liquid Corp Sustainable**<br>**UCITS ETF**|**USD acc**|SIX Swiss Exchange*|\n|**UBS BBG MSCI Global Liquid Corp Sustainable**<br>**UCITS ETF**|**USD UKdis**|SIX Swiss Exchange*|\n|**UBS BBG MSCI Global Liquid Corp Sustainable**<br>**UCITS ETF**|**hCHF dis**|SIX Swiss Exchange*|\n|**UBS BBG MSCI Global Liquid Corp Sustainable**<br>**UCITS ETF**|**hCHF acc**|SIX Swiss Exchange*|\n|**UBS BBG MSCI Global Liquid Corp Sustainable**<br>**UCITS ETF**|**hEUR dis**|SIX Swiss Exchange*|\n|**UBS BBG MSCI Global Liquid Corp Sustainable**<br>**UCITS ETF**|**hEUR acc**|SIX Swiss Exchange*|"
+    },
+    {
+      "region_id": 4,
+      "start_page": 263,
+      "end_page": 267,
+      "sources": [
+        {
+          "chunk_id": "p263-p265",
+          "pages": [
+            263,
+            264,
+            265
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p266-p267",
+          "pages": [
+            266,
+            267
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "direct",
+      "text": "UBS BBG MSCI Global Liquid Corp Sustainable UCITS ETF\n\nThe industry's impact on environmental and social factors and the expected timeframe for risks and opportunities to materialise. Each company's Final industry-Adjusted score corresponds to a rating between best (AAA) and worst (CCC). In the current Index, securities must have a MSCI ESG Rating of BBB or higher. The Index excludes issuers involved in the following business lines/activities as per the standard Bloomberg MSCI SRI screen: Alcohol, Tobacco, Gambling, Adult Entertainment, Genetically Modified organisms (GMO), Nuclear Power, Civilian Firearms, Military Weapons. MSCI ESG Controversy Score excludes any issuer with a \"Red\" MSCI ESG Impact Monitor score (less than 1), which measures an issuer’s involvement in major ESG controversies and how well they adhere to international norms and principles. As the investment objective is to replicate an index, the portfolio management of the fund is passive. As a result, the approach taken in relation to the consideration of ESG criteria is the one taken by the Index, namely Bloomberg MSCI Global Liquid Corporates Sustainable Bond. The Index Provider adopts a selectivity approach to consider ESG criteria, using ESG ratings sourced externally. The index includes issuers with MSCI ESG Ratings of BBB or higher and negatively screens issuers that are involved in business activities that are restricted because they are inconsistent with certain value-based business involvement criteria, including activities related to controversial military weapons, and those issuers with a \"red\" MSCI ESG Controversy Score. This selectivity approach is therefore dependent on ESG rating defined by a third party. The consideration of ESG criteria varies from one asset to the other because material key issues are industry-specific and do not affect all the assets equally. Consequently, MSCI sets the weights that determine each key issue's contribution to the overall ESG rating, based on the level of contribution of the industry to environmental, social or governance impact and the expected time frame for risk/opportunity to materialise. Index Methodology The methodology of the construction of the Index is available on the Bloomberg internet website: https://www.bloomberg.com/professional/product/indices/bloomberg-fixed-income-indices/#/ucits Index Factsheet The Index Factsheet is available on the Bloomberg internet website: https://www.bloomberg.com/professional/product/indices/bloomberg-fixed-income-indices/#/ucits Publication of the Index Value The closing price of the Index is available on the Bloomberg internet website by selecting the underlying index: https://www.bloomberg.com/professional/product/indices/bloomberg-fixed-income-indices/#/ucits Publication of the Index Composition The composition of the Index is available on the Bloomberg internet website by selecting the underlying index: https://www.bloomberg.com/professional/product/indices/bloomberg-fixed-income-indices/#/ucits MSCI ESG rating methodology The methodology of the ESG rating is available on the MSCI internet website: https://www.msci.com/esg-ratings\n\n|**USD acc**|**USD acc**|\n|_ISIN Code/Common Code_|LU2099991536 / 209999153|\n|_Management Fee_|Up to 0.13% (i.e. 13bps) per annum|\n|_Initial Dealing Day_|To be determined by the directors of the Company|"
+    },
+    {
+      "region_id": 5,
+      "start_page": 561,
+      "end_page": 563,
+      "sources": [
+        {
+          "chunk_id": "p561-p562",
+          "pages": [
+            561,
+            562
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        },
+        {
+          "chunk_id": "p562-p563",
+          "pages": [
+            562,
+            563
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "direct",
+      "text": "Annex 20 – UBS BBG MSCI Global Liquid Corp Sustainable UCITS ETF\n\n**Product name:**\n\nUBS BBG MSCI Global Liquid Corp Sustainable UCITS ETF\n\n**Legal entity identifier:**\n\n549300KALCR2ZL9HEI55\n\nProduct name:\n\nUBS BBG MSCI Global Liquid Corp Sustainable UCITS ETF\n\nLegal entity identifier:\n\n549300KALCR2ZL9HEI55\n\nEnvironmental and/or social characteristics\n\nWhat environmental and/or social characteristics are promoted by this financial product?\n\nThis financial product is passively managed and tracks an index (“Index/Reference Benchmark”).\nThe following characteristics are promoted by the financial product:\n\n- tracks/tracking of a benchmark with a sustainability profile (ESG Score) that is higher than the\nparent benchmark’s sustainability profile.\n\nThe Reference Benchmark designated for the purpose of attaining the characteristic promoted\nby the financial product is the Bloomberg MSCI Global Liquid Corporates Sustainable Bond Index.\n\nWhat sustainability indicators are used to measure the attainment of each of\nthe environmental or social characteristics promoted by this financial\nproduct?\n\nThe characteristics are measured using the following indicators respectively:\n\n- The FUND_ESG_ SCORE\n\nWhat are the objectives of the sustainable investments that the financial\nproduct partially intends to make and how does the sustainable investment\ncontribute to such objectives?\n\nThe objectives of the sustainable investments that the financial product partially intends\nto make, is to contribute to environmental and/or social characteristics the financial\nproduct promotes.\n\nThe financial product intends to make sustainable investment by investing at least 90%\nof its total net assets in securities that are constituents of the Index. Bloomberg MSCI\nSustainability Indices positively screen issuers from existing Bloomberg parent indices\nbased on MSCI ESG Ratings, which are a “best in class” assessment of how well an issuer\nmanages ESG risks relative to its industry peer group. The minimum threshold applied\nto Bloomberg flagship indices is an ESG rating of BBB or better.\n\nMSCI ESG Ratings are designed to help investors identify the environmental, social and\ngovernance (ESG) risks and opportunities of their investments and to integrate these\nfactors into their portfolio construction.\n\nThe MSCI ESG Rating includes environmental and social pillars such as climate change,\nnatural capital, pollution & waste, environmental opportunities, human capital, product\nliability, stakeholder opposition & social opportunities."
+    }
+  ]
+}

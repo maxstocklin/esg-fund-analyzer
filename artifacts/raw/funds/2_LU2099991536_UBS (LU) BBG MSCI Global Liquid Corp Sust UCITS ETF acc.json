@@ -1,0 +1,38 @@
+{
+  "doc": {
+    "md_path": "/Users/maximestocklin/Azure Hackathon/test/data/fonds_md_pymu_pages/2_LU2099991536_UBS (LU) BBG MSCI Global Liquid Corp Sust UCITS ETF acc.md",
+    "page_count": 640,
+    "generated_at": "2026-01-19T23:49:56.130541Z"
+  },
+  "product": {
+    "isin": "LU2099991536",
+    "name": "UBS (LU) BBG MSCI Global Liquid Corp Sust UCITS ETF acc",
+    "aliases": []
+  },
+  "retrieval": {
+    "candidate_chunks": 0,
+    "kept_chunks": 1,
+    "regions": 1
+  },
+  "evidence_regions": [
+    {
+      "region_id": 1,
+      "start_page": 266,
+      "end_page": 267,
+      "sources": [
+        {
+          "chunk_id": "p266-p267",
+          "pages": [
+            266,
+            267
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "direct",
+      "text": "|**USD acc**|**USD acc**|\n|_ISIN Code/Common Code_|LU2099991536 / 209999153|\n|_Management Fee_|Up to 0.13% (i.e. 13bps) per annum|\n|_Initial Dealing Day_|To be determined by the directors of the Company|"
+    }
+  ]
+}

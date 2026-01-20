@@ -1,0 +1,26 @@
+---
+questions:
+  - question: "Est-ce que le fonds poursuit un objectif de durabilité formalisé en plus de ses objectifs financier?"
+  - question: "L'objectif de durablilté est-il appliqué sur plus de 70% de la fortune du fonds ?"
+  - question: "Le fonds a-t-il un cadre de référence pour les objectifs de durabilité?"
+  - question: "Quel est votre cadre de référence pour les objectifs de durabilité?"
+  - question: "Le gestionnaire a-t-il fixé des indicateurs ou mesures de durabilité (KPI's)?"
+  - question: "Est-ce que les indicateurs de durabilité sont publiés à destination des investisseurs de manière périodique?"
+  - question: "Quel est l'objectif de durablilité du Fonds? La réponse à cette question est oui, si et seulement si la réponse à au moins l'une des questions suivantes est oui:"
+    sub:
+      - "Est-ce que le fonds réplique un indice qui poursuit un objectif de durabilité?"
+      - "Améliorer le score ESG?"
+      - "Investissement dans des thématiques ou activités durables?"
+      - "Alignement avec les ODD de l'ONU?"
+      - "Réduction des émissions de gaz à effet de serre (GES) / décarbonation ?"
+      - "Alignement de la stratégie avec les objectifs de l'Accord de Paris?"
+      - "Autre(s)?"
+  - question: "Est-ce qu'un ou plusieurs objectifs de durabilité sont spécifiés?"
+  - question: "Quels sont les approches de durablilté utilisées? La réponse à cette question est oui, si et seulement si la réponse à au moins l'une des questions suivantes est oui:"
+    sub:
+      - "Répliquer un indice durable?"
+      - "Best-in-Class"
+      - "Repondération sur la base de notes ESG ou d'indicateurs ESG chiffrés/Filtrage positif?"
+      - "Investissement Thematique?"
+      - "Impact investing?"
+  - question: "Le produit peut-être présenté comme durable?"

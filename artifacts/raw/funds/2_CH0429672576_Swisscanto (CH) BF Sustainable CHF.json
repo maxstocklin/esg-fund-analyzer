@@ -1,0 +1,47 @@
+{
+  "doc": {
+    "md_path": "/Users/maximestocklin/Azure Hackathon/test/data/fonds_md_pymu_pages/2_CH0429672576_Swisscanto (CH) BF Sustainable CHF.md",
+    "page_count": 132,
+    "generated_at": "2026-01-19T23:44:49.753021Z"
+  },
+  "product": {
+    "isin": "CH0429672576",
+    "name": "Swisscanto (CH) BF Sustainable CHF",
+    "aliases": []
+  },
+  "retrieval": {
+    "candidate_chunks": 0,
+    "kept_chunks": 2,
+    "regions": 1
+  },
+  "evidence_regions": [
+    {
+      "region_id": 1,
+      "start_page": 64,
+      "end_page": 66,
+      "sources": [
+        {
+          "chunk_id": "p64-p65",
+          "pages": [
+            64,
+            65
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p65-p66",
+          "pages": [
+            65,
+            66
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "|Swisscanto (CH) Bond<br>Fund Sustainable CHF|BA CHF|A|42967257|CH0429672576|CHF|CHF|2.50%<br>1.00%|1.00%|15.00 Uhr|T|T+1|T+2|T+2|\n\n|Swisscanto (CH) Bond<br>Fund Sustainable CHF|BA CHF|A|42967257|CH0429672576|CHF|CHF|2.50%<br>1.00%|1.00%|15.00 Uhr|T|T+1|T+2|T+2|"
+    }
+  ]
+}
