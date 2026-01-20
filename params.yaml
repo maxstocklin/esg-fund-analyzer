@@ -19,7 +19,7 @@ amas:
 
 funds:
   limit: null            # set e.g. 3 to iterate fast
-  glob: "*.json"         # in data/raw/funds
+  glob: "*.pdf"         # in data/raw/funds
   # optionally filter by ISIN prefix:
   isin_prefix: null      # e.g. "CH" or null
 

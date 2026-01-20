@@ -22198,6 +22198,8 @@ No
 
 
 
+
+
 29 Fossil gas and/or nuclear related activities will only comply with the EU Taxonomy where they contribute to limiting climate change (“climate change
 mitigation”) and do not significantly harm any EU Taxonomy objective - see explanatory note in the left hand margin. The full criteria for fossil gas and
 nuclear energy economic activities that comply with the EU Taxonomy are laid down in Commission Delegated Regulation (EU) 2022/1214.
@@ -22944,10 +22946,6 @@ greenhouse gas
 emission levels
 corresponding to the
 best performance.
-
-
-
-
 
 
 
@@ -24382,44 +24380,12 @@ green economy;
 
 - **operational**
 
-
-
-**What is the asset allocation and the minimum share of sustainable**
-**investments?**
-**#1 Sustainable:** At least 80% of the Sub-Fund (including cash and FDIs, if any) is invested in
-sustainable investments, with a **minimum of sustainable investments with an environmental**
-**objective of 30%** ( _i.e._ in economic activities that do not necessarily qualify as environmentally
-sustainable under the EU Taxonomy) and a **minimum of sustainable investment with a social**
-**objective of 30%** . The sum of those two is always equal to at least 80%. The remaining 20% can only be
-invested in cash or FDIs.
-
-**#2 Not sustainable:** The Sub-Fund may invest, in aggregate, up to 20%, in cash and cash equivalent and
-derivatives for hedging purposes only.
-
-_For more information regarding the investment categorised as “_ _**#2 Not Sustainable**_ _” (i.e. the aim of their_
-_use and the safeguards in place), please refer to the element available under the question “What_
-_investments are included under “#2 Not sustainable”, what is their purpose and are there any minimum_
-_environmental or social safeguard?”._
-
-
-
-
-
-
-
 **expenditure**
 (OpEx) reflecting
 green operational
 activities of
 investee
 companies.
-
-
-
-
-
-
-
 
 
 To comply with the EU
@@ -24464,6 +24430,35 @@ No
 
 
 
+**What is the asset allocation and the minimum share of sustainable**
+**investments?**
+**#1 Sustainable:** At least 80% of the Sub-Fund (including cash and FDIs, if any) is invested in
+sustainable investments, with a **minimum of sustainable investments with an environmental**
+**objective of 30%** ( _i.e._ in economic activities that do not necessarily qualify as environmentally
+sustainable under the EU Taxonomy) and a **minimum of sustainable investment with a social**
+**objective of 30%** . The sum of those two is always equal to at least 80%. The remaining 20% can only be
+invested in cash or FDIs.
+
+**#2 Not sustainable:** The Sub-Fund may invest, in aggregate, up to 20%, in cash and cash equivalent and
+derivatives for hedging purposes only.
+
+_For more information regarding the investment categorised as “_ _**#2 Not Sustainable**_ _” (i.e. the aim of their_
+_use and the safeguards in place), please refer to the element available under the question “What_
+_investments are included under “#2 Not sustainable”, what is their purpose and are there any minimum_
+_environmental or social safeguard?”._
+
+
+
+
+
+
+
+
+
+
+
+
+
 32 Fossil gas and/or nuclear related activities will only comply with the EU Taxonomy where they contribute to limiting climate change (“climate change
 mitigation”) and do not significantly harm any EU Taxonomy objective - see explanatory note in the left hand margin. The full criteria for fossil gas and
 nuclear energy economic activities that comply with the EU Taxonomy are laid down in Commission Delegated Regulation (EU) 2022/1214.
@@ -24492,8 +24487,6 @@ greenhouse gas
 emission levels
 corresponding to the
 best performance.
-
-
 
 
 
@@ -25211,6 +25204,8 @@ No
 
 
 
+
+
 33 Fossil gas and/or nuclear related activities will only comply with the EU Taxonomy where they contribute to limiting climate change (“climate change
 mitigation”) and do not significantly harm any EU Taxonomy objective - see explanatory note in the left hand margin. The full criteria for fossil gas and
 nuclear energy economic activities that comply with the EU Taxonomy are laid down in Commission Delegated Regulation (EU) 2022/1214.
@@ -25239,6 +25234,8 @@ greenhouse gas
 emission levels
 corresponding to the
 best performance.
+
+
 
 
 
@@ -25855,8 +25852,6 @@ prospectus of this financial product.
 
 
 
-
-
 ELEVA UCITS FUND – ELEVA European Multi Opportunities Fund – SFDR disclosure 352
 
 
@@ -25939,8 +25934,6 @@ Yes :
 In fossil gas                        In nuclear energy
 
 No
-
-
 
 
 
@@ -26628,8 +26621,6 @@ greenhouse gas
 emission levels
 corresponding to the
 best performance.
-
-
 
 
 
@@ -27420,8 +27411,6 @@ No
 
 
 
-
-
 36 Fossil gas and/or nuclear related activities will only comply with the EU Taxonomy where they contribute to limiting climate change (“climate change
 mitigation”) and do not significantly harm any EU Taxonomy objective - see explanatory note in the left hand margin. The full criteria for fossil gas and
 nuclear energy economic activities that comply with the EU Taxonomy are laid down in Commission Delegated Regulation (EU) 2022/1214.
@@ -28000,13 +27989,6 @@ green economy;
 
 - **operational**
 
-**expenditure**
-(OpEx) reflecting
-green operational
-activities of
-investee
-companies.
-
 
 
 maximum required by the Management Company for ELEVA Absolute Return Dynamic Fund ( _i.e._
@@ -28045,6 +28027,13 @@ A more detailed description of the specific asset allocation of this Sub-Fund ca
 prospectus of this financial product.
 
 
+
+**expenditure**
+(OpEx) reflecting
+green operational
+activities of
+investee
+companies.
 
 
 
@@ -28143,8 +28132,6 @@ Yes :
 In fossil gas                        In nuclear energy
 
 No
-
-
 
 
 
@@ -29460,6 +29447,8 @@ No
 
 
 
+
+
 39 Fossil gas and/or nuclear related activities will only comply with the EU Taxonomy where they contribute to limiting climate change (“climate change
 mitigation”) and do not significantly harm any EU Taxonomy objective - see explanatory note in the left hand margin. The full criteria for fossil gas and
 nuclear energy economic activities that comply with the EU Taxonomy are laid down in Commission Delegated Regulation (EU) 2022/1214.
@@ -29488,8 +29477,6 @@ greenhouse gas
 emission levels
 corresponding to the
 best performance.
-
-
 
 
 

@@ -28099,8 +28099,6 @@ et techniques par les Compartiments » à la page 220).
 
 
 
-
-
     - Peut inclure des ETF. Un OPCVM ou autre OPC est considéré comme lié à la SICAV si les deux sont gérés ou contrôlés par la même Société de gestion
 ou une autre société de gestion affiliée.
 
@@ -30462,8 +30460,6 @@ une Catégorie d’actions est liquidé).
 
 
 
-
-
 230 Fidelity Funds | Prospectus Partiel pour la Suisse - 28 Mars 2025
 
 
@@ -32662,6 +32658,8 @@ notamment avec la notification aux actionnaires) s’appliquent.
 --- PAGE 245 / 982 ---
 
 ###### **La Société de gestion**
+
+
 
 
 
@@ -37443,6 +37441,8 @@ performances réalisables.
 
 
 
+
+
 _**Quelle est la proportion minimale d’investissements dans des activités transitoires et**_
 _**habilitantes ?**_
 
@@ -40160,6 +40160,8 @@ financier investit.
 
 
 
+
+
 _**Comment l’utilisation de produits dérivés permet-elle d’atteindre l’objectif**_
 _**d’investissement durable ?**_
 
@@ -40893,10 +40895,6 @@ d'émission de gaz à effet
 de serre correspondent
 aux meilleures
 performances réalisables.
-
-
-
-
 
 
 
@@ -42257,11 +42255,6 @@ _**nucléaire qui sont conformes à la Taxonomie de l'UE¹ ? #FT***_
 ý NON
 
 
-
-
-
-
-
 _**Quelle est la proportion minimale d’investissements dans des activités transitoires et**_
 _**habilitantes ?**_
 
@@ -42281,6 +42274,8 @@ objectif environnemental qui n’est pas aligné sur la Taxonomie de l’UE.
 Ces investissements durables pourraient être alignés sur la Taxonomie de l’UE, mais le
 Gérant de Portefeuille ne peut spécifier la part exacte des investissements du Compartiment
 alignés sur la Taxonomie de l’UE que lorsque des données pertinentes et fiables sont
+
+
 
 
 
@@ -44933,6 +44928,8 @@ _**nucléaire qui sont conformes à la Taxonomie de l'UE¹ ? #FT***_
 
 
 
+
+
 ¹ Les activités liées au gaz fossile et/ou au nucléaire ne seront conformes à la taxonomie de l'UE que si elles contribuent à limiter le changement
 climatique (« atténuation du changement climatique ») et ne causent de préjudice important à aucun objectif de la taxonomie de l'UE — voir la note
 explicative dans la marge de gauche. L'ensemble des critères applicables aux activités économiques dans les secteurs du gaz fossile et de l'énergie
@@ -45646,8 +45643,6 @@ d'émission de gaz à effet
 de serre correspondent
 aux meilleures
 performances réalisables.
-
-
 
 
 
@@ -48350,8 +48345,6 @@ d'émission de gaz à effet
 de serre correspondent
 aux meilleures
 performances réalisables.
-
-
 
 
 
@@ -51123,6 +51116,8 @@ performances réalisables.
 
 
 
+
+
 _**Quelle est la proportion minimale d’investissements dans des activités transitoires et**_
 _**habilitantes ?**_
 
@@ -53205,6 +53200,10 @@ performances réalisables.
 
 
 
+
+
+
+
 _**Quelle est la proportion minimale d’investissements dans des activités transitoires et**_
 _**habilitantes ?**_
 
@@ -53892,6 +53891,10 @@ d'émission de gaz à effet
 de serre correspondent
 aux meilleures
 performances réalisables.
+
+
+
+
 
 
 
@@ -55186,10 +55189,6 @@ financier investit.
 
 
 
-
-
-
-
 _**Comment l’utilisation de produits dérivés permet-elle d’atteindre l’objectif**_
 _**d’investissement durable ?**_
 
@@ -55868,6 +55867,11 @@ fossile
 ý NON
 
 
+
+
+
+
+
 _**Quelle est la proportion minimale d’investissements dans des activités transitoires et**_
 _**habilitantes ?**_
 
@@ -55886,8 +55890,6 @@ environnemental qui n’est pas aligné sur la Taxonomie de l’UE.
 
 Ces investissements durables pourraient être alignés sur la Taxonomie de l’UE, mais le
 Gérant de Portefeuille ne peut spécifier la part exacte des investissements du Compartiment
-
-
 
 
 
@@ -61985,27 +61987,10 @@ qui ne constituent pas des investissements durables.
 
 
 
-
-
-
-
-
-
-
-
-
-
 330 of 733
 
 
 --- PAGE 580 / 982 ---
-
-Le symbole représente
-des investissements
-durables ayant un
-objectif environnemental
-
-
 
 _**Comment l'utilisation de produits dérivés permet-elle d'atteindre les caractéristiques**_
 _**environnementales ou sociales promues par le produit financier ?**_
@@ -62046,6 +62031,13 @@ fossile
 ý NON
 
 
+
+
+
+Le symbole représente
+des investissements
+durables ayant un
+objectif environnemental
 
 
 
@@ -66134,8 +66126,6 @@ fossile
 
 
 
-
-
 ¹ Les activités liées au gaz fossile et/ou au nucléaire ne seront conformes à la taxonomie de l'UE que si elles contribuent à limiter le changement
 climatique (« atténuation du changement climatique ») et ne causent de préjudice important à aucun objectif de la taxonomie de l'UE — voir la note
 explicative dans la marge de gauche. L'ensemble des critères applicables aux activités économiques dans les secteurs du gaz fossile et de l'énergie
@@ -66838,8 +66828,6 @@ _**nucléaire qui sont conformes à la Taxonomie de l'UE¹ ? #FT***_
 ¨ Dans le gaz fossile ¨ Dans l'énergie nucléaire
 
 ý NON
-
-
 
 
 
@@ -67569,6 +67557,8 @@ d'émission de gaz à effet
 de serre correspondent
 aux meilleures
 performances réalisables.
+
+
 
 
 
@@ -75906,6 +75896,8 @@ performances réalisables.
 
 
 
+
+
 _**Quelle est la proportion minimale d’investissements dans des activités transitoires et**_
 _**habilitantes ?**_
 
@@ -77821,8 +77813,6 @@ _**nucléaire qui sont conformes à la Taxonomie de l'UE¹ ? #FT***_
 
 
 ý NON
-
-
 
 
 
@@ -81311,8 +81301,6 @@ d'émission de gaz à effet
 de serre correspondent
 aux meilleures
 performances réalisables.
-
-
 
 
 
@@ -88418,8 +88406,6 @@ qui ne constituent pas des investissements durables.
 
 
 
-
-
 ¹ Les activités liées au gaz fossile et/ou au nucléaire ne seront conformes à la taxonomie de l'UE que si elles contribuent à limiter le changement
 climatique (« atténuation du changement climatique ») et ne causent de préjudice important à aucun objectif de la taxonomie de l'UE — voir la note
 explicative dans la marge de gauche. L'ensemble des critères applicables aux activités économiques dans les secteurs du gaz fossile et de l'énergie
@@ -90604,6 +90590,8 @@ fossile
 
 
 qui ne constituent pas des investissements durables.
+
+
 
 
 
@@ -92827,6 +92815,8 @@ qui ne constituent pas des investissements durables.
 
 
 
+
+
 ¹ Les activités liées au gaz fossile et/ou au nucléaire ne seront conformes à la taxonomie de l'UE que si elles contribuent à limiter le changement
 climatique (« atténuation du changement climatique ») et ne causent de préjudice important à aucun objectif de la taxonomie de l'UE — voir la note
 explicative dans la marge de gauche. L'ensemble des critères applicables aux activités économiques dans les secteurs du gaz fossile et de l'énergie
@@ -93569,6 +93559,8 @@ qui ne constituent pas des investissements durables.
 
 
 
+
+
 ¹ Les activités liées au gaz fossile et/ou au nucléaire ne seront conformes à la taxonomie de l'UE que si elles contribuent à limiter le changement
 climatique (« atténuation du changement climatique ») et ne causent de préjudice important à aucun objectif de la taxonomie de l'UE — voir la note
 explicative dans la marge de gauche. L'ensemble des critères applicables aux activités économiques dans les secteurs du gaz fossile et de l'énergie
@@ -93599,6 +93591,8 @@ d'émission de gaz à effet
 de serre correspondent
 aux meilleures
 performances réalisables.
+
+
 
 
 
@@ -95053,8 +95047,6 @@ qui ne constituent pas des investissements durables.
 
 
 
-
-
 ¹ Les activités liées au gaz fossile et/ou au nucléaire ne seront conformes à la taxonomie de l'UE que si elles contribuent à limiter le changement
 climatique (« atténuation du changement climatique ») et ne causent de préjudice important à aucun objectif de la taxonomie de l'UE — voir la note
 explicative dans la marge de gauche. L'ensemble des critères applicables aux activités économiques dans les secteurs du gaz fossile et de l'énergie
@@ -95822,8 +95814,6 @@ d'émission de gaz à effet
 de serre correspondent
 aux meilleures
 performances réalisables.
-
-
 
 
 
