@@ -1,8 +1,8 @@
 {
   "doc": {
-    "md_path": "/Users/maximestocklin/Azure Hackathon/starter-solution-3/artifacts/intermediate/funds/fonds_md_pymu_pages/2_IE00BFNM3P36_iShares MSCI EM IMI Screened UCITS ETF.md",
+    "md_path": "/Users/maximestocklin/Azure Hackathon/esg-asset-management-use-case-mlg/data/intermediate/funds/2_IE00BFNM3P36_iShares MSCI EM IMI Screened UCITS ETF.md",
     "page_count": 831,
-    "generated_at": "2026-01-20T12:32:25.821323Z"
+    "generated_at": "2026-01-20T21:19:37.144941Z"
   },
   "product": {
     "isin": "IE00BFNM3P36",
@@ -63,7 +63,7 @@
             23
           ],
           "relevance": "annex",
-          "confidence": 0.95
+          "confidence": 0.9
         },
         {
           "chunk_id": "p23-p24",
@@ -118,7 +118,7 @@
             33
           ],
           "relevance": "annex",
-          "confidence": 0.95
+          "confidence": 0.9
         },
         {
           "chunk_id": "p33-p33",
@@ -188,10 +188,10 @@
             131
           ],
           "relevance": "annex",
-          "confidence": 0.95
+          "confidence": 0.9
         }
       ],
-      "max_confidence": 0.95,
+      "max_confidence": 0.9,
       "relevance": "annex",
       "text": "|iShares MSCI EM IMI Screened UCITS ETF|Up to 0.500%|"
     },
@@ -350,7 +350,7 @@
       ],
       "max_confidence": 0.95,
       "relevance": "direct",
-      "text": "|Col1|Col2|What environmental and/or social characteristics are promoted by this<br>financial product?|\n|---|---|---|\n|<br>||The Fund is passively managed and seeks to promote the following environmental and<br>social characteristics by tracking the performance of the MSCI EM IMI Screened Index,<br>its Benchmark Index:<br>1. exclusion of issuers involved in certain activities deemed to have negative<br>environmental and/or social outcomes;<br>2. exclusion of issuers deemed to have violated United Nations Global Compact<br>principles;<br>3. exclusion of issuers deemed to be involved in very severe ESG related<br>controversies;<br>4. exclusion of issuers deemed to be involved in severe or very severe<br>environmental controversies relating to biodiversity and land use and supply<br>chain management; and<br>5. targeted reduction in carbon emission intensity.|\n\n|Col1|Col2|What environmental and/or social characteristics are promoted by this<br>financial product?|\n|---|---|---|\n|<br>||The Fund is passively managed and seeks to promote the following environmental and<br>social characteristics by tracking the performance of the MSCI EM IMI Screened Index,<br>its Benchmark Index:<br>1. exclusion of issuers involved in certain activities deemed to have negative<br>environmental and/or social outcomes;<br>2. exclusion of issuers deemed to have violated United Nations Global Compact<br>principles;<br>3. exclusion of issuers deemed to be involved in very severe ESG related<br>controversies;<br>4. exclusion of issuers deemed to be involved in severe or very severe<br>environmental controversies relating to biodiversity and land use and supply<br>chain management; and<br>5. targeted reduction in carbon emission intensity."
+      "text": "|Col1|Col2|What environmental and/or social characteristics are promoted by this<br>financial product?|\n|---|---|---|\n|<br>||The Fund is passively managed and seeks to promote the following environmental and<br>social characteristics by tracking the performance of the MSCI EM IMI Screened Index,<br>its Benchmark Index:<br>1. exclusion of issuers involved in certain activities deemed to have negative<br>environmental and/or social outcomes;<br>2. exclusion of issuers deemed to have violated United Nations Global Compact<br>principles;<br>3. exclusion of issuers deemed to be involved in very severe ESG related<br>controversies;<br>4. exclusion of issuers deemed to be involved in severe or very severe<br>environmental controversies relating to biodiversity and land use and supply<br>chain management; and<br>5. targeted reduction in carbon emission intensity.|\n\nThe Fund is passively managed and seeks to promote the following environmental and social characteristics by tracking the performance of the MSCI EM IMI Screened Index, its Benchmark Index:\n1. exclusion of issuers involved in certain activities deemed to have negative environmental and/or social outcomes;\n2. exclusion of issuers deemed to have violated United Nations Global Compact principles;\n3. exclusion of issuers deemed to be involved in very severe ESG related controversies;\n4. exclusion of issuers deemed to be involved in severe or very severe environmental controversies relating to biodiversity and land use and supply chain management; and\n5. targeted reduction in carbon emission intensity."
     }
   ]
 }

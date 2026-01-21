@@ -1,0 +1,169 @@
+{
+  "doc": {
+    "md_path": "/Users/maximestocklin/Azure Hackathon/esg-asset-management-use-case-mlg/data/intermediate/funds/2_CH0429672576_Swisscanto (CH) BF Sustainable CHF.md",
+    "page_count": 132,
+    "generated_at": "2026-01-20T21:16:08.958735Z"
+  },
+  "product": {
+    "isin": "CH0429672576",
+    "name": "Swisscanto (CH) BF Sustainable CHF",
+    "aliases": []
+  },
+  "retrieval": {
+    "candidate_chunks": 0,
+    "kept_chunks": 9,
+    "regions": 7
+  },
+  "evidence_regions": [
+    {
+      "region_id": 1,
+      "start_page": 22,
+      "end_page": 23,
+      "sources": [
+        {
+          "chunk_id": "p22-p23",
+          "pages": [
+            22,
+            23
+          ],
+          "relevance": "direct",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.9,
+      "relevance": "direct",
+      "text": "Swisscanto (CH) Investment Fund I Swisscanto Fondsleitung AG\nProspekt mit integriertem Fondsvertrag 22/132\n\nSwisscanto (CH) Investment Fund I Swisscanto Fondsleitung AG\nProspekt mit integriertem Fondsvertrag 23/132"
+    },
+    {
+      "region_id": 2,
+      "start_page": 29,
+      "end_page": 30,
+      "sources": [
+        {
+          "chunk_id": "p29-p30",
+          "pages": [
+            29,
+            30
+          ],
+          "relevance": "direct",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.9,
+      "relevance": "direct",
+      "text": "Swisscanto (CH) Investment Fund I Swisscanto Fondsleitung AG\nProspekt mit integriertem Fondsvertrag 29/132"
+    },
+    {
+      "region_id": 3,
+      "start_page": 33,
+      "end_page": 34,
+      "sources": [
+        {
+          "chunk_id": "p33-p34",
+          "pages": [
+            33,
+            34
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "direct",
+      "text": "Swisscanto (CH) Investment Fund I Swisscanto Fondsleitung AG\nProspekt mit integriertem Fondsvertrag 33/132\n\n- Green Bonds und Sustainable Bonds müssen nicht ausgeschlossen werden. Bei einem Green Bond und bei einem\nSustainable Bond muss der Emittent die durch die Emission des Green bzw. Sustainable Bonds beschafften finanziellen Mittel zweckgebunden verwenden. Green Bonds dienen dabei der Kapitalbeschaffung für spezifische Aktivitäten\nzur Verringerung bzw. Verhinderung von negativen Auswirkungen auf die Umwelt. Sustainable Bonds dienen ebenfalls der Kapitalbeschaffung für spezifische Aktivitäten zur Verringerung bzw. Verhinderung von negativen Auswirkungen auf die Umwelt sowie zusätzlich auch der Kapitalbeschaffung für spezifische Aktivitäten zur Verringerung\nbzw. Verhinderung von negativen Auswirkungen auf die Gesellschaft. Anlagen in Green Bonds oder Sustainable\nBonds leisten damit einen Beitrag zu einer positiven Veränderung in Bezug auf das jeweilige Ausschlusskriterium.\n\n** Green Bonds, Social Bonds und Sustainable Bonds müssen nicht ausgeschlossen werden. Bei einem Green Bond,\nSocial Bond und bei einem Sustainable Bond muss der Emittent die durch die Emission des Green Bonds, Social\nBonds bzw. Sustainable Bonds beschafften finanziellen Mittel zweckgebunden verwenden. Green Bonds dienen dabei der Kapitalbeschaffung für spezifische Aktivitäten zur Verringerung bzw. Verhinderung von negativen Auswirkungen auf die Umwelt. Social Bonds dienen der Kapitalbeschaffung für spezifische Aktivitäten zur Verringerung\nbzw. Verhinderung von negativen Auswirkungen auf die Gesellschaft. Sustainable Bonds dienen ebenfalls der Kapitalbeschaffung für spezifische Aktivitäten zur Verringerung bzw. Verhinderung von negativen Auswirkungen auf die\nUmwelt sowie zusätzlich auch der Kapitalbeschaffung für spezifische Aktivitäten zur Verringerung bzw. Verhinderung von negativen Auswirkungen auf die Gesellschaft.\n\nZusätzlich zu den im Rahmen der Nachhaltigkeitspolitik ausgeschlossenen Emittenten können z.B. aus Risikoüberlegungen oder Reputationsgründen weitere Emittenten ausgeschlossen werden.\n\nDie Ausschlusskriterien bzw. Ausschlüsse werden laufend an neue Gegebenheiten und Erkenntnisse angepasst.\n\nDer Vermögensverwalter fokussiert sich mittels **thematischer Anlagen** auf Titel von Unternehmungen und zweckgebundene Finanzierungen (zum Beispiel Social, Green oder Sustainable Bonds), die gemäss Einschätzung des Vermögensverwalters einen Beitrag zur Erfüllung von wesentlichen Nachhaltigkeitszielen mit Bezug zu einem oder\nmehreren der 17 Nachhaltigkeitsziele der Vereinten Nationen (UN Sustainable Development Goals, UN SDGs) leisten\n(SDG-aligned Investing).\n\nDabei werden basierend auf Daten eines oder mehrerer externer Datenlieferanten (zum Beispiel MSCI ESG Research\nInc.) und/oder basierend auf der Unternehmensberichterstattung Produkte und Dienstleistungen von Unternehmungen und zweckgebundene Finanzierungen (zum Beispiel Social, Green oder Sustainable Bonds) hinsichtlich ihres Beitrages zur Erfüllung von wesentlichen vom Vermögensverwalter identifizierten nachhaltigen Investitionsthemen untersucht. Diese lassen sich einem oder mehreren der UN SDGs zuordnen. Für die Gesamtbewertung prüft der Vermögensverwalter nach Massgabe des Umsatzes, welcher Anteil der Geschäftstätigkeit einer Unternehmung sich positiv oder negativ auf eines oder mehrere der wesentlichen nachhaltigen Investitionsthemen auswirkt. Bei zweckgebundenen Finanzierungen (zum Beispiel Social, Green oder Sustainable Bonds) prüft der Vermögensverwalter, ob\nsich die dadurch beschafften finanziellen Mittel positiv auf eines oder mehrere der wesentlichen nachhaltigen Investitionsthemen auswirken. Nur Unternehmungen mit einer positiven Gesamtbewertung bzw. zweckgebundene Finanzierungen (zum Beispiel Social, Green oder Sustainable Bonds) gelten als Unternehmungen bzw. Anlagen, welche wesentliche nachhaltige Investitionsthemen unterstützen (sog. \"SDG-Leaders\").\n\nZwecks Diversifikation kann der Vermögensverwalter mittels **Best-in-Class** zudem in Titel investieren, die er hinsichtlich der Kriterien für eine nachhaltige Wirtschaftsweise (ESG-Kriterien: Environment, Social, Governance) anderweitig als vergleichsweise positiv einschätzt (sog. \"ESG-Leaders\"). Dabei trägt er den Teilaspekten Umwelt (\"E\" für\nEnvironment), Gesellschaft (\"S\" für Social) und gute Führung (\"G\" für Governance) Rechnung. Der Bereich Umwelt\numfasst zum Beispiel, ob eine Unternehmung ein Umweltmanagement-System betreibt, ob sie den ökologischen\nFussabdruck misst und diesen offenlegt. Im Bereich Gesellschaft geht es zum Beispiel um die Arbeitsbedingungen,"
+    },
+    {
+      "region_id": 4,
+      "start_page": 41,
+      "end_page": 41,
+      "sources": [
+        {
+          "chunk_id": "p41-p41",
+          "pages": [
+            41
+          ],
+          "relevance": "annex",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.9,
+      "relevance": "annex",
+      "text": "Swisscanto (CH) Bond\nFund Sustainable CHF"
+    },
+    {
+      "region_id": 5,
+      "start_page": 64,
+      "end_page": 66,
+      "sources": [
+        {
+          "chunk_id": "p64-p65",
+          "pages": [
+            64,
+            65
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p65-p66",
+          "pages": [
+            65,
+            66
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "|Swisscanto (CH) Bond<br>Fund Sustainable CHF|BA CHF|A|42967257|CH0429672576|CHF|CHF|2.50%<br>1.00%|1.00%|15.00 Uhr|T|T+1|T+2|T+2|\n\n|Swisscanto (CH) Bond<br>Fund Sustainable CHF|BA CHF|A|42967257|CH0429672576|CHF|CHF|2.50%<br>1.00%|1.00%|15.00 Uhr|T|T+1|T+2|T+2|"
+    },
+    {
+      "region_id": 6,
+      "start_page": 89,
+      "end_page": 91,
+      "sources": [
+        {
+          "chunk_id": "p89-p90",
+          "pages": [
+            89,
+            90
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p90-p91",
+          "pages": [
+            90,
+            91
+          ],
+          "relevance": "direct",
+          "confidence": 0.9
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "direct",
+      "text": "B Swisscanto (CH) Bond Fund Sustainable CHF\nDas Anlageziel dieses Teilvermögens besteht hauptsächlich darin, laufenden Ertrag mit langfristiger Erhaltung\ndes Kapitals unter Berücksichtigung der für dieses Teilvermögen anwendbaren Nachhaltigkeitspolitik\n\"Sustainable\" des Vermögensverwalters zu erzielen.\n\nDas Teilvermögen wird in Anlehnung an den in der Tabelle zum Prospekt genannten Referenzindex aktiv verwaltet, wobei von den Anlagen im Referenzindex abgewichen werden kann.\n\nDie Fondsleitung investiert das Vermögen des Teilvermögens in die gemäss § 8 Ziff. 1 zulässigen Anlagen und\nberücksichtigt die nachfolgenden Vorgaben. In die einzelnen Anlagekategorien dürfen höchstens die in der\nTabelle aufgeführten Anteile des Vermögens des Teilvermögens investiert werden.\n\nB Swisscanto (CH) Bond Fund Sustainable CHF\nDas Anlageziel dieses Teilvermögens besteht hauptsächlich darin, laufenden Ertrag mit langfristiger Erhaltung\ndes Kapitals unter Berücksichtigung der für dieses Teilvermögen anwendbaren Nachhaltigkeitspolitik\n\"Sustainable\" des Vermögensverwalters zu erzielen.\n\nDas Teilvermögen wird in Anlehnung an den in der Tabelle zum Prospekt genannten Referenzindex aktiv verwaltet, wobei von den Anlagen im Referenzindex abgewichen werden kann.\n\nDie Fondsleitung investiert das Vermögen des Teilvermögens in die gemäss § 8 Ziff. 1 zulässigen Anlagen und\nberücksichtigt die nachfolgenden Vorgaben. In die einzelnen Anlagekategorien dürfen höchstens die in der\nTabelle aufgeführten Anteile des Vermögens des Teilvermögens investiert werden."
+    },
+    {
+      "region_id": 7,
+      "start_page": 124,
+      "end_page": 125,
+      "sources": [
+        {
+          "chunk_id": "p124-p125",
+          "pages": [
+            124,
+            125
+          ],
+          "relevance": "annex",
+          "confidence": 0.85
+        }
+      ],
+      "max_confidence": 0.85,
+      "relevance": "annex",
+      "text": "Swisscanto (CH) Bond\n\nFund Sustainable CHF"
+    }
+  ]
+}

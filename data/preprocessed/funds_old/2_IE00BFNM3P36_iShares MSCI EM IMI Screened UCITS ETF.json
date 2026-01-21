@@ -1,0 +1,356 @@
+{
+  "doc": {
+    "md_path": "/Users/maximestocklin/Azure Hackathon/starter-solution-3/artifacts/intermediate/funds/fonds_md_pymu_pages/2_IE00BFNM3P36_iShares MSCI EM IMI Screened UCITS ETF.md",
+    "page_count": 831,
+    "generated_at": "2026-01-20T12:32:25.821323Z"
+  },
+  "product": {
+    "isin": "IE00BFNM3P36",
+    "name": "iShares MSCI EM IMI Screened UCITS ETF",
+    "aliases": []
+  },
+  "retrieval": {
+    "candidate_chunks": 0,
+    "kept_chunks": 22,
+    "regions": 15
+  },
+  "evidence_regions": [
+    {
+      "region_id": 1,
+      "start_page": 10,
+      "end_page": 10,
+      "sources": [
+        {
+          "chunk_id": "p10-p10",
+          "pages": [
+            10
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "iShares MSCI EM IMI Screened UCITS ETF"
+    },
+    {
+      "region_id": 2,
+      "start_page": 16,
+      "end_page": 16,
+      "sources": [
+        {
+          "chunk_id": "p16-p16",
+          "pages": [
+            16
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "iShares MSCI EM IMI Screened UCITS ETF"
+    },
+    {
+      "region_id": 3,
+      "start_page": 22,
+      "end_page": 24,
+      "sources": [
+        {
+          "chunk_id": "p22-p23",
+          "pages": [
+            22,
+            23
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p23-p24",
+          "pages": [
+            23,
+            24
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM IMI Screened UCITS ETF|USD|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|L|L|\n\n|iShares MSCI EM IMI Screened UCITS ETF|USD|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|L|L|"
+    },
+    {
+      "region_id": 4,
+      "start_page": 26,
+      "end_page": 27,
+      "sources": [
+        {
+          "chunk_id": "p26-p27",
+          "pages": [
+            26,
+            27
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p27-p27",
+          "pages": [
+            27
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM IMI Screened UCITS ETF|USD|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|-|-|\n\n|iShares MSCI EM IMI Screened UCITS ETF|USD|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|-|-|"
+    },
+    {
+      "region_id": 5,
+      "start_page": 32,
+      "end_page": 33,
+      "sources": [
+        {
+          "chunk_id": "p32-p33",
+          "pages": [
+            32,
+            33
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p33-p33",
+          "pages": [
+            33
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "iShares MSCI EM IMI Screened UCITS ETF\n\niShares MSCI EM IMI Screened UCITS ETF"
+    },
+    {
+      "region_id": 6,
+      "start_page": 76,
+      "end_page": 77,
+      "sources": [
+        {
+          "chunk_id": "p76-p76",
+          "pages": [
+            76
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p77-p77",
+          "pages": [
+            77
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "direct",
+      "text": "_**iShares MSCI EM IMI Screened UCITS ETF**_\n\n_Investment Objective_\nThe investment objective of the Fund is to seek to provide investors with a total return, taking into account both\ncapital and income returns, which reflects the return of the MSCI EM IMI Screened Index.\n\n_Investment Policy_\nIn order to achieve this investment objective, the investment policy of the Fund is to invest in a portfolio of equity\nsecurities that as far as possible and practicable consists of the component securities of the MSCI EM IMI Screened\nIndex, the Fund’s Benchmark Index. The Fund intends to replicate the constituents of the Benchmark Index by\nholding all the securities comprising the Benchmark Index in a similar proportion to their weightings in the\nBenchmark Index. **In order to replicate its Benchmark Index, this Fund may invest up to 20% of its Net**\n**Asset Value in shares issued by the same body. This limit may be raised to 35% for a single issuer**\n**when exceptional market conditions apply (as set out in section 4 of Schedule III).**\n\nIt is intended that the Fund’s direct investments will only be in securities of issuers that comply with the index provider’s\nenvironmental, social and governance (“ESG”) requirements.\n\nThe Fund's direct investments will, at the time of purchase, comply with the ESG requirements of the Fund's\nBenchmark Index. The Fund may hold securities which do not comply with the ESG requirements of the Fund's\nBenchmark Index until such time as the relevant securities cease to form part of the Benchmark Index and it is\npossible and practicable (in the Investment Manager's view) to liquidate the position.\n\nFor the purposes of complying with AMF ESG Rules, the Fund will adopt a binding and significantly engaging ESG\nintegration approach to sustainable investing. As part of this approach, the Fund will aim to invest in a portfolio of\nsecurities that, as far as possible and practicable, consists of the component securities of the Benchmark Index.\nThe Benchmark Index screens issuers based on their carbon emissions and its exposure to carbon emissions is\nreduced compared to the Parent Index (as defined below). More than 90% of the net assets of the Fund, excluding\nCash Holdings and daily dealing money market collective investment schemes, are rated or analysed in accordance\nwith the ESG criteria of the Benchmark Index. For FDI, any such analyses will apply only to the underlying securities.\nBy adopting the ESG methodology of the Benchmark Index, the Fund applies the extra-financial indicator upgrade\napproach for the purposes of the AMF ESG Rules, which means that the weighted average environmental indicator\nof the Fund (being the relevant extra-financial indicator of the Fund) will be at least 20% better than the weighted\naverage environmental indicator of the Parent Index based on a reduction of carbon emission intensity.\n\nThe Base Currency of iShares MSCI EM IMI Screened UCITS ETF is US Dollar ($).\n\n_Benchmark Index_\nThe MSCI EM IMI Screened Index measures the performance of a sub-set of equity securities within the MSCI Emerging Markets Investable Market Index (IMI) (the “ **Parent Index** ”) which excludes issuers from the Parent Index based on the index provider's ESG exclusionary criteria.\n\nThe Benchmark Index excludes issuers from the Parent Index, which are defined by the index provider as: being associated with controversial weapons and nuclear weapons; producing tobacco or civilian firearms; deriving their revenues (above a threshold specified by the index provider) from (i) thermal coal based power generation, (ii) the distribution, retail and supply of tobacco related products, (iii) the distribution of civilian firearms, (iv) fossil fuel extraction, (v) the production or distribution of palm oil, or (vi) the extraction of arctic oil and gas; and companies that are classified as violating United Nations Global Compact principles (which are widely accepted corporate sustainability principles that meet fundamental responsibilities in areas such as anti-corruption, human rights, labour and environmental). The remaining securities are then weighted by their free-float adjusted market capitalisation.\n\nThe Benchmark Index also excludes companies which are identified by the index provider as being involved in controversies that have a negative ESG impact on their operations and/or products and services based on an MSCI ESG controversy score (“MSCI ESG Controversy Score”). The minimum MSCI ESG Controversy Score set by the index provider to determine eligibility for inclusion in the Benchmark Index can be found at the index provider’s website https://www.msci.com/index-methodology.\n\nFollowing the application of the above exclusionary criteria, companies may, where necessary, be further excluded on the basis of their level of carbon emission intensity in order for the Benchmark Index to reach the level of the reduction of carbon emission intensity relative to the Parent Index set by the index provider.\n\nThe Parent Index measures the performance of large, mid and small capitalisation stocks across emerging markets countries which comply with MSCI's size, liquidity and free-float criteria. The Parent Index covers approximately 99% of the free-float adjusted market capitalisation in each country. The Fund may trade China A Shares via Stock Connect. The Benchmark Index is free-float adjusted market capitalisation weighted and rebalances on a quarterly basis. In addition, companies which have been identified as having a ‘red’ MSCI ESG controversy flag, or which have been classified as violating United Nations Global Compact principles, may also be removed from the Benchmark Index in between index rebalances, in accordance with the index methodology.\n\nNew securities will only be added to the Benchmark Index if they are added to the Parent Index and meet the index provider's ESG exclusionary criteria.\n\nFurther details regarding the Benchmark Index (including its constituents) are available on the index provider’s website at https://www.msci.com/indexes/ishares and https://www.msci.com/constituents."
+    },
+    {
+      "region_id": 7,
+      "start_page": 127,
+      "end_page": 127,
+      "sources": [
+        {
+          "chunk_id": "p127-p127",
+          "pages": [
+            127
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "iShares MSCI EM IMI Screened UCITS ETF"
+    },
+    {
+      "region_id": 8,
+      "start_page": 131,
+      "end_page": 131,
+      "sources": [
+        {
+          "chunk_id": "p131-p131",
+          "pages": [
+            131
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM IMI Screened UCITS ETF|Up to 0.500%|"
+    },
+    {
+      "region_id": 9,
+      "start_page": 134,
+      "end_page": 135,
+      "sources": [
+        {
+          "chunk_id": "p134-p135",
+          "pages": [
+            134,
+            135
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM IMI Screened UCITS ETF|0%-24%|27%|"
+    },
+    {
+      "region_id": 10,
+      "start_page": 198,
+      "end_page": 200,
+      "sources": [
+        {
+          "chunk_id": "p198-p199",
+          "pages": [
+            198,
+            199
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p199-p200",
+          "pages": [
+            199,
+            200
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM IMI Screened UCITS ETF|11.00 pm|4.00 am***|\n\n|iShares MSCI EM IMI Screened UCITS ETF|11.00 pm|4.00 am***|"
+    },
+    {
+      "region_id": 11,
+      "start_page": 213,
+      "end_page": 213,
+      "sources": [
+        {
+          "chunk_id": "p213-p213",
+          "pages": [
+            213
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM IMI Screened UCITS ETF|Unhedged Share Classes|0.18%|\n|iShares MSCI EM IMI Screened UCITS ETF|Currency Hedged Share Classes|Up to 1.00%*|"
+    },
+    {
+      "region_id": 12,
+      "start_page": 217,
+      "end_page": 217,
+      "sources": [
+        {
+          "chunk_id": "p217-p217",
+          "pages": [
+            217
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM IMI Screened UCITS ETF|Semi-Annually|June and December|"
+    },
+    {
+      "region_id": 13,
+      "start_page": 245,
+      "end_page": 247,
+      "sources": [
+        {
+          "chunk_id": "p245-p246",
+          "pages": [
+            245,
+            246
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p246-p247",
+          "pages": [
+            246,
+            247
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "|iShares MSCI EM IMI Screened UCITS ETF|51%|\n\n|iShares MSCI EM IMI Screened UCITS ETF|51%|"
+    },
+    {
+      "region_id": 14,
+      "start_page": 259,
+      "end_page": 259,
+      "sources": [
+        {
+          "chunk_id": "p259-p259",
+          "pages": [
+            259
+          ],
+          "relevance": "annex",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "annex",
+      "text": "ISHARES MSCI EM IMI SCREENED UCITS ETF"
+    },
+    {
+      "region_id": 15,
+      "start_page": 468,
+      "end_page": 470,
+      "sources": [
+        {
+          "chunk_id": "p468-p470",
+          "pages": [
+            468,
+            469,
+            470
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        },
+        {
+          "chunk_id": "p470-p470",
+          "pages": [
+            470
+          ],
+          "relevance": "direct",
+          "confidence": 0.95
+        }
+      ],
+      "max_confidence": 0.95,
+      "relevance": "direct",
+      "text": "|Col1|Col2|What environmental and/or social characteristics are promoted by this<br>financial product?|\n|---|---|---|\n|<br>||The Fund is passively managed and seeks to promote the following environmental and<br>social characteristics by tracking the performance of the MSCI EM IMI Screened Index,<br>its Benchmark Index:<br>1. exclusion of issuers involved in certain activities deemed to have negative<br>environmental and/or social outcomes;<br>2. exclusion of issuers deemed to have violated United Nations Global Compact<br>principles;<br>3. exclusion of issuers deemed to be involved in very severe ESG related<br>controversies;<br>4. exclusion of issuers deemed to be involved in severe or very severe<br>environmental controversies relating to biodiversity and land use and supply<br>chain management; and<br>5. targeted reduction in carbon emission intensity.|\n\n|Col1|Col2|What environmental and/or social characteristics are promoted by this<br>financial product?|\n|---|---|---|\n|<br>||The Fund is passively managed and seeks to promote the following environmental and<br>social characteristics by tracking the performance of the MSCI EM IMI Screened Index,<br>its Benchmark Index:<br>1. exclusion of issuers involved in certain activities deemed to have negative<br>environmental and/or social outcomes;<br>2. exclusion of issuers deemed to have violated United Nations Global Compact<br>principles;<br>3. exclusion of issuers deemed to be involved in very severe ESG related<br>controversies;<br>4. exclusion of issuers deemed to be involved in severe or very severe<br>environmental controversies relating to biodiversity and land use and supply<br>chain management; and<br>5. targeted reduction in carbon emission intensity."
+    }
+  ]
+}

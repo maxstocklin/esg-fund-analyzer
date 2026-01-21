@@ -5,13 +5,13 @@ import re
 import unicodedata
 from typing import List, Dict, Any
 
-from data_structures import (
+from src.esg_funds_analysis.funds.data_structures import (
     Chunk,
     ScanDecision,
     VerifyDecision,
     GraphState,
 )
-from prompts import (
+from src.esg_funds_analysis.funds.prompts import (
     render_verify_prompt,
     render_scan_prompt,
 )
@@ -489,7 +489,6 @@ def retrieve_chunks(state: GraphState) -> GraphState:
     md_path = state.get("md_path")
 
     if md_text is None:
-        print("woop")
         if not md_path:
             raise ValueError(
                 "Missing markdown input. Provide either: "

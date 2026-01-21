@@ -1,8 +1,8 @@
 {
   "doc": {
-    "md_path": "/Users/maximestocklin/Azure Hackathon/starter-solution-3/artifacts/intermediate/funds/fonds_md_pymu_pages/2_IE00BHZPJ239_iShares MSCI Emerging Markets ESG Enhanced CTB UCITS ETF.md",
+    "md_path": "/Users/maximestocklin/Azure Hackathon/esg-asset-management-use-case-mlg/data/intermediate/funds/2_IE00BHZPJ239_iShares MSCI Emerging Markets ESG Enhanced CTB UCITS ETF.md",
     "page_count": 668,
-    "generated_at": "2026-01-20T12:34:55.430211Z"
+    "generated_at": "2026-01-20T21:22:00.410001Z"
   },
   "product": {
     "isin": "IE00BHZPJ239",
@@ -99,10 +99,10 @@
             23
           ],
           "relevance": "annex",
-          "confidence": 0.9
+          "confidence": 0.95
         }
       ],
-      "max_confidence": 0.9,
+      "max_confidence": 0.95,
       "relevance": "annex",
       "text": "|iShares MSCI EM ESG Enhanced CTB UCITS ETF|USD|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|L|L|\n\n|iShares MSCI EM ESG Enhanced CTB UCITS ETF|USD|Y|Y|Y|Y|Y|Y|Y|Y|Y|Y|L|L|"
     },
@@ -143,8 +143,8 @@
           "pages": [
             31
           ],
-          "relevance": "direct",
-          "confidence": 0.95
+          "relevance": "annex",
+          "confidence": 0.9
         }
       ],
       "max_confidence": 0.95,
@@ -198,10 +198,10 @@
             102
           ],
           "relevance": "annex",
-          "confidence": 0.9
+          "confidence": 0.95
         }
       ],
-      "max_confidence": 0.9,
+      "max_confidence": 0.95,
       "relevance": "annex",
       "text": "|iShares MSCI EM ESG Enhanced CTB UCITS ETF|Up to 0.500%|"
     },
@@ -240,7 +240,7 @@
       ],
       "max_confidence": 0.95,
       "relevance": "direct",
-      "text": "_Additional risks specific to iShares MSCI EM ESG Enhanced CTB UCITS ETF, iShares MSCI EMU ESG Enhanced CTB UCITS ETF, iShares MSCI Europe ESG Enhanced CTB UCITS ETF, iShares MSCI Japan ESG Enhanced CTB UCITS ETF, iShares MSCI USA ESG Enhanced CTB UCITS ETF and iShares MSCI World ESG Enhanced CTB UCITS ETF_\n\nThe Benchmark Index is labelled by the index provider as an EU Climate Transition benchmark within the meaning of the Benchmarks Regulation. The Benchmark Index seeks to provide exposure to a portfolio that is on a trajectory towards reducing carbon emissions in a manner consistent with the long-term global warming objectives of the Paris Agreement.\n\nScreening of issuers for inclusion within the Benchmark Index is carried out by the index provider based on the index provider’s ESG ratings and / or screening criteria. This may be dependent upon information and data obtained from third-party data providers which may on occasion be incomplete, inaccurate or inconsistent. As certain climate transition targets of the Climate Transition benchmarks are forward looking, it is especially difficult to ensure and/or ascertain that the relevant issuers will be able to achieve such climate transition targets and, by extension, that the relevant Benchmark Index, and the Fund tracking such Benchmark Index, will also be able to achieve such targets. None of the Fund, the Manager nor the Investment Manager makes any representation or warranty, express or implied, with respect to the fairness, correctness, accuracy, reasonableness or completeness of the index provider’s information/data providers, ESG ratings, screening criteria or the way they are implemented. In the event that the status of a security previously deemed eligible for inclusion in the Benchmark Index should change, none of the Fund, the Manager nor the Investment Manager accepts liability in relation to such change. For the avoidance of doubt, none of the Fund, the Manager nor the Investment Manager is responsible for monitoring the securities that comprise the Benchmark Index against the screening criteria applied by the index provider or assessing the validity of the ESG ratings given by the index provider to each security, or assessing the validity of any label attributed to the Benchmark Index by the index provider."
+      "text": "_Additional risks specific to iShares MSCI EM ESG Enhanced CTB UCITS ETF, iShares MSCI EMU ESG Enhanced CTB_ _UCITS ETF, iShares MSCI Europe ESG Enhanced CTB UCITS ETF, iShares MSCI Japan ESG Enhanced CTB UCITS_ _ETF, iShares MSCI USA ESG Enhanced CTB UCITS ETF and iShares MSCI World ESG Enhanced CTB UCITS ETF_\n\nThe Benchmark Index is labelled by the index provider as an EU Climate Transition benchmark within the meaning of the Benchmarks Regulation. The Benchmark Index seeks to provide exposure to a portfolio that is on a trajectory towards reducing carbon emissions in a manner consistent with the long-term global warming objectives of the Paris Agreement.\n\nScreening of issuers for inclusion within the Benchmark Index is carried out by the index provider based on the index provider’s ESG ratings and / or screening criteria. This may be dependent upon information and data obtained from third-party data providers which may on occasion be incomplete, inaccurate or inconsistent. As certain climate transition targets of the Climate Transition benchmarks are forward looking, it is especially difficult to ensure and/or ascertain that the relevant issuers will be able to achieve such climate transition targets and, by extension, that the relevant Benchmark Index, and the Fund tracking such Benchmark Index, will also be able to achieve such targets. None of the Fund, the Manager nor the Investment Manager makes any representation or warranty, express or implied, with respect to the fairness, correctness, accuracy, reasonableness or completeness of the index provider’s information/data providers, ESG ratings, screening criteria or the way they are implemented. In the event that the status of a security previously deemed eligible for inclusion in the Benchmark Index should change, none of the Fund, the Manager nor the Investment Manager accepts liability in relation to such change. For the avoidance of doubt, none of the Fund, the Manager nor the Investment Manager is responsible for monitoring the securities that comprise the Benchmark Index against the screening criteria applied by the index provider or assessing the validity of the ESG ratings given by the index provider to each security, or assessing the validity of any label attributed to the Benchmark Index by the index provider."
     },
     {
       "region_id": 12,
@@ -300,10 +300,10 @@
             177
           ],
           "relevance": "annex",
-          "confidence": 0.95
+          "confidence": 0.9
         }
       ],
-      "max_confidence": 0.95,
+      "max_confidence": 0.9,
       "relevance": "annex",
       "text": "|iShares MSCI EM ESG Enhanced CTB UCITS ETF|Unhedged Share Classes|0.23%|\n|iShares MSCI EM ESG Enhanced CTB UCITS ETF|Currency Hedged Share Classes|Up to 1.00%*|"
     },
@@ -327,7 +327,7 @@
             180
           ],
           "relevance": "annex",
-          "confidence": 0.9
+          "confidence": 0.95
         }
       ],
       "max_confidence": 0.95,
@@ -383,7 +383,7 @@
             373
           ],
           "relevance": "direct",
-          "confidence": 0.95
+          "confidence": 0.9
         },
         {
           "chunk_id": "p373-p373",
@@ -396,7 +396,7 @@
       ],
       "max_confidence": 0.95,
       "relevance": "direct",
-      "text": "|Col1|Col2|What environmental and/or social characteristics are promoted by this<br>financial product?|\n|---|---|---|\n|<br>||The Fund is passively managed and seeks to promote the following environmental and<br>social characteristics by tracking the performance of the MSCI EM ESG Enhanced Focus<br>CTB Index, its Benchmark Index:<br>1.<br>exclusion of issuers deemed to be involved in certain activities considered to<br>have negative environmental and/or social outcomes;<br>2.<br>exclusion of issuers deemed to have violated United Nations Global Compact<br>principles;<br>3.<br>exclusion of issuers deemed to be involved in very severe ESG related<br>controversies or severe environmental controversies;<br>4.<br>exposure to issuers with higher environmental, social and governance (ESG)<br>scores;|\n\n|Col1|Col2|What environmental and/or social characteristics are promoted by this<br>financial product?|\n|---|---|---|\n|<br>||The Fund is passively managed and seeks to promote the following environmental and<br>social characteristics by tracking the performance of the MSCI EM ESG Enhanced Focus<br>CTB Index, its Benchmark Index:<br>1.<br>exclusion of issuers deemed to be involved in certain activities considered to<br>have negative environmental and/or social outcomes;<br>2.<br>exclusion of issuers deemed to have violated United Nations Global Compact<br>principles;<br>3.<br>exclusion of issuers deemed to be involved in very severe ESG related<br>controversies or severe environmental controversies;<br>4.<br>exposure to issuers with higher environmental, social and governance (ESG)<br>scores;|"
+      "text": "|Col1|Col2|What environmental and/or social characteristics are promoted by this<br>financial product?|\n|---|---|---|\n|<br>||The Fund is passively managed and seeks to promote the following environmental and<br>social characteristics by tracking the performance of the MSCI EM ESG Enhanced Focus<br>CTB Index, its Benchmark Index:<br>1.<br>exclusion of issuers deemed to be involved in certain activities considered to<br>have negative environmental and/or social outcomes;<br>2.<br>exclusion of issuers deemed to have violated United Nations Global Compact<br>principles;<br>3.<br>exclusion of issuers deemed to be involved in very severe ESG related<br>controversies or severe environmental controversies;<br>4.<br>exposure to issuers with higher environmental, social and governance (ESG)<br>scores;|\n\nThe Fund is passively managed and seeks to promote the following environmental and social characteristics by tracking the performance of the MSCI EM ESG Enhanced Focus CTB Index, its Benchmark Index: 1. exclusion of issuers deemed to be involved in certain activities considered to have negative environmental and/or social outcomes; 2. exclusion of issuers deemed to have violated United Nations Global Compact principles; 3. exclusion of issuers deemed to be involved in very severe ESG related controversies or severe environmental controversies; 4. exposure to issuers with higher environmental, social and governance (ESG) scores;"
     },
     {
       "region_id": 19,

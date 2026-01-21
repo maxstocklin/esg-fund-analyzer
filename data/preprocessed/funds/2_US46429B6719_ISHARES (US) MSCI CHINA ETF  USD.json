@@ -1,8 +1,8 @@
 {
   "doc": {
-    "md_path": "/Users/maximestocklin/Azure Hackathon/starter-solution-3/artifacts/intermediate/funds/fonds_md_pymu_pages/2_US46429B6719_ISHARES (US) MSCI CHINA ETF  USD.md",
+    "md_path": "/Users/maximestocklin/Azure Hackathon/esg-asset-management-use-case-mlg/data/intermediate/funds/2_US46429B6719_ISHARES (US) MSCI CHINA ETF  USD.md",
     "page_count": 168,
-    "generated_at": "2026-01-20T12:48:35.961097Z"
+    "generated_at": "2026-01-20T21:34:42.169484Z"
   },
   "product": {
     "isin": "US46429B6719",
@@ -11,7 +11,7 @@
   },
   "retrieval": {
     "candidate_chunks": 0,
-    "kept_chunks": 8,
+    "kept_chunks": 9,
     "regions": 5
   },
   "evidence_regions": [
@@ -37,7 +37,7 @@
     {
       "region_id": 2,
       "start_page": 121,
-      "end_page": 122,
+      "end_page": 123,
       "sources": [
         {
           "chunk_id": "p121-p122",
@@ -55,11 +55,19 @@
           ],
           "relevance": "direct",
           "confidence": 0.95
+        },
+        {
+          "chunk_id": "p123-p123",
+          "pages": [
+            123
+          ],
+          "relevance": "annex",
+          "confidence": 0.8
         }
       ],
       "max_confidence": 0.95,
       "relevance": "direct",
-      "text": "iShares MSCI China ETF MSCI China Index The iShares MSCI China ETF seeks to track the investment results of an index composed of Chinese equities that are available to international investors.\n\niShares MSCI China ETF MSCI China Index The iShares MSCI China ETF seeks to track the investment results of an index composed of Chinese equities that are available to international investors."
+      "text": "iShares MSCI China ETF MSCI China Index The iShares MSCI China ETF seeks to track the investment results of an index composed of Chinese equities that are available to international investors.\n\niShares MSCI China ETF MSCI China Index The iShares MSCI China ETF seeks to track the investment results of an index composed of Chinese equities that are available to international investors.\n\niShares MSCI China ETF"
     },
     {
       "region_id": 3,
@@ -98,10 +106,10 @@
             154
           ],
           "relevance": "annex",
-          "confidence": 0.8
+          "confidence": 0.85
         }
       ],
-      "max_confidence": 0.8,
+      "max_confidence": 0.85,
       "relevance": "annex",
       "text": "iShares MSCI China ETF"
     },

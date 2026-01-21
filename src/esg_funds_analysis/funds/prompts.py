@@ -1,7 +1,5 @@
 def render_scan_prompt(isin: str, name: str, aliases: list[str], chunk_text: str) -> str:
-    return f"""You're 
-
-You scan a prospectus chunk to see if it mentions the product.
+    return f"""You scan a prospectus chunk to see if it mentions the product.
 
 Target product:
 - ISIN: {isin}

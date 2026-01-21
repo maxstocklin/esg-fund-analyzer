@@ -21,20 +21,6 @@ def load_params(path: str = "params.yaml") -> dict:
         return yaml.safe_load(f)
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 #!/usr/bin/env python3
 import argparse
 from pathlib import Path
