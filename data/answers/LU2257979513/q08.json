@@ -1,0 +1,22 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds spécifie des objectifs de durabilité en se concentrant sur la transition énergétique et écologique, et il mesure sa contribution à ces objectifs à travers des indicateurs spécifiques tels que la mesure d'impact sur le changement climatique et l'alignement avec l'accord de Paris.",
+  "sources": [
+    {
+      "region_id": 4,
+      "pages": "126-128",
+      "quote": "Le Compartiment a pour objectif l’investissement durable au sens de l’article 9 du Règlement SFDR ; il est soumis aux exigences de publication d’informations dudit article 9."
+    },
+    {
+      "region_id": 2,
+      "pages": "62",
+      "quote": "la mesure d'impact du Compartiment s'effectuera au travers de la mesure de sa contribution « Changement Climatique »."
+    }
+  ],
+  "_meta": {
+    "isin": "LU2257979513",
+    "fund_name": "Mandarine Global Transition",
+    "fund_pack": "data/preprocessed/funds/2_LU2257979513_Mandarine Global Transition.json",
+    "question_id": "q08"
+  }
+}

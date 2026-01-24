@@ -1,0 +1,11 @@
+{
+  "answer": "insufficient",
+  "reasoning": "La documentation du fonds ne fournit pas d'informations claires sur le cadre de référence spécifique pour les objectifs de durabilité. Bien qu'il soit mentionné que le fonds suit une politique de durabilité, les détails sur les critères adoptés ou les objectifs spécifiques ne sont pas fournis.",
+  "sources": [],
+  "_meta": {
+    "isin": "CH0429672576",
+    "fund_name": "Swisscanto (CH) BF Sustainable CHF",
+    "fund_pack": "data/preprocessed/funds/2_CH0429672576_Swisscanto (CH) BF Sustainable CHF.json",
+    "question_id": "q04"
+  }
+}

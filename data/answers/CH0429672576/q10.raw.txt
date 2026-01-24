@@ -1,0 +1,5 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided descriptions do not specify whether at least 70% of the fund's investments align with defined sustainability objectives or if specific sustainability indicators are used to measure and control these objectives. Additionally, there is no clear indication of the fund's adherence to the sustainability policy or the specific sustainability goals it aims to achieve.",
+  "sources": []
+}

@@ -1,0 +1,11 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided excerpts do not specify any clear sustainability objectives or goals that the ELEVA European Selection Fund pursues. While there are mentions of sustainable investments and environmental characteristics, there are no defined objectives of sustainability that meet the regulatory requirements.",
+  "sources": [],
+  "_meta": {
+    "isin": "LU1111643711",
+    "fund_name": "Eleva European Selection",
+    "fund_pack": "data/preprocessed/funds/2_LU1111643711_Eleva European Selection.json",
+    "question_id": "q08"
+  }
+}

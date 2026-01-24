@@ -1,0 +1,11 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds BCV Swiss Franc Credit Bonds ESG intègre des critères environnementaux, sociaux et de gouvernance (ESG) dans le processus de sélection des investissements, visant à améliorer les paramètres ESG du portefeuille. Cela indique un alignement avec des objectifs de durabilité.",
+  "sources": [
+    {
+      "region_id": 7,
+      "pages": "54",
+      "quote": "les critères environnementaux, sociaux et de gouvernance (ESG) sont intégrés dans le processus de sélection des investissements et de construction du portefeuille."
+    }
+  ]
+}

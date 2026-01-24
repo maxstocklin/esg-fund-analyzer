@@ -1,0 +1,5 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided descriptions of the iShares MSCI China ETF do not include any information regarding a framework for sustainability objectives or any specific sustainability goals that the fund pursues. There are no references to criteria adopted by public bodies, NGOs, or industry practices related to sustainability.",
+  "sources": []
+}

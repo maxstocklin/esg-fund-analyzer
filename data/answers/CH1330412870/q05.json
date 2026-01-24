@@ -1,0 +1,22 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds a défini des indicateurs de durabilité en se basant sur les critères environnementaux, sociaux et de gouvernance (ESG) pour la sélection des composants de l'indice Swiss Responsible Equity Index. La méthodologie utilisée pour évaluer ces critères est fournie par la société ETHOS SERVICES SA, qui attribue une note ESG aux entreprises composant l'indice.",
+  "sources": [
+    {
+      "region_id": 6,
+      "pages": "22-23",
+      "quote": "L’indice Swiss Responsible Equity Index (SREI) mesure l’évolution des actions suisses sur la base d’une évaluation ESG fournie par la société ETHOS SERVICES SA (www.ethosfund.ch)."
+    },
+    {
+      "region_id": 6,
+      "pages": "22-23",
+      "quote": "L’indice est constitué des composants du SPI ayant une note ESG (Ethos ESG Rating) de B+ au moins, sur une échelle de A+ à C (approche Best-in-Class)."
+    }
+  ],
+  "_meta": {
+    "isin": "CH1330412870",
+    "fund_name": "BCV Swiss Responsible Equity Indexed",
+    "fund_pack": "data/preprocessed/funds/2_CH1330412870_BCV Swiss Responsible Equity Indexed.json",
+    "question_id": "q05"
+  }
+}

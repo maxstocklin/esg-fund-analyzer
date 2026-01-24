@@ -1,0 +1,17 @@
+{
+  "answer": "no",
+  "reasoning": "Le fonds ne respecte pas les critères de durabilité car il ne définit pas un cadre de référence clair pour ses objectifs de durabilité, se basant uniquement sur des scores ESG sans mentionner de critères spécifiques adoptés par un organisme public ou non gouvernemental.",
+  "sources": [
+    {
+      "region_id": 1,
+      "pages": "779",
+      "quote": "Le Compartiment promeut des caractéristiques environnementales et sociales en cherchant à ce que son portefeuille obtienne un score ESG supérieur à celui de sa référence."
+    }
+  ],
+  "_meta": {
+    "isin": "LU0370788753",
+    "fund_name": "Fidelity Funds US High Yield Y Acc",
+    "fund_pack": "data/preprocessed/funds/2_LU0370788753_Fidelity Funds US High Yield Y-Acc.json",
+    "question_id": "q04"
+  }
+}

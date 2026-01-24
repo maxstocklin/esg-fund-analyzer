@@ -1,0 +1,11 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided descriptions do not specify whether the fund publishes sustainability indicators to investors on a periodic basis, nor do they mention the frequency or format of such reporting. There is a reference to sustainability characteristics and an index, but no clear indication of compliance with the reporting requirements outlined in Articles 21 and 29.",
+  "sources": [],
+  "_meta": {
+    "isin": "LU2099991536",
+    "fund_name": "UBS (LU) BBG MSCI Global Liquid Corp Sust UCITS ETF acc",
+    "fund_pack": "data/preprocessed/funds/2_LU2099991536_UBS (LU) BBG MSCI Global Liquid Corp Sust UCITS ETF acc.json",
+    "question_id": "q06"
+  }
+}

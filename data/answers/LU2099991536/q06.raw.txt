@@ -1,0 +1,5 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided descriptions do not specify whether the fund publishes sustainability indicators to investors on a periodic basis, nor do they mention the frequency or format of such reporting. There is a reference to sustainability characteristics and an index, but no clear indication of compliance with the reporting requirements outlined in Articles 21 and 29.",
+  "sources": []
+}

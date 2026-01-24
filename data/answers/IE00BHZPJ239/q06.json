@@ -1,0 +1,17 @@
+{
+  "answer": "yes",
+  "reasoning": "The fund publishes sustainability indicators to investors at least semi-annually, which aligns with the regulatory requirements for periodic reporting on sustainability objectives.",
+  "sources": [
+    {
+      "region_id": 15,
+      "pages": "179-180",
+      "quote": "Semi-Annually"
+    }
+  ],
+  "_meta": {
+    "isin": "IE00BHZPJ239",
+    "fund_name": "iShares MSCI Emerging Markets ESG Enhanced CTB UCITS ETF",
+    "fund_pack": "data/preprocessed/funds/2_IE00BHZPJ239_iShares MSCI Emerging Markets ESG Enhanced CTB UCITS ETF.json",
+    "question_id": "q06"
+  }
+}

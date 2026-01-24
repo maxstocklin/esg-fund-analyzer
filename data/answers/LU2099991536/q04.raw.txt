@@ -1,0 +1,16 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds respecte les critères de durabilité car il suit l'indice Bloomberg MSCI Global Liquid Corporates Sustainable Bond Index, qui est spécifiquement désigné comme cadre de référence pour les caractéristiques de durabilité. De plus, il exclut les émetteurs impliqués dans des activités non durables, ce qui montre un engagement envers des objectifs de durabilité clairs.",
+  "sources": [
+    {
+      "region_id": 4,
+      "pages": "263-267",
+      "quote": "The Index excludes issuers involved in the following business lines/activities as per the standard Bloomberg MSCI SRI screen: Alcohol, Tobacco, Gambling, Adult Entertainment, Genetically Modified organisms (GMO), Nuclear Power, Civilian Firearms, Military Weapons."
+    },
+    {
+      "region_id": 5,
+      "pages": "561-563",
+      "quote": "The Reference Benchmark designated for the purpose of attaining the characteristic promoted by the financial product is the Bloomberg MSCI Global Liquid Corporates Sustainable Bond Index."
+    }
+  ]
+}

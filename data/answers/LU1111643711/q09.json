@@ -1,0 +1,11 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The fund description does not provide specific information on whether the ELEVA European Selection Fund employs any of the sustainable investment approaches such as replicating a sustainable index, Best-in-Class, ESG screening, thematic investing, or impact investing. While it mentions sustainable investment characteristics, it lacks details on the specific approaches used.",
+  "sources": [],
+  "_meta": {
+    "isin": "LU1111643711",
+    "fund_name": "Eleva European Selection",
+    "fund_pack": "data/preprocessed/funds/2_LU1111643711_Eleva European Selection.json",
+    "question_id": "q09"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided descriptions do not specify the percentage of the fund's assets that are aligned with sustainability objectives. There is mention of sustainable investments and environmental characteristics, but no concrete data on the proportion of the fund that meets the sustainability criteria.",
+  "sources": []
+}

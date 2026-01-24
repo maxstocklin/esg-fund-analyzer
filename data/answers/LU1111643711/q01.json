@@ -1,0 +1,17 @@
+{
+  "answer": "yes",
+  "reasoning": "The ELEVA European Selection Fund explicitly states that it pursues sustainable investments that contribute to environmental or social objectives, aligning with the EU Taxonomy for environmentally sustainable economic activities.",
+  "sources": [
+    {
+      "region_id": 5,
+      "pages": "281-290",
+      "quote": "Sustainable investment means an investment in an economic activity that contributes to an environmental or social objective, provided that the investment does not significantly harm any environmental or social objective and that the investee companies follow good governance practices."
+    }
+  ],
+  "_meta": {
+    "isin": "LU1111643711",
+    "fund_name": "Eleva European Selection",
+    "fund_pack": "data/preprocessed/funds/2_LU1111643711_Eleva European Selection.json",
+    "question_id": "q01"
+  }
+}

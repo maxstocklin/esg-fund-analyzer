@@ -1,0 +1,5 @@
+{
+  "answer": "insufficient",
+  "reasoning": "Les informations fournies ne spécifient pas clairement un ou plusieurs objectifs de durabilité conformément aux exigences réglementaires. Bien que le fonds mentionne des caractéristiques environnementales et sociales, il n'indique pas explicitement des objectifs de durabilité mesurables ou un cadre de référence bien défini.",
+  "sources": []
+}

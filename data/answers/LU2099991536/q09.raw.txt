@@ -1,0 +1,21 @@
+{
+  "answer": "yes",
+  "reasoning": "The fund replicates a sustainable index, specifically the Bloomberg MSCI Global Liquid Corporates Sustainable Bond Index, and employs a Best-in-Class approach by requiring a minimum MSCI ESG Rating of BBB for included securities.",
+  "sources": [
+    {
+      "region_id": 4,
+      "pages": "263-267",
+      "quote": "As the investment objective is to replicate an index, the portfolio management of the fund is passive."
+    },
+    {
+      "region_id": 4,
+      "pages": "263-267",
+      "quote": "In the current Index, securities must have a MSCI ESG Rating of BBB or higher."
+    },
+    {
+      "region_id": 5,
+      "pages": "561-563",
+      "quote": "tracks/tracking of a benchmark with a sustainability profile (ESG Score) that is higher than the parent benchmark’s sustainability profile."
+    }
+  ]
+}

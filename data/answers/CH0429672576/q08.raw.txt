@@ -1,0 +1,11 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds spécifie des objectifs de durabilité en mentionnant une politique de durabilité applicable et en visant à obtenir un rendement tout en préservant le capital à long terme. Cela indique un alignement avec des objectifs de durabilité.",
+  "sources": [
+    {
+      "region_id": 6,
+      "pages": "89-91",
+      "quote": "Das Anlageziel dieses Teilvermögens besteht hauptsächlich darin, laufenden Ertrag mit langfristiger Erhaltung des Kapitals unter Berücksichtigung der für dieses Teilvermögen anwendbaren Nachhaltigkeitspolitik 'Sustainable' des Vermögensverwalters zu erzielen."
+    }
+  ]
+}

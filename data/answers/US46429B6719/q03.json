@@ -1,0 +1,11 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided descriptions of the iShares MSCI China ETF do not include any information regarding a framework for sustainability objectives or any specific sustainability goals that the fund pursues. There are no references to criteria adopted by public bodies, NGOs, or industry practices related to sustainability.",
+  "sources": [],
+  "_meta": {
+    "isin": "US46429B6719",
+    "fund_name": "ISHARES (US) MSCI CHINA ETF  USD",
+    "fund_pack": "data/preprocessed/funds/2_US46429B6719_ISHARES (US) MSCI CHINA ETF  USD.json",
+    "question_id": "q03"
+  }
+}

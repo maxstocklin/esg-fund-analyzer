@@ -1,0 +1,5 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided descriptions do not specify the percentage of the fund's assets that are allocated to sustainability objectives. While there are mentions of Green Bonds and Sustainable Bonds, there is no clear indication that these investments constitute more than 70% of the fund's total assets.",
+  "sources": []
+}

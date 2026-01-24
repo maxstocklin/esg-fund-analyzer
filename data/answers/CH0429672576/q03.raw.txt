@@ -1,0 +1,11 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds dispose d'un cadre de référence pour ses objectifs de durabilité, car il mentionne une 'durabilitéspolitik' (politique de durabilité) applicable, qui guide les investissements en tenant compte des critères de durabilité.",
+  "sources": [
+    {
+      "region_id": 6,
+      "pages": "89-91",
+      "quote": "Das Anlageziel dieses Teilvermögens besteht hauptsächlich darin, laufenden Ertrag mit langfristiger Erhaltung des Kapitals unter Berücksichtigung der für dieses Teilvermögen anwendbaren Nachhaltigkeitspolitik 'Sustainable' des Vermögensverwalters zu erzielen."
+    }
+  ]
+}

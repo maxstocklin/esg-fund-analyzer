@@ -1,0 +1,22 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds BCV Swiss Responsible Equity Indexed investit au moins deux tiers de sa fortune en titres de participation de sociétés qui font partie de l'indice Swiss Responsible Equity Index, qui prend en compte des critères ESG. Cela signifie que plus de 70% de la fortune du fonds est alignée sur des objectifs de durabilité.",
+  "sources": [
+    {
+      "region_id": 2,
+      "pages": "6-11",
+      "quote": "Le compartiment investit au moins deux tiers de sa fortune en titres de participation et droits-valeurs (actions, bons de jouissance, parts sociales, bons de participation et assimilés) de sociétés qui font partie de l’indice Swiss Responsible Equity Index."
+    },
+    {
+      "region_id": 6,
+      "pages": "22-23",
+      "quote": "L’indice Swiss Responsible Equity Index (SREI) mesure l’évolution des actions suisses sur la base d’une évaluation ESG fournie par la société ETHOS SERVICES SA."
+    }
+  ],
+  "_meta": {
+    "isin": "CH1330412870",
+    "fund_name": "BCV Swiss Responsible Equity Indexed",
+    "fund_pack": "data/preprocessed/funds/2_CH1330412870_BCV Swiss Responsible Equity Indexed.json",
+    "question_id": "q02"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "answer": "no",
+  "reasoning": "Le fonds ne spécifie pas d'objectifs de durabilité conformes aux exigences réglementaires, car il se concentre uniquement sur des pratiques d'exclusion et d'intégration ESG sans mentionner d'objectifs de durabilité mesurables ou spécifiques.",
+  "sources": [
+    {
+      "region_id": 18,
+      "pages": "372-373",
+      "quote": "The Fund is passively managed and seeks to promote the following environmental and social characteristics by tracking the performance of the MSCI EM ESG Enhanced Focus CTB Index, its Benchmark Index: 1. exclusion of issuers deemed to be involved in certain activities considered to have negative environmental and/or social outcomes; 2. exclusion of issuers deemed to have violated United Nations Global Compact principles; 3. exclusion of issuers deemed to be involved in very severe ESG related controversies or severe environmental controversies; 4. exposure to issuers with higher environmental, social and governance (ESG) scores;"
+    }
+  ]
+}

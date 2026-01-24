@@ -1,0 +1,17 @@
+{
+  "answer": "yes",
+  "reasoning": "The fund seeks to track the investment results of an index, which qualifies as replicating a sustainable index.",
+  "sources": [
+    {
+      "region_id": 2,
+      "pages": "121-123",
+      "quote": "The iShares MSCI China ETF seeks to track the investment results of an index composed of Chinese equities that are available to international investors."
+    }
+  ],
+  "_meta": {
+    "isin": "US46429B6719",
+    "fund_name": "ISHARES (US) MSCI CHINA ETF  USD",
+    "fund_pack": "data/preprocessed/funds/2_US46429B6719_ISHARES (US) MSCI CHINA ETF  USD.json",
+    "question_id": "q09"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds utilise une approche d'investissement durable en répliquant un indice durable, comme indiqué dans la description du fonds qui mentionne que le 'Teilvermögen wird in Anlehnung an den in der Tabelle zum Prospekt genannten Referenzindex aktiv verwaltet'.",
+  "sources": [
+    {
+      "region_id": 6,
+      "pages": "89-91",
+      "quote": "Das Teilvermögen wird in Anlehnung an den in der Tabelle zum Prospekt genannten Referenzindex aktiv verwaltet"
+    }
+  ],
+  "_meta": {
+    "isin": "CH0429672576",
+    "fund_name": "Swisscanto (CH) BF Sustainable CHF",
+    "fund_pack": "data/preprocessed/funds/2_CH0429672576_Swisscanto (CH) BF Sustainable CHF.json",
+    "question_id": "q09"
+  }
+}

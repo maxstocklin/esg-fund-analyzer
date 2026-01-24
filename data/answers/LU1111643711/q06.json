@@ -1,0 +1,11 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided descriptions do not contain explicit information regarding the periodic publication of sustainability indicators or reports to investors, as required by Articles 21 and 29. There is no mention of a specific reporting frequency or details about the content of such reports.",
+  "sources": [],
+  "_meta": {
+    "isin": "LU1111643711",
+    "fund_name": "Eleva European Selection",
+    "fund_pack": "data/preprocessed/funds/2_LU1111643711_Eleva European Selection.json",
+    "question_id": "q06"
+  }
+}

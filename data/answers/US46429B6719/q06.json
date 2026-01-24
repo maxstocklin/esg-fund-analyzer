@@ -1,0 +1,11 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The fund description does not provide any information regarding the publication of sustainability indicators or reports to investors, which is required to determine compliance with the reporting obligations under Articles 21 and 29.",
+  "sources": [],
+  "_meta": {
+    "isin": "US46429B6719",
+    "fund_name": "ISHARES (US) MSCI CHINA ETF  USD",
+    "fund_pack": "data/preprocessed/funds/2_US46429B6719_ISHARES (US) MSCI CHINA ETF  USD.json",
+    "question_id": "q06"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided excerpts do not contain specific information about defined sustainability indicators or measures (KPI's) for the ELEVA European Selection Fund. There is mention of sustainable investment characteristics and compliance with regulations, but no clear indicators or methodologies for measuring sustainability are detailed.",
+  "sources": [],
+  "_meta": {
+    "isin": "LU1111643711",
+    "fund_name": "Eleva European Selection",
+    "fund_pack": "data/preprocessed/funds/2_LU1111643711_Eleva European Selection.json",
+    "question_id": "q05"
+  }
+}

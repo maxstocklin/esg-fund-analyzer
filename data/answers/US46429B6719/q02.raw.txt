@@ -1,0 +1,5 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The fund description does not provide any information regarding the application of sustainability objectives or the percentage of the fund's assets that are aligned with such objectives. There are no details on whether the fund pursues any sustainability goals or how much of its assets are invested in sustainable practices.",
+  "sources": []
+}

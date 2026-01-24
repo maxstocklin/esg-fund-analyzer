@@ -1,0 +1,22 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds dispose d'un cadre de référence pour ses objectifs de durabilité, intégrant des critères environnementaux, sociaux et de gouvernance (ESG) dans le processus de sélection des investissements. De plus, il a adhéré aux Principes pour l’Investissement Responsable (PRI) des Nations Unies, ce qui renforce son engagement envers des pratiques durables.",
+  "sources": [
+    {
+      "region_id": 3,
+      "pages": "22-23",
+      "quote": "La gestion des compartiments est déléguée à la Banque Cantonale Vaudoise (BCV) (gestionnaire de fortune). Cette dernière a adhéré aux Principes pour l’Investissement Responsable (PRI) des Nations Unies."
+    },
+    {
+      "region_id": 7,
+      "pages": "54",
+      "quote": "Pour la partie de la fortune telle que fixée dans la politique de placement, les critères environnementaux, sociaux et de gouvernance (ESG) sont intégrés dans le processus de sélection des investissements et de construction du portefeuille."
+    }
+  ],
+  "_meta": {
+    "isin": "CH0364276441",
+    "fund_name": "BCV Swiss Franc Credit Bonds ESG",
+    "fund_pack": "data/preprocessed/funds/2_CH0364276441_BCV Swiss Franc Credit Bonds ESG.json",
+    "question_id": "q03"
+  }
+}

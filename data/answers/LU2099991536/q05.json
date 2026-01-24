@@ -1,0 +1,11 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided excerpts mention that the fund tracks an index with a sustainability profile and that it promotes certain environmental and social characteristics. However, there is no clear information on specific sustainability indicators or the methodology used to measure them. Details on how these indicators are defined and reported are lacking.",
+  "sources": [],
+  "_meta": {
+    "isin": "LU2099991536",
+    "fund_name": "UBS (LU) BBG MSCI Global Liquid Corp Sust UCITS ETF acc",
+    "fund_pack": "data/preprocessed/funds/2_LU2099991536_UBS (LU) BBG MSCI Global Liquid Corp Sust UCITS ETF acc.json",
+    "question_id": "q05"
+  }
+}

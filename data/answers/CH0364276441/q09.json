@@ -1,0 +1,17 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds utilise plusieurs approches de durabilité, notamment l'exclusion, Best-in-Class (MSCI ESG Rating de BB au moins) et le filtrage positif. Ces approches sont clairement mentionnées dans la description du fonds.",
+  "sources": [
+    {
+      "region_id": 7,
+      "pages": "54",
+      "quote": "Les approches durables retenues sont celles de l’exclusion, Best-in-Class (MSCI ESG Rating de BB au moins) et du filtrage positif."
+    }
+  ],
+  "_meta": {
+    "isin": "CH0364276441",
+    "fund_name": "BCV Swiss Franc Credit Bonds ESG",
+    "fund_pack": "data/preprocessed/funds/2_CH0364276441_BCV Swiss Franc Credit Bonds ESG.json",
+    "question_id": "q09"
+  }
+}

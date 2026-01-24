@@ -1,0 +1,11 @@
+{
+  "answer": "no",
+  "reasoning": "Le fonds ne répond pas aux critères de durabilité car il se base uniquement sur des scores ESG pour évaluer ses investissements, sans poursuivre d'objectifs de durabilité spécifiques. Les approches de durabilité comme l'intégration ESG ne suffisent pas pour qu'un fonds soit présenté comme durable selon les critères établis.",
+  "sources": [
+    {
+      "region_id": 1,
+      "pages": "779",
+      "quote": "Le Compartiment promeut des caractéristiques environnementales et sociales en cherchant à ce que son portefeuille obtienne un score ESG supérieur à celui de sa référence."
+    }
+  ]
+}

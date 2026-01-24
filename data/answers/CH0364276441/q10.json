@@ -1,0 +1,22 @@
+{
+  "answer": "no",
+  "reasoning": "Le fonds ne peut pas être présenté comme durable car il repose principalement sur des approches d'exclusion et d'intégration ESG, qui ne suffisent pas à répondre aux critères de durabilité. De plus, il n'est pas précisé que 70% des placements poursuivent des objectifs de durabilité spécifiques.",
+  "sources": [
+    {
+      "region_id": 7,
+      "pages": "54",
+      "quote": "Les approches durables retenues sont celles de l’exclusion, Best-in-Class (MSCI ESG Rating de BB au moins) et du filtrage positif."
+    },
+    {
+      "region_id": 1,
+      "pages": "3",
+      "quote": "L’objectif du compartiment est d’obtenir une plus-value à long terme."
+    }
+  ],
+  "_meta": {
+    "isin": "CH0364276441",
+    "fund_name": "BCV Swiss Franc Credit Bonds ESG",
+    "fund_pack": "data/preprocessed/funds/2_CH0364276441_BCV Swiss Franc Credit Bonds ESG.json",
+    "question_id": "q10"
+  }
+}

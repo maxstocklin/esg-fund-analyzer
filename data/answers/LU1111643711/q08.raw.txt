@@ -1,0 +1,5 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided excerpts do not specify any clear sustainability objectives or goals that the ELEVA European Selection Fund pursues. While there are mentions of sustainable investments and environmental characteristics, there are no defined objectives of sustainability that meet the regulatory requirements.",
+  "sources": []
+}

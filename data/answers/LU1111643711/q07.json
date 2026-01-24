@@ -1,0 +1,11 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided descriptions do not contain specific information about whether the ELEVA European Selection Fund meets the sustainability criteria outlined, such as alignment with sustainability objectives, ESG improvements, or investments in sustainable activities. There is mention of sustainable investment characteristics, but no clear evidence of compliance with the 70% threshold or specific sustainability goals.",
+  "sources": [],
+  "_meta": {
+    "isin": "LU1111643711",
+    "fund_name": "Eleva European Selection",
+    "fund_pack": "data/preprocessed/funds/2_LU1111643711_Eleva European Selection.json",
+    "question_id": "q07"
+  }
+}

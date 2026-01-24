@@ -1,0 +1,16 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds dispose d'un cadre de référence pour ses objectifs de durabilité, car il suit l'indice MSCI EM ESG Enhanced Focus CTB, qui est un indice labellisé comme un benchmark de transition climatique de l'UE. Ce cadre inclut des critères d'exclusion d'émetteurs impliqués dans des activités ayant des impacts environnementaux ou sociaux négatifs, ainsi que des critères d'inclusion basés sur des scores ESG élevés.",
+  "sources": [
+    {
+      "region_id": 7,
+      "pages": "61",
+      "quote": "In order to achieve this investment objective, the investment policy of the Fund is to invest in a portfolio of equity securities that as far as possible and practicable consists of the component securities of the MSCI EM ESG Enhanced Focus CTB Index, the Fund’s Benchmark Index."
+    },
+    {
+      "region_id": 18,
+      "pages": "372-373",
+      "quote": "The Fund is passively managed and seeks to promote the following environmental and social characteristics by tracking the performance of the MSCI EM ESG Enhanced Focus CTB Index, its Benchmark Index: 1. exclusion of issuers deemed to be involved in certain activities considered to have negative environmental and/or social outcomes;"
+    }
+  ]
+}

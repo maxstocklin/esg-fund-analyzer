@@ -1,0 +1,11 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds promeut des caractéristiques environnementales et sociales en cherchant à obtenir un score ESG supérieur à celui de sa référence, ce qui indique un alignement avec l'amélioration des scores ESG.",
+  "sources": [
+    {
+      "region_id": 1,
+      "pages": "779",
+      "quote": "Le Compartiment promeut des caractéristiques environnementales et sociales en cherchant à ce que son portefeuille obtienne un score ESG supérieur à celui de sa référence."
+    }
+  ]
+}

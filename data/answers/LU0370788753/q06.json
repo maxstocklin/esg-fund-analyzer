@@ -1,0 +1,11 @@
+{
+  "answer": "insufficient",
+  "reasoning": "Les informations fournies ne précisent pas si le fonds publie un rapport sur la durabilité au moins une fois par an, comme l'exige l'Art. 21 et l'Art. 29. Il est mentionné que le fonds promeut des caractéristiques environnementales et sociales et mesure les scores ESG, mais il n'est pas indiqué s'il y a une communication régulière des résultats aux investisseurs.",
+  "sources": [],
+  "_meta": {
+    "isin": "LU0370788753",
+    "fund_name": "Fidelity Funds US High Yield Y Acc",
+    "fund_pack": "data/preprocessed/funds/2_LU0370788753_Fidelity Funds US High Yield Y-Acc.json",
+    "question_id": "q06"
+  }
+}

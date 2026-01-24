@@ -1,0 +1,5 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The description does not provide specific information on the percentage of the fund's assets that are aligned with sustainability objectives. While it mentions that the fund tracks an index with a sustainability profile, it does not clarify if this applies to more than 70% of the fund's assets.",
+  "sources": []
+}

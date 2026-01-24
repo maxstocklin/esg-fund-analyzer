@@ -1,0 +1,5 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided excerpts do not contain any information regarding the establishment of sustainability indicators or measures (KPI's) for the fund. There is no mention of sustainability objectives, methodologies for measuring sustainability, or any reporting on sustainability practices.",
+  "sources": []
+}

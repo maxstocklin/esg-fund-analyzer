@@ -1,0 +1,22 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds dispose d'un cadre de référence pour ses objectifs de durabilité, car il suit un indice qui intègre des critères ESG spécifiques, notamment l'exclusion d'émetteurs impliqués dans des activités controversées et la nécessité d'avoir une note ESG d'au moins BBB.",
+  "sources": [
+    {
+      "region_id": 4,
+      "pages": "263-267",
+      "quote": "securities must have a MSCI ESG Rating of BBB or higher. The Index excludes issuers involved in the following business lines/activities as per the standard Bloomberg MSCI SRI screen: Alcohol, Tobacco, Gambling, Adult Entertainment, Genetically Modified organisms (GMO), Nuclear Power, Civilian Firearms, Military Weapons."
+    },
+    {
+      "region_id": 5,
+      "pages": "561-563",
+      "quote": "tracks/tracking of a benchmark with a sustainability profile (ESG Score) that is higher than the parent benchmark’s sustainability profile."
+    }
+  ],
+  "_meta": {
+    "isin": "LU2099991536",
+    "fund_name": "UBS (LU) BBG MSCI Global Liquid Corp Sust UCITS ETF acc",
+    "fund_pack": "data/preprocessed/funds/2_LU2099991536_UBS (LU) BBG MSCI Global Liquid Corp Sust UCITS ETF acc.json",
+    "question_id": "q03"
+  }
+}

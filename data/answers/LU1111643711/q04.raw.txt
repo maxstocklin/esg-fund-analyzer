@@ -1,0 +1,5 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The documentation does not provide a clear framework of reference for the sustainability objectives of the ELEVA European Selection Fund. While it mentions the EU Taxonomy as a classification system for environmentally sustainable economic activities, it lacks specific details on how the fund aligns with or contributes to defined sustainability objectives. Additionally, there is no mention of a minimum threshold for sustainable investments or specific exclusions that would clarify the fund's sustainability criteria.",
+  "sources": []
+}

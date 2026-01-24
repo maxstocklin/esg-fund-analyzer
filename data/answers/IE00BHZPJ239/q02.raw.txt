@@ -1,0 +1,16 @@
+{
+  "answer": "no",
+  "reasoning": "The fund does not apply sustainability objectives to more than 70% of its assets, as it primarily relies on exclusionary criteria and ESG ratings without a clear indication that these criteria are applied to the majority of the fund's assets.",
+  "sources": [
+    {
+      "region_id": 7,
+      "pages": "30-31",
+      "quote": "In order to achieve this investment objective, the investment policy of the Fund is to invest in a portfolio of equity securities that as far as possible and practicable consists of the component securities of the MSCI EM ESG Enhanced Focus CTB Index."
+    },
+    {
+      "region_id": 18,
+      "pages": "372-373",
+      "quote": "The Fund is passively managed and seeks to promote the following environmental and social characteristics by tracking the performance of the MSCI EM ESG Enhanced Focus CTB Index."
+    }
+  ]
+}

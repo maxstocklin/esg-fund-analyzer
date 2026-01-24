@@ -1,0 +1,16 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds Mandarine Global Transition poursuit un objectif de durabilité formalisé en investissant dans des entreprises qui répondent positivement aux défis de la transition énergétique et écologique, conformément à l'article 9 du Règlement SFDR.",
+  "sources": [
+    {
+      "region_id": 4,
+      "pages": "126-128",
+      "quote": "Le Compartiment a pour objectif l’investissement durable au sens de l’article 9 du Règlement SFDR ; il est soumis aux exigences de publication d’informations dudit article 9."
+    },
+    {
+      "region_id": 4,
+      "pages": "126-128",
+      "quote": "dont le modèle économique, les produits ou services répondent, selon l'analyse de la société de gestion, significativement et positivement aux défis de la transition énergétique et écologique."
+    }
+  ]
+}

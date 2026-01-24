@@ -1,0 +1,5 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The fund description does not provide any information regarding a specific framework for sustainability objectives, nor does it mention any criteria or thresholds for sustainability compliance. There are no details on how the fund aligns with or contributes to sustainability goals.",
+  "sources": []
+}

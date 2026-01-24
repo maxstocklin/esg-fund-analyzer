@@ -1,0 +1,17 @@
+{
+  "answer": "no",
+  "reasoning": "Le fonds ne respecte pas les critères de durabilité car il se base principalement sur des exclusions et des approches d'intégration ESG, sans mentionner un cadre de référence bien défini pour ses objectifs de durabilité. De plus, il est indiqué que le fonds exclut certains émetteurs, mais cela ne suffit pas à répondre aux exigences de durabilité.",
+  "sources": [
+    {
+      "region_id": 18,
+      "pages": "372-373",
+      "quote": "The Fund is passively managed and seeks to promote the following environmental and social characteristics by tracking the performance of the MSCI EM ESG Enhanced Focus CTB Index, its Benchmark Index: 1. exclusion of issuers deemed to be involved in certain activities considered to have negative environmental and/or social outcomes;"
+    }
+  ],
+  "_meta": {
+    "isin": "IE00BHZPJ239",
+    "fund_name": "iShares MSCI Emerging Markets ESG Enhanced CTB UCITS ETF",
+    "fund_pack": "data/preprocessed/funds/2_IE00BHZPJ239_iShares MSCI Emerging Markets ESG Enhanced CTB UCITS ETF.json",
+    "question_id": "q04"
+  }
+}

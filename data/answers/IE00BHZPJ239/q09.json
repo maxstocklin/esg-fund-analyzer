@@ -1,0 +1,22 @@
+{
+  "answer": "yes",
+  "reasoning": "The fund replicates the MSCI EM ESG Enhanced Focus CTB Index, which is labeled as an EU Climate Transition benchmark. This indicates that the fund uses a sustainable investment approach by tracking an index that aligns with climate commitments and incorporates ESG criteria.",
+  "sources": [
+    {
+      "region_id": 7,
+      "pages": "105-106",
+      "quote": "The investment policy of the Fund is to invest in a portfolio of equity securities that as far as possible and practicable consists of the component securities of the MSCI EM ESG Enhanced Focus CTB Index, the Fund’s Benchmark Index."
+    },
+    {
+      "region_id": 11,
+      "pages": "109",
+      "quote": "The Benchmark Index is labelled by the index provider as an EU Climate Transition benchmark within the meaning of the Benchmarks Regulation."
+    }
+  ],
+  "_meta": {
+    "isin": "IE00BHZPJ239",
+    "fund_name": "iShares MSCI Emerging Markets ESG Enhanced CTB UCITS ETF",
+    "fund_pack": "data/preprocessed/funds/2_IE00BHZPJ239_iShares MSCI Emerging Markets ESG Enhanced CTB UCITS ETF.json",
+    "question_id": "q09"
+  }
+}

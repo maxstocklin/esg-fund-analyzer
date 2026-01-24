@@ -1,0 +1,5 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided excerpts do not specify any sustainability objectives for the iShares MSCI China ETF. There is no mention of alignment with sustainability goals or any defined sustainability framework.",
+  "sources": []
+}

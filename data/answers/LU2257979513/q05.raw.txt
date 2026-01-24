@@ -1,0 +1,21 @@
+{
+  "answer": "yes",
+  "reasoning": "Le gestionnaire a défini des indicateurs de durabilité, notamment la mesure de la contribution au changement climatique, la répartition des émetteurs selon la typologie GreenFin, et la part verte du portefeuille selon la Taxonomie de l'UE.",
+  "sources": [
+    {
+      "region_id": 2,
+      "pages": "62",
+      "quote": "la mesure d'impact du Compartiment s'effectuera au travers de la mesure de sa contribution « Changement Climatique »."
+    },
+    {
+      "region_id": 2,
+      "pages": "62",
+      "quote": "Mesure comparative de la répartition des émetteurs du portefeuille du Compartiment et de son indice de référence suivant la typologie « GreenFin »."
+    },
+    {
+      "region_id": 2,
+      "pages": "62",
+      "quote": "Mesure comparative de la « part verte » du Compartiment et de son Indice de Référence suivant la « Taxonomie »."
+    }
+  ]
+}

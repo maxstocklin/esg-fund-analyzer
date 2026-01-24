@@ -1,0 +1,5 @@
+{
+  "answer": "insufficient",
+  "reasoning": "La documentation du fonds ne fournit pas d'informations claires sur le cadre de référence spécifique pour les objectifs de durabilité. Bien qu'il soit mentionné que le fonds suit une politique de durabilité, les détails sur les critères adoptés ou les objectifs spécifiques ne sont pas fournis.",
+  "sources": []
+}

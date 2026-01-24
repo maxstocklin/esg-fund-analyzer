@@ -1,0 +1,11 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided descriptions do not contain specific information regarding the periodic publication of sustainability indicators or reports to investors, as required by Articles 21 and 29. There is no mention of annual reporting or the comparison of sustainability objectives with benchmarks.",
+  "sources": [],
+  "_meta": {
+    "isin": "CH0429672576",
+    "fund_name": "Swisscanto (CH) BF Sustainable CHF",
+    "fund_pack": "data/preprocessed/funds/2_CH0429672576_Swisscanto (CH) BF Sustainable CHF.json",
+    "question_id": "q06"
+  }
+}

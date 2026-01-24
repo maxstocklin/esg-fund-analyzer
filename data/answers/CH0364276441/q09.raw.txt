@@ -1,0 +1,11 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds utilise plusieurs approches de durabilité, notamment l'exclusion, Best-in-Class (MSCI ESG Rating de BB au moins) et le filtrage positif. Ces approches sont clairement mentionnées dans la description du fonds.",
+  "sources": [
+    {
+      "region_id": 7,
+      "pages": "54",
+      "quote": "Les approches durables retenues sont celles de l’exclusion, Best-in-Class (MSCI ESG Rating de BB au moins) et du filtrage positif."
+    }
+  ]
+}

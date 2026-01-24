@@ -1,0 +1,11 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The fund description does not provide explicit information about the periodic publication of sustainability indicators or reports to investors, as required by Articles 21 and 29. There is mention of ESG integration and investment strategies, but no details on the frequency or content of sustainability reporting.",
+  "sources": [],
+  "_meta": {
+    "isin": "CH0364276441",
+    "fund_name": "BCV Swiss Franc Credit Bonds ESG",
+    "fund_pack": "data/preprocessed/funds/2_CH0364276441_BCV Swiss Franc Credit Bonds ESG.json",
+    "question_id": "q06"
+  }
+}

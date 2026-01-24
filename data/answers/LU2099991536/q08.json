@@ -1,0 +1,11 @@
+{
+  "answer": "insufficient",
+  "reasoning": "Les informations fournies ne spécifient pas clairement un ou plusieurs objectifs de durabilité conformément aux exigences réglementaires. Bien que le fonds mentionne des caractéristiques environnementales et sociales, il n'indique pas explicitement des objectifs de durabilité mesurables ou un cadre de référence bien défini.",
+  "sources": [],
+  "_meta": {
+    "isin": "LU2099991536",
+    "fund_name": "UBS (LU) BBG MSCI Global Liquid Corp Sust UCITS ETF acc",
+    "fund_pack": "data/preprocessed/funds/2_LU2099991536_UBS (LU) BBG MSCI Global Liquid Corp Sust UCITS ETF acc.json",
+    "question_id": "q08"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "answer": "yes",
+  "reasoning": "Le gestionnaire a fixé des indicateurs de durabilité en utilisant des scores ESG pour évaluer la performance environnementale et sociale du portefeuille par rapport à une référence. La méthodologie pour calculer ces scores est également expliquée.",
+  "sources": [
+    {
+      "region_id": 1,
+      "pages": "779",
+      "quote": "Le Compartiment promeut des caractéristiques environnementales et sociales en cherchant à ce que son portefeuille obtienne un score ESG supérieur à celui de sa référence."
+    },
+    {
+      "region_id": 1,
+      "pages": "779",
+      "quote": "Les scores ESG de chaque titre sont établis en attribuant des valeurs numériques fixes aux notations ESG de Fidelity et aux notations ESG fournies par des agences externes."
+    }
+  ],
+  "_meta": {
+    "isin": "LU0370788753",
+    "fund_name": "Fidelity Funds US High Yield Y Acc",
+    "fund_pack": "data/preprocessed/funds/2_LU0370788753_Fidelity Funds US High Yield Y-Acc.json",
+    "question_id": "q05"
+  }
+}

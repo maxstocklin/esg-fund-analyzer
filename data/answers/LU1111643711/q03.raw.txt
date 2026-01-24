@@ -1,0 +1,5 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided descriptions do not clearly indicate whether the ELEVA European Selection Fund has a specific framework for its sustainability objectives. While there are mentions of sustainable investments and references to the EU Taxonomy, there is no explicit mention of a defined framework or criteria adopted for sustainability objectives.",
+  "sources": []
+}

@@ -1,0 +1,17 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds poursuit un objectif de durabilité formalisé en intégrant une politique de durabilité dans sa gestion, visant à générer des rendements tout en respectant des critères de durabilité. Cela est clairement indiqué dans la description du fonds.",
+  "sources": [
+    {
+      "region_id": 6,
+      "pages": "89-91",
+      "quote": "Das Anlageziel dieses Teilvermögens besteht hauptsächlich darin, laufenden Ertrag mit langfristiger Erhaltung des Kapitals unter Berücksichtigung der für dieses Teilvermögen anwendbaren Nachhaltigkeitspolitik 'Sustainable' des Vermögensverwalters zu erzielen."
+    }
+  ],
+  "_meta": {
+    "isin": "CH0429672576",
+    "fund_name": "Swisscanto (CH) BF Sustainable CHF",
+    "fund_pack": "data/preprocessed/funds/2_CH0429672576_Swisscanto (CH) BF Sustainable CHF.json",
+    "question_id": "q01"
+  }
+}

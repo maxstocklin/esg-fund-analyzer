@@ -1,0 +1,17 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds Mandarine Global Transition réplique un indice durable, le MSCI ACWI Net Total Return EUR Index, et vise à réaliser une performance nette supérieure à cet indice tout en contribuant à la transition énergétique et écologique.",
+  "sources": [
+    {
+      "region_id": 4,
+      "pages": "126-128",
+      "quote": "Le compartiment Mandarine Global Transition (le « Compartiment ») a pour objectif de réaliser une performance nette supérieure à MSCI ACWI Net Total Return EUR Index (all countries world index) NR (l' \"Indice\"), sur la durée de placement recommandée de 5 ans."
+    }
+  ],
+  "_meta": {
+    "isin": "LU2257979513",
+    "fund_name": "Mandarine Global Transition",
+    "fund_pack": "data/preprocessed/funds/2_LU2257979513_Mandarine Global Transition.json",
+    "question_id": "q09"
+  }
+}

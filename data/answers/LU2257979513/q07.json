@@ -1,0 +1,22 @@
+{
+  "answer": "yes",
+  "reasoning": "Le fonds Mandarine Global Transition vise à réaliser une performance nette supérieure à un indice de référence tout en investissant dans des entreprises qui répondent positivement aux défis de la transition énergétique et écologique, ce qui indique un alignement avec des objectifs de durabilité. De plus, il est classé comme un investissement durable selon l'article 9 du Règlement SFDR.",
+  "sources": [
+    {
+      "region_id": 4,
+      "pages": "126-128",
+      "quote": "Le compartiment Mandarine Global Transition (le « Compartiment ») a pour objectif de réaliser une performance nette supérieure à MSCI ACWI Net Total Return EUR Index... dont le modèle économique, les produits ou services répondent, selon l'analyse de la société de gestion, significativement et positivement aux défis de la transition énergétique et écologique."
+    },
+    {
+      "region_id": 4,
+      "pages": "126-128",
+      "quote": "Le Compartiment a pour objectif l’investissement durable au sens de l’article 9 du Règlement SFDR."
+    }
+  ],
+  "_meta": {
+    "isin": "LU2257979513",
+    "fund_name": "Mandarine Global Transition",
+    "fund_pack": "data/preprocessed/funds/2_LU2257979513_Mandarine Global Transition.json",
+    "question_id": "q07"
+  }
+}

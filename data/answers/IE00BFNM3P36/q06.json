@@ -1,0 +1,11 @@
+{
+  "answer": "insufficient",
+  "reasoning": "The provided descriptions do not contain explicit information regarding the periodic publication of sustainability indicators or reports to investors, as required by Articles 21 and 29. There is mention of the fund's investment objectives and policies, but no clear indication of how or when sustainability reports are communicated to investors.",
+  "sources": [],
+  "_meta": {
+    "isin": "IE00BFNM3P36",
+    "fund_name": "iShares MSCI EM IMI Screened UCITS ETF",
+    "fund_pack": "data/preprocessed/funds/2_IE00BFNM3P36_iShares MSCI EM IMI Screened UCITS ETF.json",
+    "question_id": "q06"
+  }
+}
