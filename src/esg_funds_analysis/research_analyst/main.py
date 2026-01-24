@@ -24,11 +24,18 @@ from src.esg_funds_analysis.funds.agentic_workflow import (
     run_batch_on_md_dir,
     build_state_from_md
 )
+
+import asyncio
+import json
+from src.esg_funds_analysis.research_analyst.analysts import main_final_assistant
+
 def main():
     params = load_params()
     funds_dir = Path(params["paths"]["preprocessed"]["funds_dir"])
     amas_dir = Path(params["paths"]["preprocessed"]["amas_dir"])
-    out_dir = Path(params["paths"]["preprocessed"]["funds_dir"])
+    out_dir = Path(params["paths"]["answers"])
+
+    asyncio.run(main_final_assistant(params, concurrency=8))
 
 
 

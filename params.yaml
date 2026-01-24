@@ -8,6 +8,7 @@ paths:
   preprocessed:
     amas_dir: data/preprocessed/amas
     funds_dir: data/preprocessed/funds
+  answers: data/answers
   questions_dir: data/questions
 
 amas:
@@ -38,7 +39,7 @@ retrieval:
 
 llm:
   provider: openai
-  model: "gpt-4o-mini"   # change
+  model: "gpt-4o-mini"
   temperature: 0.0
 
 answering:
