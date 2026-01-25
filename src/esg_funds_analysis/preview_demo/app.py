@@ -36,7 +36,6 @@ def load_params_fallback(params_path: str = "params.yaml") -> Dict[str, Any]:
 # -----------------------------
 from rapidfuzz import fuzz
 
-
 def best_fuzzy_snippet(page_text: str, quote: str, window_chars: int = 420, step: int = 120):
     """
     Returns (score_0_100, snippet) or None
@@ -406,8 +405,8 @@ def render_pdf_page_with_highlights(
 # -----------------------------
 # Streamlit App
 # -----------------------------
-st.set_page_config(page_title="ESG Funds Research Assistant", layout="wide")
-st.title("ESG Funds Research Assistant")
+st.set_page_config(page_title="ESG Funds Analyzer", layout="wide")
+st.title("ESG Funds Analyzer")
 
 # with st.sidebar:
 #     st.header("Paths")
