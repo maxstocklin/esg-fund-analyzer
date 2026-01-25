@@ -52,11 +52,6 @@ The workflow is split into three stages:
     product context)
 3.  **Decision with proofs** (answer yes/no with traceable sources)
 
-![Global flow](./docs/diagram.png)
-
-> The diagram above illustrates how AMAS analysis and prospectus
-> extraction feed the AI analysis device.
-
 ------------------------------------------------------------------------
 
 ## Stage 1 --- AMAS analysis: from vague questions to enforceable rules
