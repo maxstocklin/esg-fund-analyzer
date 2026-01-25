@@ -137,7 +137,7 @@ answer + reasoning - preview cited PDF pages with highlight + navigation
 Run:
 
 ``` bash
-streamlit run app.py
+streamlit run src/esg_funds_analysis/preview_demo/app.py
 ```
 
 ------------------------------------------------------------------------
