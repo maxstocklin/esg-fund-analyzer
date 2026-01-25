@@ -1,4 +1,4 @@
-# ESG Fund Analyzer --- Advanced RAG for AMAS-aligned sustainability assessment
+# ESG Fund Analyzer - Advanced RAG for AMAS-aligned sustainability assessment
 
 This project is an **advanced RAG pipeline** designed to transform
 chaotic fund prospectuses (PDFs) into **regulated, traceable ESG
