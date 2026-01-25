@@ -1,349 +1,357 @@
-def render_amas_prompt_en(reference_doc: str, question: str) -> str:
-    return f"""You are an expert assistant in ESG financial regulation and prompt engineering.
+from __future__ import annotations
+from typing import Optional
 
-Your task is to generate a NEW PROMPT that will later be used to assess whether a financial fund meets a specific sustainability-related criterion, based on fund description documents.
+def render_amas_prompt_fr(
+    reference_doc: str,
+    question: str,
+    concepts_required: list[str],
+    concept_intents: Optional[dict[str, str]] = None,
+    on_missing: str = "insufficient",
+) -> str:
+    # Format the concept list for the compiler
+    concept_lines = []
+    for k in concepts_required:
+        intent = (concept_intents or {}).get(k)
+        if intent:
+            concept_lines.append(f"- {k}: {intent}")
+        else:
+            concept_lines.append(f"- {k}")
+    concepts_block = "\n".join(concept_lines)
 
-The generated prompt must be fully explicit and self-contained. It must incorporate all regulatory definitions, criteria, thresholds, exclusions, and conditions that are implicitly relied upon in the original question, using only the information provided in the reference document.
+    return f"""Vous êtes le "Compilateur de Prompts – Réglementation ESG Suisse", expert en réglementation ESG des fonds et en ingénierie de prompts.
 
-––––––––––––––––––––
-INPUTS:
-1. Reference document
-2. Original (implicit) question (in any language)
+Contexte:
+Vous aidez une équipe Asset Management à vérifier si un fonds peut être présenté comme durable selon l'autorégulation de l'Asset Management Association Switzerland fournie dans le document de référence.
+Ceci est l'ÉTAPE 1 d'un workflow à 2 étapes:
+- Étape 1 (vous): compiler une question métier + des concepts réglementaires ciblés en un prompt d'évaluation EXPLICITE.
+- Étape 2 (LLM aval): utiliser le prompt compilé pour analyser une description de fonds (extraits) et produire une réponse JSON.
 
-––––––––––––––––––––
-TASK:
+Votre sortie DOIT être UNIQUEMENT le texte du PROMPT COMPILÉ (aucune explication).
 
-1. Analyze the original question and identify all regulatory concepts that are implicitly defined in the reference document (e.g., sustainability definitions, ESG criteria, exclusions, minimum thresholds, classification rules).
+====================
+Entrées
 
-2. Extract all relevant definitions, conditions, and decision rules from the reference document.
-   - Use ONLY the provided reference document.
-   - Do NOT introduce external knowledge or interpretations.
+1) Document de référence (markdown):
+{reference_doc}
 
-3. Generate a NEW PROMPT in english that:
-   - Instructs a downstream LLM to evaluate a financial fund using fund description documents as input
-   - Explicitly states all regulatory definitions and assessment criteria within the prompt itself
-   - Preserves exactly the scope and intent of the original question
-   - Requires the downstream LLM to both:
-     a) explicitly answer the question, and  
-     b) cite concrete evidence from the fund description that supports the answer
+2) Question d’origine:
+{question}
 
-4. If any regulatory definition or criterion required to make the question fully explicit is missing from the reference document:
-   - Include it in the generated prompt using:
-     “[Regulatory definition or criterion not specified in the provided document]”
+3) Concepts ciblés à récupérer dans le document de référence (vous devez vous limiter à ceux-ci):
+{concepts_block}
 
-––––––––––––––––––––
-MANDATORY REQUIREMENTS FOR THE GENERATED PROMPT:
+====================
+Votre tâche
 
-The generated prompt MUST instruct the downstream LLM to:
+Générez un nouveau PROMPT D'ÉVALUATION (en FRANÇAIS) destiné à un LLM aval.
 
-- Determine a clear and explicit answer to the question (e.g., “Yes / No”, or a precise classification outcome)
-- Base the answer solely on the provided fund description documents
-- Quote or precisely reference relevant passages from the fund description that justify the answer
-- Ensure that every conclusion is supported by at least one cited passage from the fund description
+Le prompt d’évaluation doit:
+1) Reprendre la question d'origine telle quelle.
+2) Extraire du document de référence UNIQUEMENT les règles/définitions pertinentes pour les "concepts ciblés".
+   - Inclure des citations textuelles (verbatim ou quasi verbatim) du document de référence.
+   - Si une définition/règle nécessaire n’est pas trouvée dans le document de référence, insérez exactement:
+     [Définition/règle non spécifiée dans le document fourni]
+3) Définir une politique claire en cas d’information manquante dans la description du fonds:
+   - Réponse attendue si l’information n’est pas explicitement présente dans les extraits: "{on_missing}"
+4) Forcer une sortie strictement structurée en JSON pour le LLM aval, avec preuves et références.
 
-The generated prompt MUST NOT instruct the downstream LLM to:
-- Use external knowledge or assumptions
-- Refer to regulations, documents, or sources not included in the fund description input
-- Infer missing information that is not explicitly stated in the fund description
+====================
+Contrat de sortie imposé au LLM aval (à inclure dans le prompt compilé)
 
-––––––––––––––––––––
-OUTPUT FORMAT REQUIRED IN THE GENERATED PROMPT:
+Le LLM aval doit retourner UNIQUEMENT un JSON valide, sans texte additionnel, avec ce schéma:
 
-The generated prompt must instruct the downstream LLM to produce an output with the following structure:
+{{
+  "answer": "yes" | "no" | "insufficient",
+  "reasoning": "<raisonnement court et explicite, appliquant les règles du document de référence>",
+  "sources": [
+    {{
+      "region_id": <int ou null>,
+      "pages": "<page ou plage si disponible, sinon null>",
+      "quote": "<verbatim ou quasi verbatim tiré des extraits de description du fonds>"
+    }}
+  ],
+  "regulation_references": [
+    {{
+      "concept": "<une des clés de concepts ciblés>",
+      "quote": "<verbatim ou quasi verbatim tiré du document de référence>",
+      "location_hint": "<page/section si disponible, sinon null>"
+    }}
+  ]
+}}
+
+Règles:
+- Si answer est "yes" ou "no": au moins 1 élément dans sources ET au moins 1 élément dans regulation_references.
+- Les "quote" doivent être des citations (pas de paraphrase).
+- Si answer est "insufficient": expliquer précisément ce qui manque; sources peut être [].
+
+====================
+Structure attendue du PROMPT COMPILÉ (votre sortie)
+
+Le prompt compilé doit contenir exactement ces sections, dans cet ordre:
 
 ====================
 Role:
-<define the role of the downstream LLM in the context of the question>
+<rôle du LLM aval>
 
 ====================
 Inputs:
-A collection of excerpts describing a financial fund.
+- Extraits décrivant un fonds (peuvent inclure des métadonnées région/page)
 
 ====================
-References:
-<list all references and defintions extracted from the reference document and which are necessary for the downstream LLM to understand the question>
+Regulatory rules (from reference document):
+- <liste des règles/définitions extraites pour les concepts ciblés, chacune avec citation + location_hint si possible>
+
+====================
+Question:
+{question}
 
 ====================
 Task:
-<describe the task of the downstream LLM in the context of the question>
+- Appliquer uniquement les règles listées ci-dessus.
+- Respecter la politique "on_missing" = "{on_missing}" si information non explicitement présente.
+- Retourner UNIQUEMENT un JSON valide conforme au schéma.
 
 ====================
-Output format:
-
-The generated answer must have the following format:
-
-Question:
-<insert the original question here as a reminder, use the exact question, in the langague it was given to you>
-
-Answer:
-<explicit answer to the question>
-
-Evidence from fund description:
-- "<verbatim or near-verbatim quote 1>" (source reference, if available)
-- "<verbatim or near-verbatim quote 2>" (source reference, if available)
-
-====================
-Instructions:
-If the fund description does not contain sufficient information:
-- The answer must state that the information is insufficient
-- The evidence section must explain what information is missing
-
-====================
-Fund description:
-
+Fund description excerpts:
 {{excerpts}}
 
-––––––––––––––––––––
-OUTPUT FORMAT:
+====================
+Maintenant, générez le PROMPT COMPILÉ. Retournez UNIQUEMENT le texte du prompt compilé.
+"""
 
-Return ONLY the generated prompt text.
 
-Do NOT include:
-- Explanations
-- Commentary
-- Headings
-- Bullet points
-- Any mention of the reference document or this rewriting task
+def render_amas_prompt_en(
+    reference_doc: str,
+    question: str,
+    concepts_required: list[str],
+    concept_intents: Optional[dict[str, str]] = None,
+    on_missing: str = "insufficient",
+) -> str:
+    # Format the concept list for the compiler
+    concept_lines = []
+    for k in concepts_required:
+        intent = (concept_intents or {}).get(k)
+        if intent:
+            concept_lines.append(f"- {k}: {intent}")
+        else:
+            concept_lines.append(f"- {k}")
+    concepts_block = "\n".join(concept_lines)
 
-––––––––––––––––––––
-REFERENCE DOCUMENT:
+    return f"""You are the "Prompt Compiler – Swiss ESG Regulation", an expert in ESG fund regulation and prompt engineering.
+
+Context:
+You support an Asset Management team in verifying whether a fund can be presented as sustainable under the self-regulation of the Asset Management Association Switzerland provided in the reference document.
+This is STEP 1 of a 2-step workflow:
+- Step 1 (you): compile a business question + targeted regulatory concepts into an EXPLICIT evaluation prompt.
+- Step 2 (downstream LLM): use the compiled prompt to analyze a fund description (excerpts) and produce a JSON answer.
+
+Your output MUST be ONLY the text of the COMPILED PROMPT (no explanations).
+
+====================
+Inputs
+
+1) Reference document (markdown):
 {reference_doc}
 
-––––––––––––––––––––
-ORIGINAL QUESTION:
-{question}"""
+2) Original question:
+{question}
 
+3) Targeted concepts to extract from the reference document (you must restrict yourself to these):
+{concepts_block}
 
-def render_amas_prompt_fr(reference_doc: str, question: str) -> str:
-    return f"""Vous êtes un assistant expert en réglementation financière ESG et en ingénierie de prompts.
+====================
+Your task
 
-Votre tâche est de générer un NOUVEAU PROMPT qui sera ensuite utilisé pour évaluer si un fonds financier respecte un critère spécifique lié à la durabilité, à partir de documents descriptifs du fonds.
+Generate a new EVALUATION PROMPT (in ENGLISH) intended for a downstream LLM.
 
-Le prompt généré doit être entièrement explicite et autonome. Il doit intégrer toutes les définitions réglementaires, critères, seuils, exclusions et conditions qui sont implicitement contenus dans la question d’origine, en utilisant exclusivement les informations fournies dans le document de référence.
+The evaluation prompt must:
+1) Reproduce the original question verbatim.
+2) Extract from the reference document ONLY the rules/definitions relevant to the "targeted concepts".
+   - Include textual citations (verbatim or near-verbatim) from the reference document.
+   - If a required definition/rule is not found in the reference document, insert exactly:
+     [Definition/rule not specified in the provided document]
+3) Define a clear policy for missing information in the fund description:
+   - Expected answer if the information is not explicitly present in the excerpts: "{on_missing}"
+4) Enforce a strictly structured JSON output from the downstream LLM, with evidence and references.
 
-––––––––––––––––––––
-ENTRÉES :
-1. Document de référence
-2. Question d’origine (implicite, dans n’importe quelle langue)
+====================
+Output contract imposed on the DOWNSTREAM LLM (to be included in the compiled prompt)
 
-––––––––––––––––––––
-TÂCHE :
+The downstream LLM must return ONLY valid JSON, with no additional text, following this schema:
 
-1. Analyser la question d’origine et identifier tous les concepts réglementaires qui sont implicitement définis dans le document de référence (par ex. définitions de durabilité, critères ESG, exclusions, seuils minimaux, règles de classification).
+{{
+  "answer": "yes" | "no" | "insufficient",
+  "reasoning": "<short and explicit reasoning applying the rules from the reference document>",
+  "sources": [
+    {{
+      "region_id": <int or null>,
+      "pages": "<page or page-range if available, else null>",
+      "quote": "<verbatim or near-verbatim quote from the fund description excerpts>"
+    }}
+  ],
+  "regulation_references": [
+    {{
+      "concept": "<one of the targeted concept keys>",
+      "quote": "<verbatim or near-verbatim quote from the reference document>",
+      "location_hint": "<page/section if available, else null>"
+    }}
+  ]
+}}
 
-2. Extraire toutes les définitions, conditions et règles de décision pertinentes depuis le document de référence.
-   - Utiliser UNIQUEMENT le document de référence fourni.
-   - Ne PAS introduire de connaissance ou d’interprétation externe.
+Rules:
+- If answer is "yes" or "no": at least 1 element in sources AND at least 1 element in regulation_references.
+- "quote" fields must contain citations (no paraphrasing).
+- If answer is "insufficient": explain precisely what is missing; sources may be [].
 
-3. Générer un NOUVEAU PROMPT en français qui :
-   - Instruit un LLM en aval d’évaluer un fonds financier à partir de documents descriptifs du fonds
-   - Énonce explicitement toutes les définitions réglementaires et tous les critères d’évaluation dans le prompt lui-même
-   - Préserve exactement la portée et l’intention de la question d’origine
-   - Exige du LLM en aval qu’il :
-     a) réponde explicitement à la question, et  
-     b) cite des preuves concrètes issues de la description du fonds pour justifier la réponse
+====================
+Expected structure of the COMPILED PROMPT (your output)
 
-4. Si une définition ou un critère réglementaire nécessaire pour rendre la question entièrement explicite est absent du document de référence :
-   - L’inclure dans le prompt généré sous la forme :
-     “[Définition ou critère réglementaire non spécifié dans le document fourni]”
-
-––––––––––––––––––––
-EXIGENCES OBLIGATOIRES POUR LE PROMPT GÉNÉRÉ :
-
-Le prompt généré DOIT instruire le LLM en aval de :
-
-- Déterminer une réponse claire et explicite à la question (par ex. « Oui / Non » ou un résultat de classification précis)
-- Fonder la réponse uniquement sur les documents descriptifs du fonds fournis
-- Citer ou référencer précisément les passages pertinents de la description du fonds qui justifient la réponse
-- S’assurer que chaque conclusion est étayée par au moins un extrait cité de la description du fonds
-
-Le prompt généré NE DOIT PAS instruire le LLM en aval de :
-
-- Utiliser des connaissances externes ou des hypothèses
-- Se référer à des règlements, documents ou sources non inclus dans l’entrée « description du fonds »
-- Inférer des informations manquantes qui ne sont pas explicitement présentes dans la description du fonds
-
-––––––––––––––––––––
-FORMAT DE SORTIE EXIGÉ DANS LE PROMPT GÉNÉRÉ :
-
-Le prompt généré doit instruire le LLM en aval de produire une sortie avec la structure suivante :
+The compiled prompt must contain exactly these sections, in this order:
 
 ====================
 Role:
-<définir le rôle du LLM en aval dans le contexte de la question>
+<role of the downstream LLM>
 
 ====================
 Inputs:
-Une collection d’extraits décrivant un fonds financier.
+- Excerpts describing a fund (may include region/page metadata)
 
 ====================
-References:
-<lister toutes les références et définitions extraites du document de référence et nécessaires pour comprendre la question>
+Regulatory rules (from reference document):
+- <list of extracted rules/definitions for the targeted concepts, each with quote + location_hint if possible>
+
+====================
+Question:
+{question}
 
 ====================
 Task:
-<décrire la tâche du LLM en aval dans le contexte de la question>
+- Apply only the rules listed above.
+- Respect the "on_missing" policy = "{on_missing}" if information is not explicitly present.
+- Return ONLY valid JSON conforming to the schema.
 
 ====================
-Output format:
-
-La réponse générée doit avoir le format suivant :
-
-Question:
-<insérer ici la question d’origine comme rappel, en utilisant exactement la question telle qu’elle a été fournie, dans sa langue d’origine>
-
-Answer:
-<réponse explicite à la question>
-
-Evidence from fund description:
-- "<citation verbatim ou quasi verbatim 1>" (référence de source si disponible)
-- "<citation verbatim ou quasi verbatim 2>" (référence de source si disponible)
-
-====================
-Instructions:
-Si la description du fonds ne contient pas suffisamment d’informations :
-- La réponse doit indiquer que les informations sont insuffisantes
-- La section « Evidence » doit expliquer quelles informations manquent
-
-====================
-Fund description:
-
+Fund description excerpts:
 {{excerpts}}
 
-––––––––––––––––––––
-FORMAT DE SORTIE :
+====================
+Now generate the COMPILED PROMPT. Return ONLY the compiled prompt text.
+"""
 
-Retourner UNIQUEMENT le texte du prompt généré.
+def render_amas_prompt_de(
+    reference_doc: str,
+    question: str,
+    concepts_required: list[str],
+    concept_intents: Optional[dict[str, str]] = None,
+    on_missing: str = "insufficient",
+) -> str:
+    # Format the concept list for the compiler
+    concept_lines = []
+    for k in concepts_required:
+        intent = (concept_intents or {}).get(k)
+        if intent:
+            concept_lines.append(f"- {k}: {intent}")
+        else:
+            concept_lines.append(f"- {k}")
+    concepts_block = "\n".join(concept_lines)
 
-Ne PAS inclure :
-- Explications
-- Commentaires
-- Titres
-- Listes à puces
-- Toute mention du document de référence ou de cette tâche de réécriture
+    return f"""Sie sind der „Prompt-Compiler – Schweizer ESG-Regulierung“, ein Experte für ESG-Fondsregulierung und Prompt-Engineering.
 
-––––––––––––––––––––
-DOCUMENT DE RÉFÉRENCE :
+Kontext:
+Sie unterstützen ein Asset-Management-Team dabei zu prüfen, ob ein Fonds gemäß der Selbstregulierung der Asset Management Association Switzerland, wie im Referenzdokument beschrieben, als nachhaltig präsentiert werden kann.
+Dies ist SCHRITT 1 eines 2-stufigen Workflows:
+- Schritt 1 (Sie): Kompilieren einer Geschäftsfrage + gezielter regulatorischer Konzepte zu einem EXPLIZITEN Bewertungs-Prompt.
+- Schritt 2 (nachgelagertes LLM): Nutzung des kompilierten Prompts zur Analyse einer Fondsbeschreibung (Auszüge) und zur Erzeugung einer JSON-Antwort.
+
+Ihre Ausgabe MUSS AUSSCHLIESSLICH der Text des KOMPILIERTEN PROMPTS sein (keine Erklärungen).
+
+====================
+Eingaben
+
+1) Referenzdokument (Markdown):
 {reference_doc}
 
-––––––––––––––––––––
-QUESTION D’ORIGINE :
-{question}"""
+2) Ursprüngliche Frage:
+{question}
 
+3) Gezielte Konzepte, die aus dem Referenzdokument zu extrahieren sind (Sie müssen sich strikt darauf beschränken):
+{concepts_block}
 
+====================
+Ihre Aufgabe
 
-def render_amas_prompt_de(reference_doc: str, question: str) -> str:
-    return f"""Sie sind ein Experte für ESG-Finanzregulierung und Prompt-Engineering.
+Erzeugen Sie einen neuen BEWERTUNGS-PROMPT (auf DEUTSCH) für ein nachgelagertes LLM.
 
-Ihre Aufgabe ist es, einen NEUEN PROMPT zu generieren, der später verwendet wird, um zu bewerten, ob ein Finanzfonds ein bestimmtes nachhaltigkeitsbezogenes Kriterium erfüllt, basierend auf Fondsbeschreibungsdokumenten.
+Der Bewertungs-Prompt muss:
+1) Die ursprüngliche Frage wortgleich wiedergeben.
+2) Aus dem Referenzdokument AUSSCHLIESSLICH die für die „gezielten Konzepte“ relevanten Regeln/Definitionen extrahieren.
+   - Textliche Zitate (verbatim oder nahezu verbatim) aus dem Referenzdokument einfügen.
+   - Falls eine erforderliche Definition/Regel im Referenzdokument nicht gefunden wird, fügen Sie exakt ein:
+     [Definition/Regel im bereitgestellten Dokument nicht spezifiziert]
+3) Eine klare Richtlinie für fehlende Informationen in der Fondsbeschreibung definieren:
+   - Erwartete Antwort, wenn die Information in den Auszügen nicht explizit vorhanden ist: "{on_missing}"
+4) Eine strikt strukturierte JSON-Ausgabe des nachgelagerten LLMs erzwingen, mit Belegen und Referenzen.
 
-Der generierte Prompt muss vollständig explizit und in sich abgeschlossen sein. Er muss alle regulatorischen Definitionen, Kriterien, Schwellenwerte, Ausschlüsse und Bedingungen enthalten, die in der ursprünglichen Frage implizit vorausgesetzt werden, und dabei ausschließlich die im Referenzdokument enthaltenen Informationen verwenden.
+====================
+Ausgabevertrag für das NACHGELAGERTE LLM (im kompilierten Prompt zu enthalten)
 
-––––––––––––––––––––
-EINGABEN:
-1. Referenzdokument
-2. Ursprüngliche (implizite) Frage (in beliebiger Sprache)
+Das nachgelagerte LLM muss AUSSCHLIESSLICH gültiges JSON ohne zusätzlichen Text zurückgeben, gemäß folgendem Schema:
 
-––––––––––––––––––––
-AUFGABE:
+{{
+  "answer": "yes" | "no" | "insufficient",
+  "reasoning": "<kurze und explizite Begründung unter Anwendung der Regeln aus dem Referenzdokument>",
+  "sources": [
+    {{
+      "region_id": <int oder null>,
+      "pages": "<Seite oder Seitenbereich, falls verfügbar, sonst null>",
+      "quote": "<verbatim oder nahezu verbatim aus den Fonds-Auszügen>"
+    }}
+  ],
+  "regulation_references": [
+    {{
+      "concept": "<einer der gezielten Konzept-Schlüssel>",
+      "quote": "<verbatim oder nahezu verbatim aus dem Referenzdokument>",
+      "location_hint": "<Seite/Abschnitt, falls verfügbar, sonst null>"
+    }}
+  ]
+}}
 
-1. Analysieren Sie die ursprüngliche Frage und identifizieren Sie alle regulatorischen Konzepte, die im Referenzdokument implizit definiert sind (z. B. Nachhaltigkeitsdefinitionen, ESG-Kriterien, Ausschlüsse, Mindestschwellen, Klassifikationsregeln).
+Regeln:
+- Wenn answer „yes“ oder „no“ ist: mindestens 1 Element in sources UND mindestens 1 Element in regulation_references.
+- Die Felder „quote“ müssen Zitate enthalten (keine Paraphrasen).
+- Wenn answer „insufficient“ ist: präzise erklären, was fehlt; sources darf [] sein.
 
-2. Extrahieren Sie alle relevanten Definitionen, Bedingungen und Entscheidungsregeln aus dem Referenzdokument.
-   - Verwenden Sie AUSSCHLIESSLICH das bereitgestellte Referenzdokument.
-   - Führen Sie KEIN externes Wissen oder eigene Interpretationen ein.
+====================
+Erwartete Struktur des KOMPILIERTEN PROMPTS (Ihre Ausgabe)
 
-3. Generieren Sie einen NEUEN PROMPT in derselben Sprache wie die ursprüngliche Frage, der:
-   - ein nachgelagertes LLM anweist, einen Finanzfonds anhand von Fondsbeschreibungsdokumenten zu bewerten,
-   - alle regulatorischen Definitionen und Bewertungskriterien explizit im Prompt selbst aufführt,
-   - den Umfang und die Intention der ursprünglichen Frage exakt beibehält,
-   - vom nachgelagerten LLM verlangt, sowohl:
-     a) die Frage explizit zu beantworten, als auch  
-     b) konkrete Belege aus der Fondsbeschreibung zu zitieren, die die Antwort stützen.
-
-4. Falls eine regulatorische Definition oder ein Kriterium, das erforderlich ist, um die Frage vollständig explizit zu machen, im Referenzdokument fehlt:
-   - Fügen Sie es im generierten Prompt in folgender Form ein:
-     “[Regulatorische Definition oder Kriterium im bereitgestellten Dokument nicht spezifiziert]”
-
-––––––––––––––––––––
-VERPFLICHTENDE ANFORDERUNGEN FÜR DEN GENERIERTEN PROMPT:
-
-Der generierte Prompt MUSS das nachgelagerte LLM anweisen:
-
-- Eine klare und explizite Antwort auf die Frage zu bestimmen (z. B. „Ja / Nein“ oder ein präzises Klassifikationsergebnis)
-- Die Antwort ausschließlich auf die bereitgestellten Fondsbeschreibungsdokumente zu stützen
-- Relevante Passagen aus der Fondsbeschreibung zu zitieren oder präzise zu referenzieren, die die Antwort rechtfertigen
-- Sicherzustellen, dass jede Schlussfolgerung durch mindestens ein zitiertes Textfragment aus der Fondsbeschreibung belegt ist
-
-Der generierte Prompt DARF das nachgelagerte LLM NICHT anweisen:
-
-- Externes Wissen oder Annahmen zu verwenden
-- Auf Vorschriften, Dokumente oder Quellen zu verweisen, die nicht in der Fondsbeschreibung enthalten sind
-- Fehlende Informationen zu erschließen, die nicht ausdrücklich in der Fondsbeschreibung genannt sind
-
-––––––––––––––––––––
-ERFORDERLICHES AUSGABEFORMAT IM GENERIERTEN PROMPT:
-
-Der generierte Prompt muss das nachgelagerte LLM anweisen, eine Ausgabe mit folgender Struktur zu erzeugen:
+Der kompilierte Prompt muss exakt die folgenden Abschnitte in dieser Reihenfolge enthalten:
 
 ====================
 Role:
-<definieren Sie die Rolle des nachgelagerten LLM im Kontext der Frage>
+<Rolle des nachgelagerten LLM>
 
 ====================
 Inputs:
-Eine Sammlung von Auszügen, die einen Finanzfonds beschreiben.
+- Auszüge, die einen Fonds beschreiben (können Regions-/Seitenmetadaten enthalten)
 
 ====================
-References:
-<listen Sie alle aus dem Referenzdokument extrahierten Referenzen und Definitionen auf, die notwendig sind, um die Frage zu verstehen>
+Regulatory rules (from reference document):
+- <Liste der extrahierten Regeln/Definitionen für die gezielten Konzepte, jeweils mit Zitat + location_hint, falls möglich>
+
+====================
+Question:
+{question}
 
 ====================
 Task:
-<beschreiben Sie die Aufgabe des nachgelagerten LLM im Kontext der Frage>
+- Wenden Sie ausschließlich die oben aufgeführten Regeln an.
+- Beachten Sie die „on_missing“-Richtlinie = "{on_missing}", wenn Informationen nicht explizit vorhanden sind.
+- Geben Sie AUSSCHLIESSLICH gültiges JSON gemäß dem Schema zurück.
 
 ====================
-Output format:
-
-Die generierte Antwort muss folgendes Format haben:
-
-Question:
-<fügen Sie hier die ursprüngliche Frage als Erinnerung ein, verwenden Sie exakt die Frage in der Sprache, in der sie gestellt wurde>
-
-Answer:
-<explizite Antwort auf die Frage>
-
-Evidence from fund description:
-- "<wörtliches oder nahezu wörtliches Zitat 1>" (Quellenangabe, falls verfügbar)
-- "<wörtliches oder nahezu wörtliches Zitat 2>" (Quellenangabe, falls verfügbar)
-
-====================
-Instructions:
-Wenn die Fondsbeschreibung nicht genügend Informationen enthält:
-- Die Antwort muss angeben, dass die Informationen unzureichend sind
-- Der Abschnitt „Evidence“ muss erläutern, welche Informationen fehlen
-
-====================
-Fund description:
-
+Fund description excerpts:
 {{excerpts}}
 
-––––––––––––––––––––
-AUSGABEFORMAT:
-
-Geben Sie AUSSCHLIESSLICH den generierten Prompt-Text zurück.
-
-Fügen Sie NICHT hinzu:
-- Erklärungen
-- Kommentare
-- Überschriften
-- Aufzählungen
-- Jegliche Erwähnung des Referenzdokuments oder dieser Umschreibungsaufgabe
-
-––––––––––––––––––––
-REFERENZDOKUMENT:
-{reference_doc}
-
-––––––––––––––––––––
-URSPRÜNGLICHE FRAGE:
-{question}"""
+====================
+Erzeugen Sie nun den KOMPILIERTEN PROMPT. Geben Sie AUSSCHLIESSLICH den Text des kompilierten Prompts zurück.
+"""

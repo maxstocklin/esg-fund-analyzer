@@ -1,25 +1,190 @@
+version: 1
+lang: en
+
+concepts:
+  sustainability_objective_definition:
+    intent: "Definition of a sustainability objective and associated conditions"
+  sustainability_objective_examples:
+    intent: "Examples / typologies of sustainability objectives"
+  seventy_percent_rule:
+    intent: "70% threshold rule and asset perimeter"
+  asset_scope_definition:
+    intent: "What counts / exclusions (cash, derivatives, etc.)"
+  reference_framework_definition:
+    intent: "Definition of a reference framework + requirements"
+  reference_framework_examples:
+    intent: "Examples / typologies of reference frameworks"
+  kpi_definition:
+    intent: "Definition of indicators or measures (KPIs) and requirements"
+  periodic_reporting_definition:
+    intent: "Periodic publication / reporting requirements"
+  disclosure_requirements:
+    intent: "Transparency obligations / information to be provided"
+  exclusions_only_not_sustainable:
+    intent: "Rule: exclusions alone / ESG integration alone are insufficient (if present)"
+  sustainability_approaches_definitions:
+    intent: "List + definitions of recognized approaches"
+  best_in_class_definition:
+    intent: "Best-in-Class definition"
+  thematic_definition_if_any:
+    intent: "Thematic investment definition (if present)"
+  impact_definition_if_any:
+    intent: "Impact investing definition (if present)"
+  index_tracking_definition_if_any:
+    intent: "Definition of tracking a sustainable index (if present)"
+
+groups:
+  - id: obj_formalise
+    label: "Formalized sustainability objective"
+    pass_rule: "AND(q01, q02)"
+  - id: cadre_reference
+    label: "Reference framework"
+    pass_rule: "AND(q03, q04)"
+  - id: kpis
+    label: "Indicators / KPIs"
+    pass_rule: "AND(q05, q06)"
+  - id: obj_detail
+    label: "Sustainability objective (typology)"
+    pass_rule: "AND(q07)"
+  - id: approches
+    label: "Sustainability approaches"
+    pass_rule: "AND(q08)"
+  - id: final
+    label: "Product can be presented as sustainable"
+    pass_rule: "AND(group.obj_formalise, group.cadre_reference, group.kpis, group.obj_detail, group.approches)"
+
 questions:
-  - question: "Does the fund pursue a formalized sustainability objective in addition to its financial objectives?"
-  - question: "Is the sustainability objective applied to more than 70% of the fund’s assets?"
-  - question: "Does the fund have a reference framework for its sustainability objectives?"
-  - question: "What is the reference framework for the sustainability objectives?"
-  - question: "Has the manager defined sustainability indicators or measures (KPIs)?"
-  - question: "Are the sustainability indicators published periodically for investors?"
-  - question: "What is the Fund’s sustainability objective? The answer to this question is 'Yes' if and only if the answer to at least one of the following questions is 'Yes':"
-    sub:
-      - "Does the fund track an index that pursues a sustainability objective?"
-      - "Improve the ESG score?"
-      - "Invest in sustainable themes or activities?"
-      - "Alignment with the UN Sustainable Development Goals (SDGs)?"
-      - "Reduction of greenhouse gas (GHG) emissions / decarbonization?"
-      - "Alignment of the strategy with the objectives of the Paris Agreement?"
-      - "Other?"
-  - question: "Is one or more sustainability objectives specified?"
-  - question: "Which sustainability approaches are used? The answer to this question is 'Yes' if and only if the answer to at least one of the following questions is 'Yes':"
-    sub:
-      - "Track a sustainable index?"
-      - "Best-in-Class"
-      - "Reweighting based on ESG scores or quantified ESG indicators / Positive screening?"
-      - "Thematic investing?"
-      - "Impact investing?"
-  - question: "Can the product be presented as sustainable?"
+  - id: q01
+    group_id: obj_formalise
+    type: presence
+    text: "Does the fund pursue a formalized sustainability objective in addition to its financial objectives?"
+    concepts_required:
+      - sustainability_objective_definition
+      - disclosure_requirements
+      - exclusions_only_not_sustainable
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q02
+    group_id: obj_formalise
+    type: threshold
+    text: "Is the sustainability objective applied to more than 70% of the fund’s assets?"
+    concepts_required:
+      - seventy_percent_rule
+      - asset_scope_definition
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q03
+    group_id: cadre_reference
+    type: presence
+    text: "Does the fund have a reference framework for its sustainability objectives?"
+    concepts_required:
+      - reference_framework_definition
+      - reference_framework_examples
+      - sustainability_objective_definition
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q04
+    group_id: cadre_reference
+    type: extraction
+    text: "What is your reference framework for the sustainability objectives?"
+    concepts_required:
+      - reference_framework_definition
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q05
+    group_id: kpis
+    type: presence
+    text: "Has the manager defined sustainability indicators or measures (KPIs)?"
+    concepts_required:
+      - kpi_definition
+      - disclosure_requirements
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q06
+    group_id: kpis
+    type: presence
+    text: "Are the sustainability indicators published periodically for investors?"
+    concepts_required:
+      - kpi_definition
+      - periodic_reporting_definition
+      - disclosure_requirements
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q07
+    group_id: obj_detail
+    type: any_of
+    text: "Does the fund pursue at least one of the following sustainability objectives?"
+    subquestions:
+      - id: q07a
+        text: "The fund tracks an index that pursues a sustainability objective."
+      - id: q07b
+        text: "The fund aims to improve ESG scores."
+      - id: q07c
+        text: "The fund invests in sustainable themes or activities."
+      - id: q07d
+        text: "The fund is aligned with the UN Sustainable Development Goals (SDGs)."
+      - id: q07e
+        text: "The fund aims to reduce greenhouse gas emissions / decarbonization."
+      - id: q07f
+        text: "The fund is aligned with the objectives of the Paris Agreement."
+      - id: q07g
+        text: "Another sustainability objective is explicitly described."
+    logic:
+      rule: "YES_IFF_ANY_TRUE"
+    concepts_required:
+      - sustainability_objective_definition
+      - reference_framework_examples
+      - sustainability_objective_examples
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q08
+    group_id: approches
+    type: any_of
+    text: "Does the fund implement at least one sustainability approach recognized by AMAS?"
+    description: >
+      This question aims to determine whether the fund applies at least one sustainability approach
+      within the meaning of AMAS. The answer is “yes” if, and only if, at least one of the approaches
+      below is explicitly described in the fund documentation.
+    subquestions:
+      - id: q08a
+        text: "The fund tracks a sustainable index or an index pursuing a sustainability objective."
+      - id: q08b
+        text: "The fund applies a “Best-in-Class” approach."
+      - id: q08c
+        text: "The fund implements a reweighting or positive screening based on ESG scores or quantified ESG indicators."
+      - id: q08d
+        text: "The fund adopts a thematic investment approach related to sustainability."
+      - id: q08e
+        text: "The fund implements an “impact investing” approach."
+    logic:
+      rule: "YES_IFF_ANY_TRUE"
+    concepts_required:
+      - sustainability_approaches_definitions
+      - best_in_class_definition
+      - index_tracking_definition_if_any
+      - thematic_definition_if_any
+      - impact_definition_if_any
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q09
+    group_id: final
+    type: aggregator
+    text: "Can the product be presented as sustainable?"
+    logic:
+      rule: "AND_GROUPS"
+      groups_required:
+        - obj_formalise
+        - cadre_reference
+        - kpis
+        - obj_detail
+        - approches
+    decision_policy:
+      on_missing: "no"

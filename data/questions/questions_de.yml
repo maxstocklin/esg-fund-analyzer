@@ -1,25 +1,190 @@
+version: 1
+lang: de
+
+concepts:
+  sustainability_objective_definition:
+    intent: "Definition eines Nachhaltigkeitsziels und der zugehörigen Bedingungen"
+  sustainability_objective_examples:
+    intent: "Beispiele / Typologien von Nachhaltigkeitszielen"
+  seventy_percent_rule:
+    intent: "70%-Schwellenregel und Vermögensumfang"
+  asset_scope_definition:
+    intent: "Was zählt / Ausschlüsse (Cash, Derivate usw.)"
+  reference_framework_definition:
+    intent: "Definition eines Referenzrahmens + Anforderungen"
+  reference_framework_examples:
+    intent: "Beispiele / Typologien von Referenzrahmen"
+  kpi_definition:
+    intent: "Definition von Indikatoren oder Messgrößen (KPIs) und Anforderungen"
+  periodic_reporting_definition:
+    intent: "Anforderungen an die periodische Veröffentlichung / Berichterstattung"
+  disclosure_requirements:
+    intent: "Transparenzpflichten / bereitzustellende Informationen"
+  exclusions_only_not_sustainable:
+    intent: "Regel: Ausschlüsse allein / ESG-Integration allein sind unzureichend (falls vorhanden)"
+  sustainability_approaches_definitions:
+    intent: "Liste + Definitionen anerkannter Ansätze"
+  best_in_class_definition:
+    intent: "Definition von Best-in-Class"
+  thematic_definition_if_any:
+    intent: "Definition thematischer Investitionen (falls vorhanden)"
+  impact_definition_if_any:
+    intent: "Definition von Impact Investing (falls vorhanden)"
+  index_tracking_definition_if_any:
+    intent: "Definition der Nachbildung eines nachhaltigen Index (falls vorhanden)"
+
+groups:
+  - id: obj_formalise
+    label: "Formalisiertes Nachhaltigkeitsziel"
+    pass_rule: "AND(q01, q02)"
+  - id: cadre_reference
+    label: "Referenzrahmen"
+    pass_rule: "AND(q03, q04)"
+  - id: kpis
+    label: "Indikatoren / KPIs"
+    pass_rule: "AND(q05, q06)"
+  - id: obj_detail
+    label: "Nachhaltigkeitsziel (Typologie)"
+    pass_rule: "AND(q07)"
+  - id: approches
+    label: "Nachhaltigkeitsansätze"
+    pass_rule: "AND(q08)"
+  - id: final
+    label: "Produkt kann als nachhaltig präsentiert werden"
+    pass_rule: "AND(group.obj_formalise, group.cadre_reference, group.kpis, group.obj_detail, group.approches)"
+
 questions:
-  - question: "Verfolgt der Fonds neben seinen finanziellen Zielen ein formalisiertes Nachhaltigkeitsziel?"
-  - question: "Wird das Nachhaltigkeitsziel auf mehr als 70 % des Fondsvermögens angewendet?"
-  - question: "Verfügt der Fonds über einen Referenzrahmen für seine Nachhaltigkeitsziele?"
-  - question: "Welcher Referenzrahmen gilt für die Nachhaltigkeitsziele?"
-  - question: "Hat der Manager Nachhaltigkeitsindikatoren oder -kennzahlen (KPIs) festgelegt?"
-  - question: "Werden die Nachhaltigkeitsindikatoren den Investoren regelmäßig veröffentlicht?"
-  - question: "Was ist das Nachhaltigkeitsziel des Fonds? Die Antwort auf diese Frage ist „Ja“, wenn und nur wenn die Antwort auf mindestens eine der folgenden Fragen „Ja“ ist:"
-    sub:
-      - "Repliziert der Fonds einen Index, der ein Nachhaltigkeitsziel verfolgt?"
-      - "Verbesserung des ESG-Scores?"
-      - "Investitionen in nachhaltige Themen oder Aktivitäten?"
-      - "Ausrichtung an den Zielen für nachhaltige Entwicklung (SDGs) der Vereinten Nationen?"
-      - "Reduktion von Treibhausgasemissionen (THG) / Dekarbonisierung?"
-      - "Ausrichtung der Strategie an den Zielen des Pariser Abkommens?"
-      - "Andere?"
-  - question: "Sind ein oder mehrere Nachhaltigkeitsziele spezifiziert?"
-  - question: "Welche Nachhaltigkeitsansätze werden verwendet? Die Antwort auf diese Frage ist „Ja“, wenn und nur wenn die Antwort auf mindestens eine der folgenden Fragen „Ja“ ist:"
-    sub:
-      - "Replikation eines nachhaltigen Index?"
-      - "Best-in-Class"
-      - "Neugewichtung auf Basis von ESG-Scores oder quantifizierten ESG-Indikatoren / Positives Screening?"
-      - "Thematisches Investieren?"
-      - "Impact Investing?"
-  - question: "Kann das Produkt als nachhaltig dargestellt werden?"
+  - id: q01
+    group_id: obj_formalise
+    type: presence
+    text: "Verfolgt der Fonds neben seinen finanziellen Zielen ein formalisiertes Nachhaltigkeitsziel?"
+    concepts_required:
+      - sustainability_objective_definition
+      - disclosure_requirements
+      - exclusions_only_not_sustainable
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q02
+    group_id: obj_formalise
+    type: threshold
+    text: "Wird das Nachhaltigkeitsziel auf mehr als 70 % des Fondsvermögens angewendet?"
+    concepts_required:
+      - seventy_percent_rule
+      - asset_scope_definition
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q03
+    group_id: cadre_reference
+    type: presence
+    text: "Verfügt der Fonds über einen Referenzrahmen für seine Nachhaltigkeitsziele?"
+    concepts_required:
+      - reference_framework_definition
+      - reference_framework_examples
+      - sustainability_objective_definition
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q04
+    group_id: cadre_reference
+    type: extraction
+    text: "Welcher Referenzrahmen gilt für die Nachhaltigkeitsziele?"
+    concepts_required:
+      - reference_framework_definition
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q05
+    group_id: kpis
+    type: presence
+    text: "Hat der Vermögensverwalter Nachhaltigkeitsindikatoren oder -messgrößen (KPIs) festgelegt?"
+    concepts_required:
+      - kpi_definition
+      - disclosure_requirements
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q06
+    group_id: kpis
+    type: presence
+    text: "Werden die Nachhaltigkeitsindikatoren den Anlegern periodisch veröffentlicht?"
+    concepts_required:
+      - kpi_definition
+      - periodic_reporting_definition
+      - disclosure_requirements
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q07
+    group_id: obj_detail
+    type: any_of
+    text: "Verfolgt der Fonds mindestens eines der folgenden Nachhaltigkeitsziele?"
+    subquestions:
+      - id: q07a
+        text: "Der Fonds bildet einen Index nach, der ein Nachhaltigkeitsziel verfolgt."
+      - id: q07b
+        text: "Der Fonds strebt eine Verbesserung der ESG-Bewertung an."
+      - id: q07c
+        text: "Der Fonds investiert in nachhaltige Themen oder Aktivitäten."
+      - id: q07d
+        text: "Der Fonds ist mit den Zielen für nachhaltige Entwicklung (SDGs) der Vereinten Nationen ausgerichtet."
+      - id: q07e
+        text: "Der Fonds strebt die Reduktion von Treibhausgasemissionen / Dekarbonisierung an."
+      - id: q07f
+        text: "Der Fonds ist mit den Zielen des Pariser Abkommens ausgerichtet."
+      - id: q07g
+        text: "Ein anderes Nachhaltigkeitsziel ist explizit beschrieben."
+    logic:
+      rule: "YES_IFF_ANY_TRUE"
+    concepts_required:
+      - sustainability_objective_definition
+      - reference_framework_examples
+      - sustainability_objective_examples
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q08
+    group_id: approches
+    type: any_of
+    text: "Setzt der Fonds mindestens einen von der AMAS anerkannten Nachhaltigkeitsansatz um?"
+    description: >
+      Diese Frage dient dazu festzustellen, ob der Fonds mindestens einen Nachhaltigkeitsansatz
+      im Sinne der AMAS anwendet. Die Antwort lautet „yes“, wenn – und nur wenn – mindestens einer
+      der nachstehenden Ansätze in der Fondsdokumentation explizit beschrieben ist.
+    subquestions:
+      - id: q08a
+        text: "Der Fonds bildet einen nachhaltigen Index oder einen Index mit Nachhaltigkeitsziel nach."
+      - id: q08b
+        text: "Der Fonds wendet einen „Best-in-Class“-Ansatz an."
+      - id: q08c
+        text: "Der Fonds setzt eine Neugewichtung oder ein positives Screening auf Basis von ESG-Bewertungen oder quantifizierten ESG-Indikatoren um."
+      - id: q08d
+        text: "Der Fonds verfolgt einen thematischen, auf Nachhaltigkeit bezogenen Investitionsansatz."
+      - id: q08e
+        text: "Der Fonds setzt einen „Impact Investing“-Ansatz um."
+    logic:
+      rule: "YES_IFF_ANY_TRUE"
+    concepts_required:
+      - sustainability_approaches_definitions
+      - best_in_class_definition
+      - index_tracking_definition_if_any
+      - thematic_definition_if_any
+      - impact_definition_if_any
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q09
+    group_id: final
+    type: aggregator
+    text: "Kann das Produkt als nachhaltig präsentiert werden?"
+    logic:
+      rule: "AND_GROUPS"
+      groups_required:
+        - obj_formalise
+        - cadre_reference
+        - kpis
+        - obj_detail
+        - approches
+    decision_policy:
+      on_missing: "no"

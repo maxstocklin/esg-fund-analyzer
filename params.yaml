@@ -39,7 +39,7 @@ retrieval:
 
 llm:
   provider: openai
-  model: "gpt-4o-mini"
+  model: "gpt-5.2-2025-12-11"
   temperature: 0.0
 
 answering:

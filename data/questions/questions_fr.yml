@@ -1,25 +1,190 @@
+version: 1
+lang: fr
+
+concepts:
+  sustainability_objective_definition:
+    intent: "Définition d'objectif de durabilité et conditions associées"
+  sustainability_objective_examples:
+    intent: "Exemples / typologies d'objectifs de durabilité"
+  seventy_percent_rule:
+    intent: "Règle du seuil 70% et périmètre d'actifs"
+  asset_scope_definition:
+    intent: "Ce qui compte / exclusions (cash, dérivés, etc.)"
+  reference_framework_definition:
+    intent: "Définition de cadre de référence + exigences"
+  reference_framework_examples:
+    intent: "Exemples / typologies de cadre de référence"
+  kpi_definition:
+    intent: "Définition d'indicateurs ou mesures (KPIs) et exigences"
+  periodic_reporting_definition:
+    intent: "Exigences de publication périodique / reporting"
+  disclosure_requirements:
+    intent: "Obligations de transparence / informations à fournir"
+  exclusions_only_not_sustainable:
+    intent: "Règle: exclusions seules / ESG integration seules insuffisantes (si présent)"
+  sustainability_approaches_definitions:
+    intent: "Liste + définitions des approches reconnues"
+  best_in_class_definition:
+    intent: "Définition Best-in-Class"
+  thematic_definition_if_any:
+    intent: "Définition investissement thématique (si présent)"
+  impact_definition_if_any:
+    intent: "Définition impact investing (si présent)"
+  index_tracking_definition_if_any:
+    intent: "Définition répliquer un indice durable (si présent)"
+
+groups:
+  - id: obj_formalise
+    label: "Objectif de durabilité formalisé"
+    pass_rule: "AND(q01, q02)"
+  - id: cadre_reference
+    label: "Cadre de référence"
+    pass_rule: "AND(q03, q04)"
+  - id: kpis
+    label: "Indicateurs / KPIs"
+    pass_rule: "AND(q05, q06)"
+  - id: obj_detail
+    label: "Objectif de durabilité (typologie)"
+    pass_rule: "AND(q07)"
+  - id: approches
+    label: "Approches de durabilité"
+    pass_rule: "AND(q08)"
+  - id: final
+    label: "Produit présentable comme durable"
+    pass_rule: "AND(group.obj_formalise, group.cadre_reference, group.kpis, group.obj_detail, group.approches)"
+
 questions:
-  - question: "Est-ce que le fonds poursuit un objectif de durabilité formalisé en plus de ses objectifs financier?"
-  - question: "L'objectif de durablilté est-il appliqué sur plus de 70% de la fortune du fonds ?"
-  - question: "Le fonds a-t-il un cadre de référence pour les objectifs de durabilité?"
-  - question: "Quel est votre cadre de référence pour les objectifs de durabilité?"
-  - question: "Le gestionnaire a-t-il fixé des indicateurs ou mesures de durabilité (KPI's)?"
-  - question: "Est-ce que les indicateurs de durabilité sont publiés à destination des investisseurs de manière périodique?"
-  - question: "Quel est l'objectif de durablilité du Fonds? La réponse à cette question est oui, si et seulement si la réponse à au moins l'une des questions suivantes est oui:"
-    sub:
-      - "Est-ce que le fonds réplique un indice qui poursuit un objectif de durabilité?"
-      - "Améliorer le score ESG?"
-      - "Investissement dans des thématiques ou activités durables?"
-      - "Alignement avec les ODD de l'ONU?"
-      - "Réduction des émissions de gaz à effet de serre (GES) / décarbonation ?"
-      - "Alignement de la stratégie avec les objectifs de l'Accord de Paris?"
-      - "Autre(s)?"
-  - question: "Est-ce qu'un ou plusieurs objectifs de durabilité sont spécifiés?"
-  - question: "Quels sont les approches de durablilté utilisées? La réponse à cette question est oui, si et seulement si la réponse à au moins l'une des questions suivantes est oui:"
-    sub:
-      - "Répliquer un indice durable?"
-      - "Best-in-Class"
-      - "Repondération sur la base de notes ESG ou d'indicateurs ESG chiffrés/Filtrage positif?"
-      - "Investissement Thematique?"
-      - "Impact investing?"
-  - question: "Le produit peut-être présenté comme durable?"
+  - id: q01
+    group_id: obj_formalise
+    type: presence
+    text: "Est-ce que le fonds poursuit un objectif de durabilité formalisé en plus de ses objectifs financier?"
+    concepts_required:
+      - sustainability_objective_definition
+      - disclosure_requirements
+      - exclusions_only_not_sustainable
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q02
+    group_id: obj_formalise
+    type: threshold
+    text: "L'objectif de durabilité est-il appliqué sur plus de 70% de la fortune du fonds ?"
+    concepts_required:
+      - seventy_percent_rule
+      - asset_scope_definition
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q03
+    group_id: cadre_reference
+    type: presence
+    text: "Le fonds a-t-il un cadre de référence pour les objectifs de durabilité?"
+    concepts_required:
+      - reference_framework_definition
+      - reference_framework_examples
+      - sustainability_objective_definition
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q04
+    group_id: cadre_reference
+    type: extraction
+    text: "Quel est votre cadre de référence pour les objectifs de durabilité?"
+    concepts_required:
+      - reference_framework_definition
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q05
+    group_id: kpis
+    type: presence
+    text: "Le gestionnaire a-t-il fixé des indicateurs ou mesures de durabilité (KPI's)?"
+    concepts_required:
+      - kpi_definition
+      - disclosure_requirements
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q06
+    group_id: kpis
+    type: presence
+    text: "Est-ce que les indicateurs de durabilité sont publiés à destination des investisseurs de manière périodique?"
+    concepts_required:
+      - kpi_definition
+      - periodic_reporting_definition
+      - disclosure_requirements
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q07
+    group_id: obj_detail
+    type: any_of
+    text: "Le fonds poursuit-il au moins un des objectifs de durabilité suivants ?"
+    subquestions:
+      - id: q07a
+        text: "Le fonds réplique un indice qui poursuit un objectif de durabilité."
+      - id: q07b
+        text: "Le fonds vise une amélioration du score ESG."
+      - id: q07c
+        text: "Le fonds investit dans des thématiques ou activités durables."
+      - id: q07d
+        text: "Le fonds est aligné avec les ODD de l'ONU."
+      - id: q07e
+        text: "Le fonds vise la réduction des émissions de GES / décarbonation."
+      - id: q07f
+        text: "Le fonds est aligné avec les objectifs de l'Accord de Paris."
+      - id: q07g
+        text: "Autre objectif de durabilité explicitement décrit."
+    logic:
+      rule: "YES_IFF_ANY_TRUE"
+    concepts_required:
+      - sustainability_objective_definition
+      - reference_framework_examples
+      - sustainability_objective_examples
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q08
+    group_id: approches
+    type: any_of
+    text: "Le fonds met-il en œuvre au moins une approche de durabilité reconnue par l’AMAS ?"
+    description: >
+      Cette question vise à déterminer si le fonds applique au moins une approche de durabilité
+      au sens de l’AMAS. La réponse est « oui » si, et seulement si, au moins l’une des approches
+      ci-dessous est explicitement décrite dans la documentation du fonds.
+    subquestions:
+      - id: q08a
+        text: "Le fonds réplique un indice durable ou un indice poursuivant un objectif de durabilité."
+      - id: q08b
+        text: "Le fonds applique une approche « Best-in-Class »."
+      - id: q08c
+        text: "Le fonds met en œuvre une repondération ou un filtrage positif basé sur des notes ESG ou des indicateurs ESG chiffrés."
+      - id: q08d
+        text: "Le fonds adopte une approche d’investissement thématique liée à la durabilité."
+      - id: q08e
+        text: "Le fonds met en œuvre une approche d’« impact investing »."
+    logic:
+      rule: "YES_IFF_ANY_TRUE"
+    concepts_required:
+      - sustainability_approaches_definitions
+      - best_in_class_definition
+      - index_tracking_definition_if_any
+      - thematic_definition_if_any
+      - impact_definition_if_any
+    decision_policy:
+      on_missing: "insufficient"
+
+  - id: q09
+    group_id: final
+    type: aggregator
+    text: "Le produit peut-être présenté comme durable?"
+    logic:
+      rule: "AND_GROUPS"
+      groups_required:
+        - obj_formalise
+        - cadre_reference
+        - kpis
+        - obj_detail
+        - approches
+    decision_policy:
+      on_missing: "no"
