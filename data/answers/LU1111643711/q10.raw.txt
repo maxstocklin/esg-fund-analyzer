@@ -1,5 +1,0 @@
-{
-  "answer": "insufficient",
-  "reasoning": "The provided descriptions do not specify whether at least 70% of the fund's investments align with defined sustainability objectives or contribute to sustainability goals. There is mention of environmental and social characteristics, but no concrete data on the percentage of investments meeting the sustainability criteria.",
-  "sources": []
-}

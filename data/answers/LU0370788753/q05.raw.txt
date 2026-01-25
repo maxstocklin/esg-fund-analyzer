@@ -1,6 +1,6 @@
 {
   "answer": "yes",
-  "reasoning": "Le gestionnaire a fixé des indicateurs de durabilité en utilisant des scores ESG pour évaluer la performance environnementale et sociale du portefeuille par rapport à une référence. La méthodologie pour calculer ces scores est également expliquée.",
+  "reasoning": "Les extraits indiquent explicitement un indicateur de durabilité utilisé pour mesurer la caractéristique promue: le «score ESG moyen pondéré du portefeuille», comparé à celui de la référence, avec une description de la manière dont les scores ESG sont déterminés (valeurs numériques attribuées aux notations ESG).",
   "sources": [
     {
       "region_id": 1,
@@ -11,6 +11,16 @@
       "region_id": 1,
       "pages": "779",
       "quote": "Les scores ESG de chaque titre sont établis en attribuant des valeurs numériques fixes aux notations ESG de Fidelity et aux notations ESG fournies par des agences externes."
+    },
+    {
+      "region_id": 1,
+      "pages": "779",
+      "quote": "Ces valeurs numériques sont assemblées pour déterminer le score ESG moyen du portefeuille et celui de la référence."
+    },
+    {
+      "region_id": 1,
+      "pages": "779",
+      "quote": "Le score ESG moyen pondéré du portefeuille du Compartiment est mesuré par rapport à celui de la r…"
     }
   ]
 }

@@ -1,11 +1,5 @@
 {
-  "answer": "yes",
-  "reasoning": "The fund publishes sustainability indicators to investors at least semi-annually, which aligns with the regulatory requirements for periodic reporting on sustainability objectives.",
-  "sources": [
-    {
-      "region_id": 15,
-      "pages": "179-180",
-      "quote": "Semi-Annually"
-    }
-  ]
+  "answer": "insufficient",
+  "reasoning": "Les extraits fournis ne mentionnent pas explicitement la publication d’indicateurs/KPIs de durabilité aux investisseurs, ni une publication périodique (au moins annuelle) via un rapport de durabilité / reporting régulier / publication sur un site internet. Les passages disponibles décrivent surtout l’objectif, la politique d’investissement et des caractéristiques ESG (exclusions, scores ESG) ainsi qu’une mention «Semi-Annually|June and December» sans préciser qu’il s’agit d’un rapport de durabilité ni qu’il contient des indicateurs de durabilité publiés aux investisseurs.",
+  "sources": []
 }

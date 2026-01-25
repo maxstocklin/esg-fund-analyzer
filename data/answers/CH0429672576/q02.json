@@ -1,6 +1,6 @@
 {
   "answer": "insufficient",
-  "reasoning": "The provided descriptions do not specify the percentage of the fund's assets that are allocated to sustainability objectives. While there are mentions of Green Bonds and Sustainable Bonds, there is no clear indication that these investments constitute more than 70% of the fund's total assets.",
+  "reasoning": "Les extraits indiquent que le fonds poursuit un objectif financier « unter Berücksichtigung … Nachhaltigkeitspolitik \"Sustainable\" » et décrivent la contribution des Green/Sustainable Bonds, mais ils ne donnent pas explicitement (i) la part (en %) de la fortune soumise à un objectif de durabilité (alignement ou contribution) et (ii) le périmètre de calcul « hors liquidités et dérivés ». Sans ces deux éléments, il est impossible de conclure au respect du seuil de 70%.",
   "sources": [],
   "_meta": {
     "isin": "CH0429672576",

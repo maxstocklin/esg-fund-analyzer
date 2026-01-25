@@ -1,11 +1,16 @@
 {
-  "answer": "yes",
-  "reasoning": "Le fonds Mandarine Global Transition réplique un indice durable, le MSCI ACWI Net Total Return EUR Index, et vise à réaliser une performance nette supérieure à cet indice tout en contribuant à la transition énergétique et écologique.",
+  "answer": "no",
+  "reasoning": "Les extraits montrent un objectif lié à la transition énergétique/écologique et des éléments de mesure (GreenFin, Taxonomie UE, alignement +2°C), mais ne prouvent pas explicitement que cet objectif de durabilité s’applique à au moins 70% de la fortune (hors liquidités et dérivés). Selon la règle on_missing=\"no\", l’absence explicite du seuil 70% conduit à conclure que le produit ne peut pas être présenté comme durable sur la base des seuls extraits fournis.",
   "sources": [
     {
       "region_id": 4,
       "pages": "126-128",
-      "quote": "Le compartiment Mandarine Global Transition (le « Compartiment ») a pour objectif de réaliser une performance nette supérieure à MSCI ACWI Net Total Return EUR Index (all countries world index) NR (l' \"Indice\"), sur la durée de placement recommandée de 5 ans."
+      "quote": "Le Compartiment a pour objectif l’investissement durable au sens de l’article 9 du Règlement SFDR ; il est soumis aux exigences de publication d’informations dudit article 9."
+    },
+    {
+      "region_id": 2,
+      "pages": "62",
+      "quote": "la mesure d'impact du Compartiment s'effectuera au travers de la mesure de sa contribution « Changement Climatique »."
     }
   ]
 }

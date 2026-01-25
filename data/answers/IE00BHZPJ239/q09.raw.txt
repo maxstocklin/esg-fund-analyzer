@@ -1,16 +1,11 @@
 {
-  "answer": "yes",
-  "reasoning": "The fund replicates the MSCI EM ESG Enhanced Focus CTB Index, which is labeled as an EU Climate Transition benchmark. This indicates that the fund uses a sustainable investment approach by tracking an index that aligns with climate commitments and incorporates ESG criteria.",
+  "answer": "no",
+  "reasoning": "Les extraits décrivent surtout une approche basée sur des exclusions et une exposition à des émetteurs avec de meilleurs scores ESG via le suivi d’un indice («exclusion…», «exposure… higher ESG scores»). Les extraits ne démontrent pas explicitement (i) qu’au moins 70% de la fortune (hors liquidités et dérivés) poursuit un objectif de durabilité, ni (ii) un objectif défini avec un cadre de référence et des indicateurs spécifiques mesurables/contrôlables. Selon les règles AMAS fournies, une fortune collective ne doit pas être présentée comme durable si seules des exclusions et/ou une intégration ESG sont appliquées, et en cas d’informations manquantes sur les éléments requis (70%, cadre, indicateurs), la conclusion est négative.",
   "sources": [
     {
-      "region_id": 7,
-      "pages": "105-106",
-      "quote": "The investment policy of the Fund is to invest in a portfolio of equity securities that as far as possible and practicable consists of the component securities of the MSCI EM ESG Enhanced Focus CTB Index, the Fund’s Benchmark Index."
-    },
-    {
-      "region_id": 11,
-      "pages": "109",
-      "quote": "The Benchmark Index is labelled by the index provider as an EU Climate Transition benchmark within the meaning of the Benchmarks Regulation."
+      "region_id": 18,
+      "pages": "372-373",
+      "quote": "The Fund is passively managed and seeks to promote the following environmental and social characteristics by tracking the performance of the MSCI EM ESG Enhanced Focus CTB Index, its Benchmark Index: 1. exclusion of issuers deemed to be involved in certain activities considered to have negative environmental and/or social outcomes; 2. exclusion of issuers deemed to have violated United Nations Global Compact principles; 3. exclusion of issuers deemed to be involved in very severe ESG related controversies or severe environmental controversies; 4. exposure to issuers with higher environmental, social and governance (ESG) scores;"
     }
   ]
 }

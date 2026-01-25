@@ -1,5 +1,5 @@
 {
   "answer": "insufficient",
-  "reasoning": "The fund description does not provide any information regarding the publication of sustainability indicators or reports to investors, which is required to determine compliance with the reporting obligations under Articles 21 and 29.",
+  "reasoning": "Les extraits fournis décrivent l’objectif d’investissement et des données financières (p.ex. «Year Ended 08/31/24 ... Total expenses 0.59% ... Portfolio turnover rate»), mais ne mentionnent pas explicitement des «indicateurs de durabilité»/KPIs ESG, ni leur publication aux investisseurs, ni une périodicité (annuelle, rapport de durabilité, reporting régulier ou publication sur un site internet).",
   "sources": []
 }

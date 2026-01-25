@@ -1,7 +1,12 @@
 {
-  "answer": "yes",
-  "reasoning": "Le fonds poursuit un objectif de durabilité formalisé en excluant des émetteurs impliqués dans des activités ayant des conséquences environnementales et sociales négatives, et en respectant des principes de durabilité spécifiques.",
+  "answer": "no",
+  "reasoning": "Les extraits décrivent un fonds indiciel «screened» qui promeut des caractéristiques E/S via des exclusions et une réduction ciblée de l’intensité carbone, mais ne formalisent pas un «objectif de durabilité spécifié» (avec cadre de référence et indicateurs) au-delà de l’objectif financier. Selon les règles AMAS, une présentation comme durable n’est pas fondée si seules des approches de type exclusions/intégration ESG/droit de vote sont appliquées; ici, les caractéristiques décrites reposent principalement sur des exclusions.",
   "sources": [
+    {
+      "region_id": 6,
+      "pages": "76-77",
+      "quote": "The investment objective of the Fund is to seek to provide investors with a total return, taking into account both capital and income returns, which reflects the return of the MSCI EM IMI Screened Index."
+    },
     {
       "region_id": 15,
       "pages": "468-470",

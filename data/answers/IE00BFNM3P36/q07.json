@@ -1,13 +1,7 @@
 {
-  "answer": "yes",
-  "reasoning": "Le fonds iShares MSCI EM IMI Screened UCITS ETF cherche à répliquer l'indice MSCI EM IMI Screened, qui exclut les émetteurs impliqués dans des activités ayant des résultats environnementaux et sociaux négatifs, et vise une réduction ciblée de l'intensité des émissions de carbone. Cela indique un alignement avec des objectifs de durabilité.",
-  "sources": [
-    {
-      "region_id": 15,
-      "pages": "468-470",
-      "quote": "The Fund is passively managed and seeks to promote the following environmental and social characteristics by tracking the performance of the MSCI EM IMI Screened Index, its Benchmark Index: 1. exclusion of issuers involved in certain activities deemed to have negative environmental and/or social outcomes; 5. targeted reduction in carbon emission intensity."
-    }
-  ],
+  "answer": "insufficient",
+  "reasoning": "Les extraits indiquent que le fonds «promeut» des caractéristiques environnementales et sociales via des exclusions et une «targeted reduction in carbon emission intensity», mais ne mentionnent pas explicitement qu’il poursuit un objectif de durabilité (alignement ou contribution) au sens des règles, ni un cadre de référence bien défini avec des indicateurs spécifiques permettant de mesurer et contrôler un tel objectif (p.ex. seuil/trajectoire chiffrée, métrique définie, référence type SCS/ODD/taxonomie, etc.).",
+  "sources": [],
   "_meta": {
     "isin": "IE00BFNM3P36",
     "fund_name": "iShares MSCI EM IMI Screened UCITS ETF",

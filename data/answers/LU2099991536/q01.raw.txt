@@ -1,11 +1,5 @@
 {
-  "answer": "yes",
-  "reasoning": "Le fonds poursuit un objectif de durabilité formalisé en promouvant des caractéristiques environnementales et sociales, notamment en suivant un indice avec un profil de durabilité supérieur à celui de l'indice parent.",
-  "sources": [
-    {
-      "region_id": 5,
-      "pages": "561-563",
-      "quote": "tracks/tracking of a benchmark with a sustainability profile (ESG Score) that is higher than the parent benchmark’s sustainability profile."
-    }
-  ]
+  "answer": "insufficient",
+  "reasoning": "Les extraits indiquent que le produit promeut des caractéristiques environnementales et/ou sociales via le suivi d’un indice avec un profil de durabilité (ESG Score) supérieur au benchmark parent et via des filtres/notations ESG. Cependant, ils ne décrivent pas explicitement un ou plusieurs « objectifs de durabilité spécifiés » poursuivis au-delà des objectifs financiers (p.ex. alignement ou contribution à des objectifs de durabilité définis), ni un seuil de 70% de la fortune (hors liquidités et dérivés) dédié à cet objectif. Les indicateurs de durabilité sont mentionnés mais non fournis dans les extraits.",
+  "sources": []
 }

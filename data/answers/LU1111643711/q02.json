@@ -1,6 +1,6 @@
 {
   "answer": "insufficient",
-  "reasoning": "The provided descriptions do not specify the percentage of the fund's assets that are aligned with sustainability objectives. There is mention of sustainable investments and environmental characteristics, but no concrete data on the proportion of the fund that meets the sustainability criteria.",
+  "reasoning": "Les extraits fournis décrivent des caractéristiques ESG/SFDR (p.ex. définition d’« Sustainable investment » et usage des dérivés) mais ne donnent pas explicitement (i) la part (%) de la fortune du fonds à laquelle s’applique un objectif de durabilité (alignement ou contribution) et (ii) le périmètre de calcul « hors liquidités et dérivés ». Sans ces deux éléments explicites, il est impossible de conclure au respect du seuil de 70%.",
   "sources": [],
   "_meta": {
     "isin": "LU1111643711",

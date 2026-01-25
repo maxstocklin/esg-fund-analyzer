@@ -1,5 +1,5 @@
 {
   "answer": "insufficient",
-  "reasoning": "La documentation du fonds ne fournit pas d'informations claires sur le cadre de référence spécifique pour les objectifs de durabilité. Bien qu'il soit mentionné que le fonds suit une politique de durabilité, les détails sur les critères adoptés ou les objectifs spécifiques ne sont pas fournis.",
+  "reasoning": "Les extraits mentionnent une « Nachhaltigkeitspolitik \"Sustainable\" » et des caractéristiques de Green/Sustainable Bonds, mais n’indiquent pas explicitement un cadre de référence pour les objectifs de durabilité (p. ex. taxonomie UE, Swiss Climate Scores, ODD ONU, SASB, notations externes, modèle propriétaire, critères d’un organisme public/ONG/industrie). Il manque donc l’identification explicite du cadre de référence utilisé pour définir les objectifs de durabilité.",
   "sources": []
 }

@@ -1,13 +1,7 @@
 {
-  "answer": "yes",
-  "reasoning": "Le fonds poursuit un objectif de durabilité formalisé en cherchant à obtenir un score ESG supérieur à celui de sa référence, ce qui indique un engagement envers des caractéristiques environnementales et sociales.",
-  "sources": [
-    {
-      "region_id": 1,
-      "pages": "779",
-      "quote": "Le Compartiment promeut des caractéristiques environnementales et sociales en cherchant à ce que son portefeuille obtienne un score ESG supérieur à celui de sa référence."
-    }
-  ],
+  "answer": "insufficient",
+  "reasoning": "Les extraits indiquent que le compartiment «promeut des caractéristiques environnementales et sociales» via un objectif de score ESG («score ESG supérieur à celui de sa référence») et décrivent une méthodologie de calcul du score. Toutefois, ils ne précisent pas un ou plusieurs «objectifs de durabilité spécifiés» au-delà des objectifs financiers (alignement ou contribution à des objectifs de durabilité), ni un cadre de référence explicite pour ces objectifs, ni le seuil de 70% (hors liquidités et dérivés) requis pour une fortune collective présentée comme durable. Il manque donc les éléments permettant d’établir un objectif de durabilité formalisé au sens requis.",
+  "sources": [],
   "_meta": {
     "isin": "LU0370788753",
     "fund_name": "Fidelity Funds US High Yield Y Acc",

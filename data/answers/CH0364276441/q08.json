@@ -1,11 +1,21 @@
 {
   "answer": "yes",
-  "reasoning": "Le fonds spécifie des objectifs de durabilité en intégrant des critères environnementaux, sociaux et de gouvernance (ESG) dans le processus de sélection des investissements et de construction du portefeuille, visant à améliorer les paramètres ESG du portefeuille.",
+  "reasoning": "Les extraits indiquent explicitement que le compartiment intègre des critères ESG dans la sélection et la construction du portefeuille (intégration ESG) et qu’il applique des approches d’exclusion ainsi que Best-in-Class/filtrage positif, qui sont des approches de durabilité reconnues par l’AMAS.",
   "sources": [
     {
       "region_id": 7,
       "pages": "54",
-      "quote": "les critères environnementaux, sociaux et de gouvernance (ESG) sont intégrés dans le processus de sélection des investissements et de construction du portefeuille."
+      "quote": "Pour la partie de la fortune telle que fixée dans la politique de placement, les critères environnementaux, sociaux et de gouvernance (ESG) sont intégrés dans le processus de sélection des investissements et de construction du portefeuille."
+    },
+    {
+      "region_id": 7,
+      "pages": "54",
+      "quote": "Les approches durables retenues sont celles de l’exclusion, Best-inClass (MSCI ESG Rating de BB au moins) et du filtrage positif."
+    },
+    {
+      "region_id": 7,
+      "pages": "54",
+      "quote": "Le portefeuille ne doit détenir en direct aucune position d’émetteurs exclus."
     }
   ],
   "_meta": {

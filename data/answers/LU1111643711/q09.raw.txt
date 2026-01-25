@@ -1,5 +1,21 @@
 {
-  "answer": "insufficient",
-  "reasoning": "The fund description does not provide specific information on whether the ELEVA European Selection Fund employs any of the sustainable investment approaches such as replicating a sustainable index, Best-in-Class, ESG screening, thematic investing, or impact investing. While it mentions sustainable investment characteristics, it lacks details on the specific approaches used.",
-  "sources": []
+  "answer": "no",
+  "reasoning": "Les extraits fournis montrent surtout un objectif financier et une divulgation SFDR (Article 8) avec des définitions (p.ex. Taxonomie UE), mais ne démontrent pas explicitement (i) un objectif de durabilité d’alignement ou de contribution poursuivi par le fonds, (ii) l’application à au moins 70% de la fortune (hors liquidités et dérivés), ni (iii) un cadre de référence + des indicateurs spécifiques mesurables/contrôlables. Avec on_missing=\"no\", l’absence explicite de ces éléments requis conduit à conclure que le produit ne peut pas être présenté comme durable.",
+  "sources": [
+    {
+      "region_id": 2,
+      "pages": "76-92",
+      "quote": "**Investment Objective**\n\nFinancial investment objective: the ELEVA European Selection Fund seeks to achieve superior long-term risk adjusted\nreturns and capital growth by investing predominantly in European equities and equity related s…"
+    },
+    {
+      "region_id": 5,
+      "pages": "281-290",
+      "quote": "**Template pre-contractual disclosure for the financial products referred to in Article 8,**\n**paragraphs 1, 2 and 2a, of Regulation (EU) 2019/2088 and Article 6, first paragraph, of**\n**Regulation (EU) 2020/852**"
+    },
+    {
+      "region_id": 6,
+      "pages": "298-299",
+      "quote": "**To what minimum extent are sustainable investments with an environmental**\n**objective aligned with the EU Taxonomy?**\n\nNot applicable."
+    }
+  ]
 }

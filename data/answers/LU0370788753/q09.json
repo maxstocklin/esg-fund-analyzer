@@ -1,11 +1,11 @@
 {
-  "answer": "yes",
-  "reasoning": "Le fonds utilise une approche Best-in-Class en cherchant à obtenir un score ESG supérieur à celui de sa référence, ce qui implique une évaluation positive des titres en fonction de leurs performances ESG.",
+  "answer": "no",
+  "reasoning": "Les extraits montrent uniquement une promotion de caractéristiques E/S via une approche d’intégration ESG (objectif de score ESG supérieur à la référence, basé sur des notations). Ils ne démontrent pas explicitement (i) un objectif de durabilité d’alignement ou de contribution, (ii) l’application à au moins 70% de la fortune (hors liquidités et dérivés), ni (iii) un cadre de référence et des indicateurs spécifiques pour mesurer/contrôler un objectif de durabilité au sens requis. Avec on_missing=\"no\", le produit ne peut pas être présenté comme durable.",
   "sources": [
     {
       "region_id": 1,
       "pages": "779",
-      "quote": "Le Compartiment promeut des caractéristiques environnementales et sociales en cherchant à ce que son portefeuille obtienne un score ESG supérieur à celui de sa référence."
+      "quote": "Le Compartiment promeut des caractéristiques environnementales et sociales en cherchant à ce que son portefeuille obtienne un score ESG supérieur à celui de sa référence. Les scores ESG sont déterminés par rapport aux notations ESG."
     }
   ],
   "_meta": {

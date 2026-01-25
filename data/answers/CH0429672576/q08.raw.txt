@@ -1,11 +1,5 @@
 {
-  "answer": "yes",
-  "reasoning": "Le fonds spécifie des objectifs de durabilité en mentionnant une politique de durabilité applicable et en visant à obtenir un rendement tout en préservant le capital à long terme. Cela indique un alignement avec des objectifs de durabilité.",
-  "sources": [
-    {
-      "region_id": 6,
-      "pages": "89-91",
-      "quote": "Das Anlageziel dieses Teilvermögens besteht hauptsächlich darin, laufenden Ertrag mit langfristiger Erhaltung des Kapitals unter Berücksichtigung der für dieses Teilvermögen anwendbaren Nachhaltigkeitspolitik 'Sustainable' des Vermögensverwalters zu erzielen."
-    }
-  ]
+  "answer": "insufficient",
+  "reasoning": "Les extraits mentionnent une «Nachhaltigkeitspolitik \"Sustainable\"» et décrivent des Green/Social/Sustainable Bonds, mais ne décrivent pas explicitement une approche AMAS identifiable (exclusions systématiques, best-in-class/positive-screening, intégration ESG, investissements thématiques, impact investing, stewardship, ou souci du climat). Il manque notamment une description du processus (p.ex. critères d’exclusion, intégration ESG systématique, engagement/vote, objectifs climatiques, etc.) permettant de qualifier l’approche selon les définitions AMAS.",
+  "sources": []
 }

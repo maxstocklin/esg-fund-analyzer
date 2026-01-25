@@ -1,10 +1,3 @@
-# app.py
-# Quick-win Streamlit demo:
-# - Reads LLM answers from: Path(params["paths"]["answers"])
-# - Finds the source PDF in: Path(params["paths"]["raw"]["funds_dir"])
-# - Lets you browse Fund -> Question -> Answer
-# - Lets you click a source and renders the PDF page with highlights for the quoted text
-
 from __future__ import annotations
 
 import io
@@ -15,6 +8,8 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 import streamlit as st
+import base64
+import streamlit.components.v1 as components
 
 # PyMuPDF
 import fitz  # pip install pymupdf
@@ -39,9 +34,138 @@ def load_params_fallback(params_path: str = "params.yaml") -> Dict[str, Any]:
 # -----------------------------
 # Helpers
 # -----------------------------
+from rapidfuzz import fuzz
+
+
+def best_fuzzy_snippet(page_text: str, quote: str, window_chars: int = 420, step: int = 120):
+    """
+    Returns (score_0_100, snippet) or None
+    """
+    t = normalize_text_for_search(page_text or "")
+    q = normalize_text_for_search(quote or "")
+    if not t or not q:
+        return None
+
+    best_score = -1
+    best_snip = ""
+
+    # Slide a window over the page text
+    max_start = max(1, len(t) - 20)
+    for start in range(0, max_start, step):
+        end = min(len(t), start + window_chars)
+        chunk = t[start:end]
+        score = fuzz.partial_ratio(q, chunk)  # 0..100
+        if score > best_score:
+            best_score = score
+            best_snip = chunk
+        if best_score >= 92:  # early exit
+            break
+
+    if best_score < 70:
+        return None
+
+    # Return a shorter piece that is more likely to be found on the PDF page
+    snippet = best_snip[:160].strip()
+    if len(snippet) > 40:
+        return best_score, snippet
+
+    return None
+
+@st.cache_data(show_spinner=False)
+def build_fund_index(answers_dir: Path) -> dict:
+    """
+    Returns:
+      funds: {isin_dir: {"isin":..., "name":..., "dir": Path}}
+      display: ["Fund Name (ISIN)", ...] aligned with keys
+      display_to_isin: {display_str: isin_dir}
+    """
+    funds = {}
+    for isin_dir in sorted([p for p in answers_dir.iterdir() if p.is_dir()]):
+        # pick first q*.json to read meta
+        qfiles = sorted(isin_dir.glob("q*.json"))
+        fund_name = ""
+        if qfiles:
+            try:
+                obj = read_json(qfiles[0])
+                meta = obj.get("_meta", {}) or {}
+                fund_name = meta.get("fund_name") or ""
+            except Exception:
+                pass
+
+        isin = isin_dir.name
+        if not fund_name:
+            fund_name = isin  # fallback
+
+        funds[isin] = {"isin": isin, "name": fund_name, "dir": isin_dir}
+
+    # build display strings
+    display = []
+    display_to_isin = {}
+    for isin, info in funds.items():
+        disp = f"{info['name']} ({isin})" if info["name"] != isin else isin
+        display.append(disp)
+        display_to_isin[disp] = isin
+
+    return {"funds": funds, "display": display, "display_to_isin": display_to_isin}
+
+
+@st.cache_data(show_spinner=False)
+def load_questions_spec(questions_yml: Path) -> dict:
+    import yaml
+    spec = yaml.safe_load(questions_yml.read_text(encoding="utf-8"))
+
+    groups = {g["id"]: g.get("label", g["id"]) for g in spec.get("groups", [])}
+    questions = {}
+    q_to_group = {}
+
+    for q in spec.get("questions", []):
+        qid = q["id"]
+        questions[qid] = q
+        q_to_group[qid] = q.get("group_id")
+
+    # Also map group -> list of question ids (in file order)
+    group_to_qids = {gid: [] for gid in groups.keys()}
+    for qid, gid in q_to_group.items():
+        if gid in group_to_qids:
+            group_to_qids[gid].append(qid)
+
+    return {"raw": spec, "groups": groups, "questions": questions, "q_to_group": q_to_group, "group_to_qids": group_to_qids}
+
+
+def build_question_label(q: dict) -> str:
+    """
+    Human-friendly label: include any_of subquestions in a compact way.
+    """
+    base = q.get("text", q.get("id", ""))
+    if q.get("type") == "any_of" and q.get("subquestions"):
+        subs = [sq.get("text", "").strip() for sq in q["subquestions"] if sq.get("text")]
+        # keep it readable
+        subs_preview = "; ".join(subs[:4])
+        if len(subs) > 4:
+            subs_preview += f"; … (+{len(subs)-4})"
+        return f"{base}  —  {subs_preview}"
+    return base
+
+
 def read_json(path: Path) -> Dict[str, Any]:
     return json.loads(path.read_text(encoding="utf-8"))
 
+@st.cache_data(show_spinner=False)
+def get_pdf_page_count(pdf_path_str: str) -> int:
+    doc = fitz.open(pdf_path_str)
+    n = len(doc)
+    doc.close()
+    return n
+
+@st.cache_data(show_spinner=False)
+def render_pdf_page_png(pdf_path_str: str, page_num_1based: int, dpi: int = 160) -> bytes:
+    doc = fitz.open(pdf_path_str)
+    idx = max(0, min(len(doc) - 1, page_num_1based - 1))
+    page = doc[idx]
+    pix = page.get_pixmap(dpi=dpi)
+    b = pix.tobytes("png")
+    doc.close()
+    return b
 
 def list_funds_from_answers(answers_dir: Path) -> List[str]:
     # expects answers_dir/<ISIN>/qXX.json
@@ -178,6 +302,68 @@ def parse_pages_to_page_numbers(pages: Optional[str]) -> List[int]:
     nums = [int(x) for x in re.findall(r"\d+", s)]
     return nums[:5]
 
+@st.cache_data(show_spinner=False)
+def render_pdf_page_with_highlights_v2(
+    pdf_path_str: str,
+    page_num_1based: int,
+    quote: str,
+    dpi: int = 160,
+    use_fuzzy: bool = True,
+) -> tuple[bytes, bool, int, dict]:
+    """
+    Returns: (png_bytes, found_any, match_count_total, debug_info)
+    debug_info = {"method": "...", "needle": "...", "fuzzy_score": int|None}
+    """
+    pdf_path = Path(pdf_path_str)
+    doc = fitz.open(str(pdf_path))
+    page_index = max(0, page_num_1based - 1)
+    page_index = min(page_index, len(doc) - 1)
+    page = doc[page_index]
+
+    debug = {"method": None, "needle": None, "fuzzy_score": None}
+
+    # 1) strict-ish search using your needles
+    needles = candidate_needles(quote)
+    found_any = False
+    total_matches = 0
+
+    for needle in needles:
+        rects = page.search_for(needle)
+        if rects:
+            found_any = True
+            total_matches = len(rects)
+            debug["method"] = "exact_search"
+            debug["needle"] = needle
+            for r in rects[:100]:
+                page.add_highlight_annot(r)
+            break
+
+    # 2) fallback: rapidfuzz -> find best snippet on this page text, then search_for(snippet)
+    if (not found_any) and use_fuzzy and quote:
+        page_text = page.get_text("text") or ""
+        fuzzy = best_fuzzy_snippet(page_text, quote)
+        if fuzzy:
+            score, snip = fuzzy
+            debug["fuzzy_score"] = int(score)
+
+            # try search on that snippet
+            rects = page.search_for(snip)
+            if not rects and len(snip) > 80:
+                # try mid slice (often better if headings differ)
+                rects = page.search_for(snip[25:120].strip())
+
+            if rects:
+                found_any = True
+                total_matches = len(rects)
+                debug["method"] = "fuzzy_snippet_search"
+                debug["needle"] = snip
+                for r in rects[:12]:
+                    page.add_highlight_annot(r)
+
+    pix = page.get_pixmap(dpi=dpi)
+    png_bytes = pix.tobytes("png")
+    doc.close()
+    return png_bytes, found_any, total_matches, debug
 
 @st.cache_data(show_spinner=False)
 def render_pdf_page_with_highlights(
@@ -220,31 +406,41 @@ def render_pdf_page_with_highlights(
 # -----------------------------
 # Streamlit App
 # -----------------------------
-st.set_page_config(page_title="ESG Prospectus QA Demo", layout="wide")
-st.title("ESG Prospectus QA Demo (Quick Win)")
+st.set_page_config(page_title="ESG Funds Research Assistant", layout="wide")
+st.title("ESG Funds Research Assistant")
 
-with st.sidebar:
-    st.header("Paths")
+# with st.sidebar:
+#     st.header("Paths")
 
-    # Load params and resolve directories
-    params_path = st.text_input("params.yaml path", value="params.yaml")
-    try:
-        params = load_params_fallback(params_path)
-        answers_dir = Path(params["paths"]["answers"]).resolve()
-        raw_funds_dir = Path(params["paths"]["raw"]["funds_dir"]).resolve()
-        st.success("Loaded params.yaml")
-    except Exception as e:
-        st.error(f"Could not load params.yaml: {e}")
-        st.stop()
+#     # Load params and resolve directories
+#     params_path = st.text_input("params.yaml path", value="params.yaml")
+#     try:
+#         params = load_params_fallback(params_path)
+#         answers_dir = Path(params["paths"]["answers"]).resolve()
+#         raw_funds_dir = Path(params["paths"]["raw"]["funds_dir"]).resolve()
+#         st.success("Loaded params.yaml")
+#     except Exception as e:
+#         st.error(f"Could not load params.yaml: {e}")
+#         st.stop()
 
-    st.caption(f"Answers: {answers_dir}")
-    st.caption(f"Raw PDFs: {raw_funds_dir}")
+#     st.caption(f"Answers: {answers_dir}")
+#     st.caption(f"Raw PDFs: {raw_funds_dir}")
 
-    st.divider()
-    st.header("Settings")
-    dpi = st.slider("PDF render DPI", min_value=100, max_value=220, value=160, step=10)
-    show_raw_json = st.checkbox("Show raw JSON", value=False)
-    max_pdfs_dropdown = st.number_input("Max PDFs in manual dropdown", min_value=50, max_value=5000, value=500, step=50)
+#     st.divider()
+#     st.header("Settings")
+#     dpi = st.slider("PDF render DPI", min_value=100, max_value=220, value=160, step=10)
+#     show_raw_json = st.checkbox("Show raw JSON", value=False)
+    # max_pdfs_dropdown = st.number_input("Max PDFs in manual dropdown", min_value=50, max_value=5000, value=500, step=50)
+
+dpi = 160
+max_pdfs_dropdown = 500
+try:
+    params = load_params_fallback("params.yaml")
+    answers_dir = Path(params["paths"]["answers"]).resolve()
+    raw_funds_dir = Path(params["paths"]["raw"]["funds_dir"]).resolve()
+except Exception as e:
+    st.error(f"Could not load params.yaml: {e}")
+    st.stop()
 
 
 fund_ids = list_funds_from_answers(answers_dir)
@@ -255,26 +451,66 @@ if not fund_ids:
 col_left, col_right = st.columns([0.52, 0.48], gap="large")
 
 with col_left:
-    st.subheader("1) Select fund + question")
+    st.subheader("1) Select fund & question")
 
-    fund_id = st.selectbox("Fund (folder name, usually ISIN)", fund_ids, index=0)
-    fund_dir = answers_dir / fund_id
+    # Load question spec (choose FR here; adapt if you have lang switch)
+    questions_yml = Path(params["paths"]["questions_dir"]) / "questions_fr.yml"
+    qspec = load_questions_spec(questions_yml)
+
+    # Fund selector by name
+    idx = build_fund_index(answers_dir)
+    fund_display = st.selectbox("Fund", idx["display"], index=0)
+    fund_id = idx["display_to_isin"][fund_display]         # ISIN folder
+    fund_dir = idx["funds"][fund_id]["dir"]
+
+    # Build an index of answers in this fund folder: question_id -> json_path
     qfiles = list_question_files(fund_dir)
     if not qfiles:
         st.warning(f"No question JSON files found under {fund_dir}")
         st.stop()
 
-    qfile = st.selectbox("Question", qfiles, format_func=lambda p: p.name, index=0)
+    qid_to_file = {}
+    for p in qfiles:
+        try:
+            obj = read_json(p)
+            qid = (obj.get("_meta") or {}).get("question_id")
+            if qid:
+                qid_to_file[qid] = p
+        except Exception:
+            pass
 
+    # Group selector by label (only groups that exist in this fund results)
+    available_qids = set(qid_to_file.keys())
+    available_groups = []
+    for gid, qids in qspec["group_to_qids"].items():
+        if any(qid in available_qids for qid in qids):
+            available_groups.append(gid)
+
+    group_labels = [qspec["groups"][gid] for gid in available_groups]
+    chosen_group_label = st.selectbox("Group", group_labels, index=0)
+    chosen_group_id = available_groups[group_labels.index(chosen_group_label)]
+
+    # Question selector by text (only those in group + present on disk)
+    qids_in_group = [qid for qid in qspec["group_to_qids"].get(chosen_group_id, []) if qid in available_qids]
+    if not qids_in_group:
+        st.warning("No questions available for this group in the outputs.")
+        st.stop()
+
+    qlabels = [build_question_label(qspec["questions"][qid]) for qid in qids_in_group]
+    chosen_q_label = st.selectbox("Question", qlabels, index=0)
+    chosen_qid = qids_in_group[qlabels.index(chosen_q_label)]
+    qfile = qid_to_file[chosen_qid]
+
+    # Now read the selected answer JSON
     answer_obj = read_json(qfile)
     answer = (answer_obj.get("answer") or "").strip()
     reasoning = (answer_obj.get("reasoning") or "").strip()
     sources = parse_sources(answer_obj)
 
-    # Fund meta if present
     meta = answer_obj.get("_meta", {}) or {}
-    fund_name = meta.get("fund_name") or ""
-    st.markdown(f"**Fund:** {fund_id}  \n**Name:** {fund_name}")
+    fund_name = meta.get("fund_name") or idx["funds"][fund_id]["name"]
+
+    st.markdown(f"**Fund:** {fund_name}  \n**ISIN:** {fund_id}  \n**Question ID:** {chosen_qid}")
 
     # Nice status chip
     if answer.lower() in {"yes", "no"}:
@@ -309,84 +545,101 @@ with col_left:
         st.caption(f"Region: {chosen.region_id} | Pages: {chosen.pages}")
         st.code(chosen.quote.strip() if chosen.quote else "(empty quote)", language="text")
 
-    if show_raw_json:
-        st.divider()
-        st.markdown("**Raw answer JSON**")
-        st.json(answer_obj)
-
-
 with col_right:
-    st.subheader("2) PDF Preview + Highlight")
+    st.subheader("2) PDF Page Preview")
 
-    # Try auto map by ISIN/folder
+    # --- Resolve pdf_path ---
     auto_pdf = find_pdf_for_isin(raw_funds_dir, fund_id)
-
     if auto_pdf:
-        st.success(f"Auto-selected PDF: {auto_pdf.name}")
         pdf_path = auto_pdf
-        manual_pick = False
+        # st.success(f"Auto-selected PDF: {pdf_path.name}")
     else:
         st.warning("Could not auto-match PDF by ISIN in filename. Pick manually:")
-        manual_pick = True
         pdfs = list_all_pdfs(raw_funds_dir, limit=int(max_pdfs_dropdown))
         if not pdfs:
             st.error(f"No PDFs found under {raw_funds_dir}")
             st.stop()
         pdf_path = st.selectbox("PDF file", pdfs, format_func=lambda p: p.name, index=0)
 
-    # Page selection
-    page_num = 1
-    quote_for_highlight = ""
+    if not pdf_path or not pdf_path.exists():
+        st.error("PDF path does not exist.")
+        st.stop()
+
+    # --- Determine target page from selected source ---
+    if "preview_page" not in st.session_state:
+        st.session_state["preview_page"] = 1
+    if "last_source_key" not in st.session_state:
+        st.session_state["last_source_key"] = None
+
     pages_hint = None
+    quote_for_highlight = ""
 
     if selected_source_idx is not None and sources:
         chosen = sources[selected_source_idx]
         pages_hint = chosen.pages
-        page_candidates = parse_pages_to_page_numbers(pages_hint)
-        if page_candidates:
-            page_num = page_candidates[0]
         quote_for_highlight = chosen.quote or ""
 
-    page_num = st.number_input("Page (1-based)", min_value=1, value=int(page_num), step=1)
+        # build a stable key for "the currently selected source"
+        # (fund + question + source index is usually enough)
+        source_key = f"{fund_id}|{qfile.stem}|{selected_source_idx}"
 
-    # Render
-    if pdf_path and pdf_path.exists():
-        with st.spinner("Rendering PDF page…"):
-            img_bytes, found_any, match_count = render_pdf_page_with_highlights(
-                str(pdf_path),
-                int(page_num),
-                quote_for_highlight,
-                dpi=int(dpi),
-            )
+        # jump ONLY if source changed since last run
+        if st.session_state["last_source_key"] != source_key:
+            candidates = parse_pages_to_page_numbers(pages_hint)
+            if candidates:
+                st.session_state["preview_page"] = int(candidates[0])
+            st.session_state["last_source_key"] = source_key
 
-        st.image(Image.open(io.BytesIO(img_bytes)), caption=f"{pdf_path.name} — page {page_num}", use_container_width=True)
+    # --- Navigation controls (+/-) ---
+    n_pages = get_pdf_page_count(str(pdf_path))
+    st.session_state["preview_page"] = max(1, min(n_pages, int(st.session_state["preview_page"])))
 
-        if selected_source_idx is not None and sources:
-            if found_any:
-                st.success(f"Highlight found ({match_count} match(es)).")
-            else:
-                st.warning(
-                    "Could not find the quote text on that page (common if line breaks/hyphenation differ). "
-                    "Try nearby pages or shorten the quote."
-                )
+    nav1, nav2, nav3 = st.columns([0.14, 0.14, 0.72])
 
-        # Quick navigation if we have a page range
-        if pages_hint:
-            page_candidates = parse_pages_to_page_numbers(pages_hint)
-            if len(page_candidates) > 1:
-                st.caption("Quick jump within cited page range:")
-                cols = st.columns(min(6, len(page_candidates)))
-                for idx, pnum in enumerate(page_candidates[:6]):
-                    if cols[idx].button(f"Go {pnum}", key=f"jump_{fund_id}_{qfile.stem}_{pnum}"):
-                        st.session_state["page_num_override"] = pnum
-                        st.rerun()
+    with nav1:
+        if st.button("◀︎", use_container_width=True):
+            st.session_state["preview_page"] = max(1, st.session_state["preview_page"] - 1)
+            st.rerun()
 
-        # Handle jump state
-        if "page_num_override" in st.session_state:
-            st.session_state.pop("page_num_override", None)
+    with nav2:
+        if st.button("▶︎", use_container_width=True):
+            st.session_state["preview_page"] = min(n_pages, st.session_state["preview_page"] + 1)
+            st.rerun()
 
+    with nav3:
+        # do_highlight = st.checkbox("Highlight quote (best effort)", value=True)
+        do_highlight = st.checkbox("Highlight quote", value=True)
+        # use_fuzzy = st.checkbox("Fuzzy match (RapidFuzz)", value=True)
+        use_fuzzy = True
+
+    # --- Render page (optionally highlight quote) ---
+    page_to_show = int(st.session_state["preview_page"])
+
+
+    page_to_show = int(st.session_state["preview_page"])
+
+    if do_highlight and quote_for_highlight:
+        img_bytes, found_any, match_count, dbg = render_pdf_page_with_highlights_v2(
+            str(pdf_path),
+            page_to_show,
+            quote_for_highlight,
+            dpi=int(dpi),
+            use_fuzzy=use_fuzzy,
+        )
+        st.image(Image.open(io.BytesIO(img_bytes)), caption=f"{pdf_path.name} — page {page_to_show}", use_container_width=True)
+
+        # Debug / UX
+        if found_any:
+            # st.success(f"Highlight ok ({match_count} match(es)) — method={dbg.get('method')}")
+            if dbg.get("fuzzy_score") is not None:
+                st.caption(f"Fuzzy score: {dbg['fuzzy_score']}/100")
+        else:
+            st.warning("No highlight found. Try +/- 1 page, or shorten quote.")
+            if dbg.get("fuzzy_score") is not None:
+                st.caption(f"Best fuzzy score on page: {dbg['fuzzy_score']}/100 (below match threshold)")
     else:
-        st.error("PDF path does not exist.")
+        img_bytes = render_pdf_page_png(str(pdf_path), page_to_show, dpi=int(dpi))
+        st.image(Image.open(io.BytesIO(img_bytes)), caption=f"{pdf_path.name} — page {page_to_show}", use_container_width=True)
 
 st.divider()
 st.caption(

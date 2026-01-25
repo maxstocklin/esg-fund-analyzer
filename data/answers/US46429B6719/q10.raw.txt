@@ -1,5 +1,0 @@
-{
-  "answer": "insufficient",
-  "reasoning": "The fund description does not provide any information regarding the fund's alignment with specific sustainability objectives or whether it meets the 70% threshold for sustainable investments. There are no details on the sustainability criteria or indicators used to measure and control sustainability objectives.",
-  "sources": []
-}

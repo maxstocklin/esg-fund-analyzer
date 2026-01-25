@@ -1,6 +1,6 @@
 {
   "answer": "insufficient",
-  "reasoning": "The provided excerpts do not specify any sustainability objectives for the iShares MSCI China ETF. There is no mention of alignment with sustainability goals or any defined sustainability framework.",
+  "reasoning": "Les extraits indiquent uniquement que le fonds «seeks to track the investment results of an index composed of Chinese equities»، sans mention d’exclusions, de filtrage positif/best-in-class, d’intégration ESG, d’investissement thématique/impact, de stewardship (vote/engagement) ou d’objectif climat. Il manque donc une description explicite d’au moins une approche de durabilité reconnue par l’AMAS (ou un indice explicitement durable).",
   "sources": [],
   "_meta": {
     "isin": "US46429B6719",

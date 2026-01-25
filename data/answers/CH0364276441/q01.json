@@ -1,16 +1,16 @@
 {
-  "answer": "yes",
-  "reasoning": "Le fonds BCV Swiss Franc Credit Bonds ESG poursuit un objectif de durabilité formalisé en intégrant des critères environnementaux, sociaux et de gouvernance (ESG) dans le processus de sélection des investissements. Il utilise des approches durables telles que l'exclusion et le Best-in-Class, et vise à améliorer les paramètres ESG du portefeuille.",
+  "answer": "no",
+  "reasoning": "Les extraits décrivent un objectif financier (« obtenir une plus-value à long terme ») et une démarche ESG visant à « améliorer les paramètres ESG » via des approches de type intégration/Best-in-Class et exclusions. Aucun objectif de durabilité spécifié (alignement ou contribution à un objectif de durabilité) n’est formulé au-delà de l’objectif financier, ni formalisé par un cadre de référence et des indicateurs de mesure/contrôle d’un objectif de durabilité.",
   "sources": [
     {
       "region_id": 7,
       "pages": "54",
-      "quote": "les critères environnementaux, sociaux et de gouvernance (ESG) sont intégrés dans le processus de sélection des investissements et de construction du portefeuille."
+      "quote": "L'objectif du compartiment est d’obtenir une plus-value à long terme."
     },
     {
       "region_id": 7,
       "pages": "54",
-      "quote": "Les approches durables retenues sont celles de l’exclusion, Best-in-Class (MSCI ESG Rating de BB au moins) et du filtrage positif."
+      "quote": "Pour la partie de la fortune telle que fixée dans la politique de placement, les critères environnementaux, sociaux et de gouvernance (ESG) sont intégrés dans le processus de sélection des investissements et de construction du portefeuille. La démarche vise à améliorer les paramètres ESG du portefeuille du compartiment. Les approches durables retenues sont celles de l’exclusion, Best-inClass (MSCI ESG Rating de BB au moins) et du filtrage positif."
     }
   ],
   "_meta": {

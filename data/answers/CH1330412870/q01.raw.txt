@@ -1,16 +1,21 @@
 {
-  "answer": "yes",
-  "reasoning": "Le fonds BCV Swiss Responsible Equity Indexed poursuit un objectif de durabilité formalisé en investissant au moins deux tiers de sa fortune en titres de sociétés qui font partie de l'indice Swiss Responsible Equity Index, lequel prend en compte des critères environnementaux, sociaux et de gouvernance (ESG). Cela indique un alignement avec des objectifs de durabilité spécifiés.",
+  "answer": "no",
+  "reasoning": "Les extraits décrivent uniquement un objectif financier (répliquer passivement un indice) et une prise en compte de critères ESG via la méthodologie de l’indice (best-in-class, exclusions Ethos). Aucun objectif de durabilité «spécifié» au-delà de l’objectif financier (avec cadre/indicateurs propres au fonds) n’est formulé dans les extraits.",
   "sources": [
     {
       "region_id": 2,
       "pages": "6-11",
-      "quote": "Le compartiment investit au moins deux tiers de sa fortune en titres de participation et droits-valeurs de sociétés qui font partie de l’indice Swiss Responsible Equity Index."
+      "quote": "L'objectif du compartiment est d’obtenir, par une gestion passive, une performance équivalente, dividendes réinvestis, à celle de son indice de référence, le Swiss Responsible Equity Index TR. Ce dernier mesure la performance des actions suisses en tenant compte des critères environnementaux, sociaux et de gouvernance (ESG)."
     },
     {
       "region_id": 6,
       "pages": "22-23",
-      "quote": "L’indice Swiss Responsible Equity Index (SREI) mesure l’évolution des actions suisses sur la base d’une évaluation ESG fournie par la société ETHOS SERVICES SA."
+      "quote": "L’objectif du compartiment est d’obtenir, par une gestion passive, une performance équivalente, dividendes réinvestis, à celle de son indice de référence, le Swiss Responsible Equity Index TR."
+    },
+    {
+      "region_id": 6,
+      "pages": "22-23",
+      "quote": "L’indice est constitué des composants du SPI ayant une note ESG (Ethos ESG Rating) de B+ au moins, sur une échelle de A+ à C (approche Best-in-Class). De plus, les émetteurs ne doivent pas tomber dans le champ des exclusions sectorielles et normatives ressortant des Principes d’Ethos pour l’investissement socialement responsable"
     }
   ]
 }

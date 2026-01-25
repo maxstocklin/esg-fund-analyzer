@@ -1,11 +1,5 @@
 {
-  "answer": "yes",
-  "reasoning": "Le fonds dispose d'un cadre de référence pour ses objectifs de durabilité, car il mentionne une 'durabilitéspolitik' (politique de durabilité) applicable, qui guide les investissements en tenant compte des critères de durabilité.",
-  "sources": [
-    {
-      "region_id": 6,
-      "pages": "89-91",
-      "quote": "Das Anlageziel dieses Teilvermögens besteht hauptsächlich darin, laufenden Ertrag mit langfristiger Erhaltung des Kapitals unter Berücksichtigung der für dieses Teilvermögen anwendbaren Nachhaltigkeitspolitik 'Sustainable' des Vermögensverwalters zu erzielen."
-    }
-  ]
+  "answer": "insufficient",
+  "reasoning": "Les extraits mentionnent une «Nachhaltigkeitspolitik \"Sustainable\"» et des investissements en Green/Sustainable Bonds, mais ne citent pas explicitement un cadre de référence (p.ex. taxonomie UE, SDGs, Swiss Climate Scores, normes/notations ESG externes, modèle propriétaire) utilisé pour définir les objectifs de durabilité. L’information nécessaire sur le cadre de référence manque donc.",
+  "sources": []
 }

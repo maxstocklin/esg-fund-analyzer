@@ -1,11 +1,16 @@
 {
-  "answer": "no",
-  "reasoning": "Le fonds ne spécifie pas d'objectifs de durabilité conformes aux exigences réglementaires, car il se concentre uniquement sur l'obtention d'un score ESG supérieur à celui de sa référence sans mentionner d'objectifs de durabilité définis ou mesurables.",
+  "answer": "yes",
+  "reasoning": "Les extraits indiquent que le compartiment vise, via des critères ESG (scores/notations), à obtenir un score ESG du portefeuille supérieur à celui de sa référence, ce qui correspond à une approche Best-in-Class/Positive-Screening (meilleurs résultats que l’ordre de comparaison).",
   "sources": [
     {
       "region_id": 1,
       "pages": "779",
       "quote": "Le Compartiment promeut des caractéristiques environnementales et sociales en cherchant à ce que son portefeuille obtienne un score ESG supérieur à celui de sa référence."
+    },
+    {
+      "region_id": 1,
+      "pages": "779",
+      "quote": "Les scores ESG sont déterminés par rapport aux notations ESG."
     }
   ],
   "_meta": {

@@ -1,21 +1,5 @@
 {
-  "answer": "yes",
-  "reasoning": "The fund seeks to replicate the MSCI EM ESG Enhanced Focus CTB Index, which is labelled as an EU Climate Transition benchmark. This indicates that the fund is aligned with the objectives of reducing carbon emissions consistent with the Paris Agreement. Additionally, the fund promotes environmental and social characteristics by excluding issuers involved in negative activities and by focusing on those with higher ESG scores.",
-  "sources": [
-    {
-      "region_id": 7,
-      "pages": "1",
-      "quote": "The investment policy of the Fund is to invest in a portfolio of equity securities that as far as possible and practicable consists of the component securities of the MSCI EM ESG Enhanced Focus CTB Index, the Fund’s Benchmark Index."
-    },
-    {
-      "region_id": 11,
-      "pages": "1",
-      "quote": "The Benchmark Index seeks to provide exposure to a portfolio that is on a trajectory towards reducing carbon emissions in a manner consistent with the long-term global warming objectives of the Paris Agreement."
-    },
-    {
-      "region_id": 18,
-      "pages": "1",
-      "quote": "The Fund is passively managed and seeks to promote the following environmental and social characteristics by tracking the performance of the MSCI EM ESG Enhanced Focus CTB Index."
-    }
-  ]
+  "answer": "insufficient",
+  "reasoning": "Les extraits montrent que le fonds «promeut» des caractéristiques environnementales et sociales via un indice CTB (exclusions, exposition à des scores ESG plus élevés, trajectoire de réduction des émissions), mais ils ne décrivent pas explicitement un «objectif de durabilité» (alignement ou contribution) au sens requis, ni un cadre de référence et des indicateurs spécifiques permettant de mesurer et contrôler un tel objectif, ni le seuil de 70% de la fortune (hors liquidités et dérivés) affecté à cet objectif.",
+  "sources": []
 }

@@ -1,6 +1,6 @@
 {
-  "answer": "no",
-  "reasoning": "Le fonds ne spécifie pas d'objectifs de durabilité conformes aux exigences réglementaires, car il se concentre uniquement sur des pratiques d'exclusion et d'intégration ESG sans mentionner d'objectifs de durabilité mesurables ou spécifiques.",
+  "answer": "yes",
+  "reasoning": "Les extraits indiquent explicitement une approche d’exclusions (exclusion systématique de certains émetteurs) et un filtrage positif/Best-in-Class (exposition à des émetteurs avec des scores ESG plus élevés) via le suivi d’un indice. Cela correspond à des approches de durabilité reconnues par l’AMAS (exclusions et positive-screening).",
   "sources": [
     {
       "region_id": 18,

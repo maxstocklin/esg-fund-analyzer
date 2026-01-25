@@ -1,11 +1,21 @@
 {
-  "answer": "no",
-  "reasoning": "Le fonds ne respecte pas les critères de durabilité car il se base principalement sur des exclusions et des approches d'intégration ESG, sans mentionner un cadre de référence bien défini pour ses objectifs de durabilité. De plus, il est indiqué que le fonds exclut certains émetteurs, mais cela ne suffit pas à répondre aux exigences de durabilité.",
+  "answer": "yes",
+  "reasoning": "Les extraits identifient explicitement un cadre de référence pour l’objectif climatique via un indice labellisé « EU Climate Transition benchmark » au sens du Benchmarks Regulation, aligné sur l’Accord de Paris, et précisent l’usage des notations ESG et/ou critères de screening du fournisseur d’indice (données tierces).",
   "sources": [
     {
-      "region_id": 18,
-      "pages": "372-373",
-      "quote": "The Fund is passively managed and seeks to promote the following environmental and social characteristics by tracking the performance of the MSCI EM ESG Enhanced Focus CTB Index, its Benchmark Index: 1. exclusion of issuers deemed to be involved in certain activities considered to have negative environmental and/or social outcomes;"
+      "region_id": 11,
+      "pages": "109",
+      "quote": "The Benchmark Index is labelled by the index provider as an EU Climate Transition benchmark within the meaning of the Benchmarks Regulation."
+    },
+    {
+      "region_id": 11,
+      "pages": "109",
+      "quote": "The Benchmark Index seeks to provide exposure to a portfolio that is on a trajectory towards reducing carbon emissions in a manner consistent with the long-term global warming objectives of the Paris Agreement."
+    },
+    {
+      "region_id": 11,
+      "pages": "109",
+      "quote": "Screening of issuers for inclusion within the Benchmark Index is carried out by the index provider based on the index provider’s ESG ratings and / or screening criteria."
     }
   ],
   "_meta": {

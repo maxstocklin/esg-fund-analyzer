@@ -1,16 +1,11 @@
 {
-  "answer": "no",
-  "reasoning": "Le fonds ne respecte pas les critères de durabilité car il se base principalement sur des approches telles que l'exclusion, l'intégration ESG et le filtrage positif, sans démontrer un alignement substantiel avec des objectifs de durabilité spécifiques. De plus, il n'est pas précisé quel pourcentage de la fortune est conforme aux prescriptions de durabilité.",
+  "answer": "yes",
+  "reasoning": "Les extraits identifient explicitement un cadre de référence/critère externe pour l’approche durable via l’utilisation d’un rating ESG spécifique (MSCI ESG Rating) avec un seuil minimum (BB). Cela constitue un cadre de référence explicite pour mesurer/contrôler l’amélioration des paramètres ESG du portefeuille.",
   "sources": [
     {
       "region_id": 7,
       "pages": "54",
-      "quote": "Les approches durables retenues sont celles de l’exclusion, Best-in-Class (MSCI ESG Rating de BB au moins) et du filtrage positif."
-    },
-    {
-      "region_id": 3,
-      "pages": "22-23",
-      "quote": "L’investissement socialement responsable (ISR) fait partie de la finance durable. Il désigne toute approche d’investissement intégrant des facteurs environnementaux, sociaux et de gouvernance (ESG) dans la sélection et la gestion des investissements."
+      "quote": "Les approches durables retenues sont celles de l’exclusion, Best-inClass (MSCI ESG Rating de BB au moins) et du filtrage positif."
     }
   ]
 }

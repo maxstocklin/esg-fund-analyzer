@@ -1,5 +1,16 @@
 {
-  "answer": "insufficient",
-  "reasoning": "Les informations fournies ne spécifient pas clairement un ou plusieurs objectifs de durabilité conformément aux exigences réglementaires. Bien que le fonds mentionne des caractéristiques environnementales et sociales, il n'indique pas explicitement des objectifs de durabilité mesurables ou un cadre de référence bien défini.",
-  "sources": []
+  "answer": "yes",
+  "reasoning": "Les extraits indiquent explicitement une approche d’exclusions (exclusion d’émetteurs impliqués dans certaines activités) et une approche de filtrage positif/best-in-class via un seuil ESG (MSCI ESG Rating minimum) et un profil ESG supérieur au benchmark parent. Ces éléments correspondent à des approches de durabilité reconnues par l’AMAS (exclusions et best-in-class/positive-screening).",
+  "sources": [
+    {
+      "region_id": 4,
+      "pages": "263-267",
+      "quote": "In the current Index, securities must have a MSCI ESG Rating of BBB or higher. The Index excludes issuers involved in the following business lines/activities as per the standard Bloomberg MSCI SRI screen: Alcohol, Tobacco, Gambling, Adult Entertainment, Genetically Modified organisms (GMO), Nuclear Power, Civilian Firearms, Military Weapons."
+    },
+    {
+      "region_id": 5,
+      "pages": "561-563",
+      "quote": "tracks/tracking of a benchmark with a sustainability profile (ESG Score) that is higher than the parent benchmark’s sustainability profile."
+    }
+  ]
 }

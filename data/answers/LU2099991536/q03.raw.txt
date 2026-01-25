@@ -1,16 +1,21 @@
 {
   "answer": "yes",
-  "reasoning": "Le fonds dispose d'un cadre de référence pour ses objectifs de durabilité, car il suit un indice qui intègre des critères ESG spécifiques, notamment l'exclusion d'émetteurs impliqués dans des activités controversées et la nécessité d'avoir une note ESG d'au moins BBB.",
+  "reasoning": "Les extraits indiquent explicitement un cadre de référence sous forme d’indice/benchmark de durabilité (Bloomberg MSCI Global Liquid Corporates Sustainable Bond Index) utilisé pour atteindre les caractéristiques environnementales/sociales et pour l’approche ESG du fonds (gestion passive répliquant l’indice). Cela constitue un cadre de référence clair pour les objectifs/caractéristiques de durabilité.",
   "sources": [
     {
-      "region_id": 4,
-      "pages": "263-267",
-      "quote": "securities must have a MSCI ESG Rating of BBB or higher. The Index excludes issuers involved in the following business lines/activities as per the standard Bloomberg MSCI SRI screen: Alcohol, Tobacco, Gambling, Adult Entertainment, Genetically Modified organisms (GMO), Nuclear Power, Civilian Firearms, Military Weapons."
+      "region_id": 5,
+      "pages": "561-563",
+      "quote": "This financial product is passively managed and tracks an index (“Index/Reference Benchmark”)."
     },
     {
       "region_id": 5,
       "pages": "561-563",
-      "quote": "tracks/tracking of a benchmark with a sustainability profile (ESG Score) that is higher than the parent benchmark’s sustainability profile."
+      "quote": "The Reference Benchmark designated for the purpose of attaining the characteristic promoted by the financial product is the Bloomberg MSCI Global Liquid Corporates Sustainable Bond Index."
+    },
+    {
+      "region_id": 4,
+      "pages": "263-267",
+      "quote": "As the investment objective is to replicate an index, the portfolio management of the fund is passive. As a result, the approach taken in relation to the consideration of ESG criteria is the one taken by the Index, namely Bloomberg MSCI Global Liquid Corporates Sustainable Bond."
     }
   ]
 }

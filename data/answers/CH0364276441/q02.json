@@ -1,11 +1,16 @@
 {
-  "answer": "no",
-  "reasoning": "L'objectif de durabilité n'est pas appliqué sur plus de 70% de la fortune du fonds, car les approches durables retenues incluent uniquement des méthodes d'exclusion, Best-in-Class et filtrage positif, sans mentionner une application systématique des critères ESG sur la majorité des investissements.",
+  "answer": "insufficient",
+  "reasoning": "Les extraits indiquent seulement que les critères ESG sont intégrés «pour la partie de la fortune telle que fixée dans la politique de placement», sans préciser de pourcentage (p.ex. 70% ou plus) ni le périmètre de calcul «hors liquidités et dérivés». Il manque donc (i) la part chiffrée de la fortune soumise à l’objectif/démarche de durabilité et (ii) la confirmation explicite que ce seuil est évalué en excluant liquidités et dérivés.",
   "sources": [
     {
       "region_id": 7,
       "pages": "54",
-      "quote": "Les approches durables retenues sont celles de l’exclusion, Best-in-Class (MSCI ESG Rating de BB au moins) et du filtrage positif."
+      "quote": "Pour la partie de la fortune telle que fixée dans la politique de placement, les critères environnementaux, sociaux et de gouvernance (ESG) sont intégrés dans le processus de sélection des investissements et de construction du portefeuille."
+    },
+    {
+      "region_id": 2,
+      "pages": "8-9",
+      "quote": "Le gestionnaire de fortune intègre, pour la partie de la fortune du compartiment telle que fixée dans la politique de placement, le…"
     }
   ],
   "_meta": {

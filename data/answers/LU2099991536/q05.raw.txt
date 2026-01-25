@@ -1,5 +1,5 @@
 {
   "answer": "insufficient",
-  "reasoning": "The provided excerpts mention that the fund tracks an index with a sustainability profile and that it promotes certain environmental and social characteristics. However, there is no clear information on specific sustainability indicators or the methodology used to measure them. Details on how these indicators are defined and reported are lacking.",
+  "reasoning": "Les extraits mentionnent des caractéristiques ESG (p.ex. « ESG Score » supérieur au benchmark parent) et introduisent une section « What sustainability indicators are used… », mais le contenu décrivant explicitement les indicateurs/KPI utilisés (et leur définition/méthodologie) n’est pas fourni dans les extraits. Il n’est donc pas explicitement indiqué que des KPI/indicateurs de durabilité ont été fixés/définis.",
   "sources": []
 }

@@ -1,11 +1,11 @@
 {
-  "answer": "yes",
-  "reasoning": "Le fonds utilise plusieurs approches de durabilité, notamment l'exclusion, Best-in-Class (MSCI ESG Rating de BB au moins) et le filtrage positif. Ces approches sont clairement mentionnées dans la description du fonds.",
+  "answer": "no",
+  "reasoning": "Les extraits décrivent une approche basée sur l’intégration de critères ESG et des exclusions/Best-in-Class/filtrage positif visant à « améliorer les paramètres ESG », mais ne démontrent pas explicitement (i) un objectif de durabilité d’alignement ou de contribution, (ii) l’application à au moins 70% de la fortune (hors liquidités et dérivés), ni (iii) un cadre de référence avec des indicateurs spécifiques mesurables/contrôlables. Avec on_missing=\"no\", le produit ne peut pas être présenté comme durable.",
   "sources": [
     {
       "region_id": 7,
       "pages": "54",
-      "quote": "Les approches durables retenues sont celles de l’exclusion, Best-in-Class (MSCI ESG Rating de BB au moins) et du filtrage positif."
+      "quote": "Pour la partie de la fortune telle que fixée dans la politique de placement, les critères environnementaux, sociaux et de gouvernance (ESG) sont intégrés dans le processus de sélection des investissements et de construction du portefeuille. La démarche vise à améliorer les paramètres ESG du portefeuille du compartiment. Les approches durables retenues sont celles de l’exclusion, Best-inClass (MSCI ESG Rating de BB au moins) et du filtrage positif."
     }
   ],
   "_meta": {

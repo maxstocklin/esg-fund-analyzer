@@ -1,7 +1,18 @@
 {
-  "answer": "insufficient",
-  "reasoning": "The documentation does not provide a clear framework of reference for the sustainability objectives of the ELEVA European Selection Fund. While it mentions the EU Taxonomy as a classification system for environmentally sustainable economic activities, it lacks specific details on how the fund aligns with or contributes to defined sustainability objectives. Additionally, there is no mention of a minimum threshold for sustainable investments or specific exclusions that would clarify the fund's sustainability criteria.",
-  "sources": [],
+  "answer": "yes",
+  "reasoning": "Les extraits identifient explicitement un cadre de référence pour les objectifs/ caractéristiques de durabilité via la « EU Taxonomy », décrite comme un système de classification établi par le Règlement (UE) 2020/852, et des sections dédiées à l’alignement des investissements sur cette taxonomie.",
+  "sources": [
+    {
+      "region_id": 5,
+      "pages": "281-290",
+      "quote": "The EU Taxonomy is a classification system laid down in Regulation (EU) 2020/852, establishing a list of environmentally sustainable economic activities."
+    },
+    {
+      "region_id": 6,
+      "pages": "298-299",
+      "quote": "To what minimum extent are sustainable investments with an environmental objective aligned with the EU Taxonomy? Not applicable."
+    }
+  ],
   "_meta": {
     "isin": "LU1111643711",
     "fund_name": "Eleva European Selection",

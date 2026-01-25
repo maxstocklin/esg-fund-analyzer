@@ -1,13 +1,7 @@
 {
-  "answer": "yes",
-  "reasoning": "Le fonds a défini des indicateurs de durabilité en suivant la performance de l'indice MSCI EM ESG Enhanced Focus CTB, qui exclut les émetteurs impliqués dans des activités ayant des résultats environnementaux ou sociaux négatifs et favorise ceux avec de meilleurs scores ESG.",
-  "sources": [
-    {
-      "region_id": 18,
-      "pages": "372-373",
-      "quote": "The Fund is passively managed and seeks to promote the following environmental and social characteristics by tracking the performance of the MSCI EM ESG Enhanced Focus CTB Index, its Benchmark Index: 1. exclusion of issuers deemed to be involved in certain activities considered to have negative environmental and/or social outcomes; 2. exclusion of issuers deemed to have violated United Nations Global Compact principles; 3. exclusion of issuers deemed to be involved in very severe ESG related controversies or severe environmental controversies; 4. exposure to issuers with higher environmental, social and governance (ESG) scores;"
-    }
-  ],
+  "answer": "insufficient",
+  "reasoning": "Les extraits décrivent des caractéristiques/approches (exclusions, exposition à des scores ESG plus élevés, trajectoire de réduction des émissions) et mentionnent des « ESG ratings and / or screening criteria », mais ne précisent pas explicitement que le gestionnaire/le fonds a fixé/défini des indicateurs de durabilité/KPI (« indicateurs spécifiques ») pour mesurer et suivre/contrôler des objectifs de durabilité, ni ne publient une méthodologie de calcul de tels indicateurs.",
+  "sources": [],
   "_meta": {
     "isin": "IE00BHZPJ239",
     "fund_name": "iShares MSCI Emerging Markets ESG Enhanced CTB UCITS ETF",

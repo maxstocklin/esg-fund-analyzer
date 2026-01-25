@@ -1,16 +1,21 @@
 {
-  "answer": "yes",
-  "reasoning": "Le fonds UBS BBG MSCI Global Liquid Corp Sustainable UCITS ETF suit un indice qui a un profil de durabilité supérieur à celui de son indice parent, et il exclut des émetteurs impliqués dans des activités non durables. Cela indique qu'il investit dans des thématiques durables et améliore les scores ESG.",
+  "answer": "insufficient",
+  "reasoning": "Les extraits indiquent que le produit promeut des caractéristiques environnementales et/ou sociales via le suivi d’un indice avec un profil de durabilité (ESG Score) supérieur au benchmark parent, et décrivent des filtres/notations (MSCI ESG Rating BBB ou plus, exclusions, MSCI ESG Controversy Score). Cependant, les extraits ne mentionnent pas explicitement un objectif de durabilité (alignement ou contribution) poursuivi par le fonds au sens des règles, ni ne fournissent les « sustainability indicators » effectivement utilisés (la section est tronquée: « The characteri… »). Il manque donc la preuve explicite d’un objectif de durabilité défini avec un cadre de référence et des indicateurs spécifiques.",
   "sources": [
     {
-      "region_id": 4,
-      "pages": "263-267",
-      "quote": "the portfolio management of the fund is passive. As a result, the approach taken in relation to the consideration of ESG criteria is the one taken by the Index, namely Bloomberg MSCI Global Liquid Corporates Sustainable Bond."
+      "region_id": 5,
+      "pages": "561-563",
+      "quote": "The following characteristics are promoted by the financial product:\n\n- tracks/tracking of a benchmark with a sustainability profile (ESG Score) that is higher than the\nparent benchmark’s sustainability profile.\n\nThe Reference Benchmark designated for the purpose of attaining the characteristic promoted\nby the financial product is the Bloomberg MSCI Global Liquid Corporates Sustainable Bond Index."
     },
     {
       "region_id": 5,
       "pages": "561-563",
-      "quote": "tracks/tracking of a benchmark with a sustainability profile (ESG Score) that is higher than the parent benchmark’s sustainability profile."
+      "quote": "What sustainability indicators are used to measure the attainment of each of\nthe environmental or social characteristics promoted by this financial product?\n\nThe characteri…"
+    },
+    {
+      "region_id": 4,
+      "pages": "263-267",
+      "quote": "In the current Index, securities must have a MSCI ESG Rating of BBB or higher. The Index excludes issuers\ninvolved in the following business lines/activities as per the standard Bloomberg MSCI SRI screen: Alcohol, Tobacco,\nGambling, Adult Entertainment, Genetically Modified organisms (GMO), Nuclear Power, Civilian Firearms, Military\nWeapons."
     }
   ],
   "_meta": {

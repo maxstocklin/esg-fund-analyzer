@@ -1,11 +1,16 @@
 {
-  "answer": "yes",
-  "reasoning": "Le fonds utilise une approche d'investissement durable en répliquant un indice durable, comme indiqué dans la description du fonds qui mentionne que le 'Teilvermögen wird in Anlehnung an den in der Tabelle zum Prospekt genannten Referenzindex aktiv verwaltet'.",
+  "answer": "no",
+  "reasoning": "Les extraits mentionnent seulement une prise en compte d’une « Nachhaltigkeitspolitik \"Sustainable\" » et décrivent des Green/Sustainable Bonds comme contribuant positivement, mais ne prouvent pas explicitement (i) un objectif de durabilité d’alignement ou de contribution poursuivi par le fonds, (ii) l’application à au moins 70% de la fortune (hors liquidités et dérivés), ni (iii) un cadre de référence et des indicateurs mesurables. Avec on_missing=\"no\", le produit ne peut pas être présenté comme durable.",
   "sources": [
     {
       "region_id": 6,
       "pages": "89-91",
-      "quote": "Das Teilvermögen wird in Anlehnung an den in der Tabelle zum Prospekt genannten Referenzindex aktiv verwaltet"
+      "quote": "Das Anlageziel dieses Teilvermögens besteht hauptsächlich darin, laufenden Ertrag mit langfristiger Erhaltung des Kapitals unter Berücksichtigung der für dieses Teilvermögen anwendbaren Nachhaltigkeitspolitik \"Sustainable\" des Vermögensverwalters zu erzielen."
+    },
+    {
+      "region_id": 3,
+      "pages": "33-34",
+      "quote": "Anlagen in Green Bonds oder Sustainable Bonds leisten damit einen Beitrag zu einer positiven Veränderung in Bezug auf das jeweilige Ausschlusskriterium."
     }
   ]
 }

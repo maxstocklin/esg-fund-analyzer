@@ -1,5 +1,16 @@
 {
   "answer": "insufficient",
-  "reasoning": "The description does not provide specific information on the percentage of the fund's assets that are aligned with sustainability objectives. While it mentions that the fund tracks an index with a sustainability profile, it does not clarify if this applies to more than 70% of the fund's assets.",
-  "sources": []
+  "reasoning": "Les extraits décrivent des caractéristiques ESG (suivi d’un indice « Sustainable », exclusions, exigence de notation MSCI ESG), mais ne donnent pas explicitement (i) la part (%) de la fortune à laquelle s’applique un objectif de durabilité, ni (ii) le périmètre de calcul « hors liquidités et dérivés ». Sans ces deux éléments, il est impossible de conclure au respect du seuil de 70%.",
+  "sources": [
+    {
+      "region_id": 4,
+      "pages": "263-267",
+      "quote": "In the current Index, securities must have a MSCI ESG Rating of BBB or higher. The Index excludes issuers involved in the following business lines/activities as per the standard Bloomberg MSCI SRI screen: Alcohol, Tobacco, Gambling, Adult Entertainment, Genetically Modified organisms (GMO), Nuclear Power, Civilian Firearms, Military Weapons."
+    },
+    {
+      "region_id": 5,
+      "pages": "561-563",
+      "quote": "This financial product is passively managed and tracks an index (“Index/Reference Benchmark”). The following characteristics are promoted by the financial product: - tracks/tracking of a benchmark with a sustainability profile (ESG Score) that is higher than the parent benchmark’s sustainability profile."
+    }
+  ]
 }

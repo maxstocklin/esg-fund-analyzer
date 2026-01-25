@@ -1,5 +1,5 @@
 {
   "answer": "insufficient",
-  "reasoning": "La description du fonds indique que le Compartiment promeut des caractéristiques environnementales et sociales en cherchant à obtenir un score ESG supérieur à celui de sa référence. Cependant, il n'est pas précisé si ces caractéristiques sont appliquées à plus de 70% de la fortune du fonds, ni si d'autres objectifs de durabilité sont poursuivis. Les informations sur la proportion de la fortune du fonds dédiée à ces objectifs de durabilité manquent.",
+  "reasoning": "Les extraits indiquent que le compartiment « promeut des caractéristiques environnementales et sociales » via un objectif de score ESG supérieur à la référence, mais ne précisent pas (i) la part (%) de la fortune à laquelle s’applique un objectif de durabilité (alignement ou contribution) ni (ii) le périmètre de calcul « hors liquidités et dérivés ». Il est donc impossible de conclure au respect du seuil de 70%.",
   "sources": []
 }

@@ -1,11 +1,16 @@
 {
-  "answer": "no",
-  "reasoning": "Le fonds ne respecte pas les critères de durabilité car il ne définit pas un cadre de référence clair pour ses objectifs de durabilité, se basant uniquement sur des scores ESG sans mentionner de critères spécifiques adoptés par un organisme public ou non gouvernemental.",
+  "answer": "yes",
+  "reasoning": "Les extraits indiquent explicitement que le cadre de référence utilisé pour mesurer l’objectif (score ESG supérieur à la référence) repose sur des notations ESG, combinant les notations ESG de Fidelity et celles d’agences externes, ce qui constitue un cadre de référence (données/analyses externes et modèle propriétaire).",
   "sources": [
     {
       "region_id": 1,
       "pages": "779",
-      "quote": "Le Compartiment promeut des caractéristiques environnementales et sociales en cherchant à ce que son portefeuille obtienne un score ESG supérieur à celui de sa référence."
+      "quote": "Le Compartiment promeut des caractéristiques environnementales et sociales en cherchant à ce que son portefeuille obtienne un score ESG supérieur à celui de sa référence. Les scores ESG sont déterminés par rapport aux notations ESG."
+    },
+    {
+      "region_id": 1,
+      "pages": "779",
+      "quote": "Les scores ESG de chaque titre sont établis en attribuant des valeurs numériques fixes aux notations ESG de Fidelity et aux notations ESG fournies par des agences externes."
     }
   ],
   "_meta": {

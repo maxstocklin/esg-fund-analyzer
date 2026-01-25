@@ -1,5 +1,5 @@
 {
   "answer": "insufficient",
-  "reasoning": "The provided excerpts do not specify any clear sustainability objectives or goals that the ELEVA European Selection Fund pursues. While there are mentions of sustainable investments and environmental characteristics, there are no defined objectives of sustainability that meet the regulatory requirements.",
+  "reasoning": "Les extraits fournis indiquent que le produit est un Article 8 SFDR et mentionnent une « ESG policy », mais ne décrivent pas explicitement au moins une approche AMAS identifiable (exclusions systématiques, best-in-class/positive-screening, intégration ESG via un processus systématique, investissements thématiques, impact avec KPI, stewardship/vote/engagement, ou objectif climat avec réduction d’empreinte et cibles). Il manque notamment des éléments concrets sur la méthode d’investissement (p.ex. liste d’exclusions, critères contraignants de sélection, description du processus d’intégration ESG, politique d’engagement/vote, ou objectifs/cibles climat).",
   "sources": []
 }

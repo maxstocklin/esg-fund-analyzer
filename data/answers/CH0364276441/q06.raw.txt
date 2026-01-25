@@ -1,5 +1,11 @@
 {
   "answer": "insufficient",
-  "reasoning": "The fund description does not provide explicit information about the periodic publication of sustainability indicators or reports to investors, as required by Articles 21 and 29. There is mention of ESG integration and investment strategies, but no details on the frequency or content of sustainability reporting.",
-  "sources": []
+  "reasoning": "Les extraits décrivent l’intégration ESG et mentionnent seulement un «suivi régulier», mais ne disent pas explicitement que des indicateurs/KPIs de durabilité sont publiés aux investisseurs, ni qu’ils le sont de manière périodique (p.ex. «au moins une fois par année», «rapport sur la durabilité», «reporting régulier», «publication sur une page internet»).",
+  "sources": [
+    {
+      "region_id": 7,
+      "pages": "54",
+      "quote": "La démarche vise à améliorer les paramètres ESG du portefeuille du compartiment... Un suivi régulier est effectué."
+    }
+  ]
 }

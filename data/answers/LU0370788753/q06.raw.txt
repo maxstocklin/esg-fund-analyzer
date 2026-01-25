@@ -1,5 +1,5 @@
 {
   "answer": "insufficient",
-  "reasoning": "Les informations fournies ne précisent pas si le fonds publie un rapport sur la durabilité au moins une fois par an, comme l'exige l'Art. 21 et l'Art. 29. Il est mentionné que le fonds promeut des caractéristiques environnementales et sociales et mesure les scores ESG, mais il n'est pas indiqué s'il y a une communication régulière des résultats aux investisseurs.",
+  "reasoning": "Les extraits décrivent des indicateurs/mesures ESG (score ESG, intensité carbone, émissions carbone, etc.) et leur mode de calcul, mais ne mentionnent pas explicitement qu’ils sont «publiés» aux investisseurs ni une périodicité de publication (p.ex. «au moins une fois par année», «rapport sur la durabilité», «reporting régulier», «publication sur une page internet»).",
   "sources": []
 }

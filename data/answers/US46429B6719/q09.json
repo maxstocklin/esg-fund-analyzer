@@ -1,11 +1,11 @@
 {
-  "answer": "yes",
-  "reasoning": "The fund seeks to track the investment results of an index, which qualifies as replicating a sustainable index.",
+  "answer": "no",
+  "reasoning": "Les extraits ne mentionnent aucun objectif de durabilité (alignement ou contribution), ni un seuil de 70% de la fortune (hors liquidités et dérivés), ni un cadre de référence et des indicateurs mesurables. Ils décrivent uniquement un objectif financier de réplication d’un indice d’actions chinoises; selon la règle on_missing=\"no\", le produit ne peut pas être présenté comme durable.",
   "sources": [
     {
-      "region_id": 2,
-      "pages": "121-123",
-      "quote": "The iShares MSCI China ETF seeks to track the investment results of an index composed of Chinese equities that are available to international investors."
+      "region_id": 1,
+      "pages": "28-29",
+      "quote": "The iShares MSCI China ETF (the “Fund”) seeks to track the investment results of an index composed of Chinese equities that are available to international investors."
     }
   ],
   "_meta": {

@@ -1,11 +1,16 @@
 {
-  "answer": "yes",
-  "reasoning": "Le fonds iShares MSCI EM ESG Enhanced CTB UCITS ETF poursuit un objectif de durabilité formalisé en excluant des émetteurs impliqués dans des activités ayant des conséquences environnementales ou sociales négatives et en favorisant ceux avec de meilleures notes ESG. Cela répond aux critères de durabilité spécifiés.",
+  "answer": "no",
+  "reasoning": "Les extraits décrivent la promotion de caractéristiques E/S via (i) exclusions et (ii) exposition à des émetteurs avec de meilleurs scores ESG, ce qui correspond à des approches de type «exclusions» et «intégration ESG». Aucun objectif de durabilité spécifié (alignement/contribution) formalisé avec cadre de référence et indicateurs n’est explicitement présenté comme objectif du fonds au-delà de l’objectif financier de réplication d’indice.",
   "sources": [
     {
       "region_id": 18,
       "pages": "372-373",
-      "quote": "The Fund is passively managed and seeks to promote the following environmental and social characteristics by tracking the performance of the MSCI EM ESG Enhanced Focus CTB Index, its Benchmark Index: 1. exclusion of issuers deemed to be involved in certain activities considered to have negative environmental and/or social outcomes; 2. exclusion of issuers deemed to have violated United Nations Global Compact principles;"
+      "quote": "The Fund is passively managed and seeks to promote the following environmental and social characteristics by tracking the performance of the MSCI EM ESG Enhanced Focus CTB Index, its Benchmark Index: 1. exclusion of issuers deemed to be involved in certain activities considered to have negative environmental and/or social outcomes; 2. exclusion of issuers deemed to have violated United Nations Global Compact principles; 3. exclusion of issuers deemed to be involved in very severe ESG related controversies or severe environmental controversies; 4. exposure to issuers with higher environmental, social and governance (ESG) scores;"
+    },
+    {
+      "region_id": 7,
+      "pages": "61",
+      "quote": "The investment objective of the Fund is to seek to provide investors with a total return, taking into account both capital and income returns, which reflects the return of the MSCI EM ESG Enhanced Focus CTB Index."
     }
   ],
   "_meta": {

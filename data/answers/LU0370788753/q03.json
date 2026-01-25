@@ -1,11 +1,11 @@
 {
   "answer": "yes",
-  "reasoning": "Le fonds dispose d'un cadre de référence pour ses objectifs de durabilité, car il cherche à obtenir un score ESG supérieur à celui de sa référence, en utilisant des notations ESG qui prennent en compte des caractéristiques environnementales et sociales spécifiques.",
+  "reasoning": "Les extraits indiquent que le fonds utilise des notations ESG (Fidelity et agences externes) pour déterminer les scores ESG, ce qui constitue un cadre de référence explicite (données/analyses externes et modèle de notation propriétaire) pour définir et mesurer les caractéristiques ESG promues.",
   "sources": [
     {
       "region_id": 1,
       "pages": "779",
-      "quote": "Le Compartiment promeut des caractéristiques environnementales et sociales en cherchant à ce que son portefeuille obtienne un score ESG supérieur à celui de sa référence."
+      "quote": "Les scores ESG de chaque titre sont établis en attribuant des valeurs numériques fixes aux notations ESG de Fidelity et aux notations ESG fournies par des agences externes."
     }
   ],
   "_meta": {

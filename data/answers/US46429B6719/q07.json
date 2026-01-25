@@ -1,18 +1,7 @@
 {
-  "answer": "no",
-  "reasoning": "The fund seeks to track the investment results of an index composed of Chinese equities, but there is no indication that it pursues any sustainability objectives or aligns with any of the specified sustainability goals.",
-  "sources": [
-    {
-      "region_id": 1,
-      "pages": "28-29",
-      "quote": "The iShares MSCI China ETF (the “Fund”) seeks to track the investment results of an index composed of Chinese equities that are available to international investors."
-    },
-    {
-      "region_id": 2,
-      "pages": "121-123",
-      "quote": "iShares MSCI China ETF seeks to track the investment results of an index composed of Chinese equities that are available to international investors."
-    }
-  ],
+  "answer": "insufficient",
+  "reasoning": "Les extraits décrivent uniquement un objectif financier de réplication d’indice («track the investment results of an index composed of Chinese equities») et ne mentionnent aucun objectif de durabilité (alignement ou contribution), ni de cadre de référence de durabilité (p.ex. taxonomie, SCS, ODD, scores ESG) ni d’indicateurs spécifiques permettant de mesurer/contrôler un tel objectif. Il est donc impossible de conclure selon les règles fournies.",
+  "sources": [],
   "_meta": {
     "isin": "US46429B6719",
     "fund_name": "ISHARES (US) MSCI CHINA ETF  USD",

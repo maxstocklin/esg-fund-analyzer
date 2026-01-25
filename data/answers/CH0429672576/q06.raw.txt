@@ -1,5 +1,5 @@
 {
   "answer": "insufficient",
-  "reasoning": "The provided descriptions do not contain specific information regarding the periodic publication of sustainability indicators or reports to investors, as required by Articles 21 and 29. There is no mention of annual reporting or the comparison of sustainability objectives with benchmarks.",
+  "reasoning": "Les extraits fournis décrivent l’objectif de placement et mentionnent la prise en compte d’une politique de durabilité («Nachhaltigkeitspolitik \"Sustainable\"»), ainsi que des éléments de stratégie (p.ex. Green/Sustainable Bonds). En revanche, ils ne mentionnent pas explicitement (i) la publication d’indicateurs/KPIs de durabilité aux investisseurs, ni (ii) une périodicité de publication (p.ex. «au moins une fois par année», «rapport de durabilité», «reporting régulier», «publication sur une page internet»).",
   "sources": []
 }

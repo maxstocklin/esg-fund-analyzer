@@ -1,5 +1,11 @@
 {
-  "answer": "insufficient",
-  "reasoning": "The provided descriptions do not clearly indicate whether the ELEVA European Selection Fund has a specific framework for its sustainability objectives. While there are mentions of sustainable investments and references to the EU Taxonomy, there is no explicit mention of a defined framework or criteria adopted for sustainability objectives.",
-  "sources": []
+  "answer": "yes",
+  "reasoning": "Les extraits mentionnent explicitement l’utilisation de la « EU Taxonomy », qui constitue un cadre de référence reconnu pour définir/évaluer des objectifs de durabilité (taxonomie publique).",
+  "sources": [
+    {
+      "region_id": 5,
+      "pages": "281-290",
+      "quote": "The **EU Taxonomy** is a classification system laid down in Regulation (EU) 2020/852, establishing a list of **environmentally** **sustainable economic** **activities**."
+    }
+  ]
 }

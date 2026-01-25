@@ -1,16 +1,21 @@
 {
-  "answer": "yes",
-  "reasoning": "The fund replicates a sustainable index, specifically the Bloomberg MSCI Global Liquid Corporates Sustainable Bond Index, and employs a Best-in-Class approach by requiring a minimum MSCI ESG Rating of BBB for included securities.",
+  "answer": "no",
+  "reasoning": "Les extraits montrent une approche basée sur un filtre ESG de l’indice (notation MSCI ESG minimale BBB) et des exclusions sectorielles/controverses, dans le cadre d’une gestion passive de réplication d’indice. Les extraits fournis ne démontrent pas explicitement (i) un objectif de durabilité d’alignement ou de contribution, (ii) l’application à au moins 70% de la fortune (hors liquidités et dérivés), ni (iii) un objectif défini via un cadre de référence et des indicateurs mesurables. Selon les règles AMAS, une approche limitée à exclusions et/ou intégration ESG ne permet pas de présenter le produit comme durable.",
   "sources": [
     {
       "region_id": 4,
       "pages": "263-267",
-      "quote": "As the investment objective is to replicate an index, the portfolio management of the fund is passive."
+      "quote": "In the current Index, securities must have a MSCI ESG Rating of BBB or higher. The Index excludes issuers involved in the following business lines/activities as per the standard Bloomberg MSCI SRI screen: Alcohol, Tobacco, Gambling, Adult Entertainment, Genetically Modified organisms (GMO), Nuclear Power, Civilian Firearms, Military Weapons."
     },
     {
       "region_id": 4,
       "pages": "263-267",
-      "quote": "In the current Index, securities must have a MSCI ESG Rating of BBB or higher."
+      "quote": "As the investment objective is to replicate an index, the portfolio management of the fund is passive. As a result, the approach taken in relation to the consideration of ESG criteria is the one taken by the Index"
+    },
+    {
+      "region_id": 5,
+      "pages": "561-563",
+      "quote": "This financial product is passively managed and tracks an index (“Index/Reference Benchmark”)."
     },
     {
       "region_id": 5,

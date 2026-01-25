@@ -1,16 +1,16 @@
 {
-  "answer": "yes",
-  "reasoning": "Le fonds Swisscanto (CH) Bond Fund Sustainable CHF est aligné avec des objectifs de durabilité, notamment en investissant dans des Green Bonds et des Sustainable Bonds, qui visent à réduire les impacts environnementaux et sociaux négatifs. De plus, le fonds est géré en tenant compte d'une politique de durabilité, ce qui indique un engagement envers des pratiques d'investissement durables.",
+  "answer": "insufficient",
+  "reasoning": "Les extraits indiquent seulement que le fonds tient compte d’une politique de durabilité («unter Berücksichtigung der ... Nachhaltigkeitspolitik 'Sustainable'») et décrivent en général que les Green/Sustainable Bonds peuvent contribuer à une «positive Veränderung». Cependant, ils ne précisent pas explicitement un objectif de durabilité poursuivi par le fonds (alignement ou contribution) avec un cadre de référence bien défini et des indicateurs spécifiques permettant de mesurer/contrôler cet objectif, ni le seuil de 70% de la fortune (hors liquidités et dérivés).",
   "sources": [
     {
       "region_id": 6,
       "pages": "89-91",
-      "quote": "Das Anlageziel dieses Teilvermögens besteht hauptsächlich darin, laufenden Ertrag mit langfristiger Erhaltung des Kapitals unter Berücksichtigung der für dieses Teilvermögen anwendbaren Nachhaltigkeitspolitik 'Sustainable' des Vermögensverwalters zu erzielen."
+      "quote": "Das Anlageziel dieses Teilvermögens besteht hauptsächlich darin, laufenden Ertrag mit langfristiger Erhaltung des Kapitals unter Berücksichtigung der für dieses Teilvermögen anwendbaren Nachhaltigkeitspolitik \"Sustainable\" des Vermögensverwalters zu erzielen."
     },
     {
       "region_id": 3,
       "pages": "33-34",
-      "quote": "Green Bonds dienen dabei der Kapitalbeschaffung für spezifische Aktivitäten zur Verringerung bzw. Verhinderung von negativen Auswirkungen auf die Umwelt."
+      "quote": "Anlagen in Green Bonds oder Sustainable Bonds leisten damit einen Beitrag zu einer positiven Veränderung in Bezug auf das jeweilige Ausschlusskriterium."
     }
   ],
   "_meta": {

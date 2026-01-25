@@ -1,16 +1,5 @@
 {
-  "answer": "yes",
-  "reasoning": "Le gestionnaire a fixé des indicateurs de durabilité en intégrant des critères environnementaux, sociaux et de gouvernance (ESG) dans le processus de sélection des investissements. La méthodologie inclut des approches telles que l'exclusion, Best-in-Class et le filtrage positif, et un suivi régulier est effectué.",
-  "sources": [
-    {
-      "region_id": 7,
-      "pages": "54",
-      "quote": "les critères environnementaux, sociaux et de gouvernance (ESG) sont intégrés dans le processus de sélection des investissements et de construction du portefeuille."
-    },
-    {
-      "region_id": 7,
-      "pages": "54",
-      "quote": "Les approches durables retenues sont celles de l’exclusion, Best-in-Class (MSCI ESG Rating de BB au moins) et du filtrage positif."
-    }
-  ]
+  "answer": "insufficient",
+  "reasoning": "Les extraits décrivent l’intégration de critères ESG (exclusion, Best-in-Class avec « MSCI ESG Rating de BB au moins », filtrage positif) et mentionnent « Un suivi régulier est effectué », mais ne précisent pas explicitement que des indicateurs/KPI de durabilité spécifiques ont été fixés pour mesurer et suivre/contrôler un objectif de durabilité, ni ne publient de KPI ou de méthodologie de calcul.",
+  "sources": []
 }

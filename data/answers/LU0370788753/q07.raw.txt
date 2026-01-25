@@ -1,11 +1,5 @@
 {
-  "answer": "yes",
-  "reasoning": "Le fonds promeut des caractéristiques environnementales et sociales en cherchant à obtenir un score ESG supérieur à celui de sa référence, ce qui indique un alignement avec l'amélioration des scores ESG.",
-  "sources": [
-    {
-      "region_id": 1,
-      "pages": "779",
-      "quote": "Le Compartiment promeut des caractéristiques environnementales et sociales en cherchant à ce que son portefeuille obtienne un score ESG supérieur à celui de sa référence."
-    }
-  ]
+  "answer": "insufficient",
+  "reasoning": "Les extraits indiquent que le compartiment «promeut des caractéristiques environnementales et sociales» et vise un «score ESG supérieur à celui de sa référence», avec une méthodologie de calcul des scores ESG. Toutefois, ils ne mentionnent pas explicitement un «objectif de durabilité» au sens d’un alignement ou d’une contribution à un ou plusieurs objectifs de durabilité spécifiés, ni un cadre de référence d’objectifs de durabilité et des indicateurs spécifiques rattachés à un tel objectif (au-delà d’un score ESG relatif à une référence).",
+  "sources": []
 }

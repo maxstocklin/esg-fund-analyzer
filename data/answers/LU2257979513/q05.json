@@ -1,6 +1,6 @@
 {
   "answer": "yes",
-  "reasoning": "Le gestionnaire a défini des indicateurs de durabilité, notamment la mesure de la contribution au changement climatique, la répartition des émetteurs selon la typologie GreenFin, et la part verte du portefeuille selon la Taxonomie de l'UE.",
+  "reasoning": "Les extraits indiquent explicitement des mesures/indicateurs utilisés pour mesurer l’impact/la contribution du compartiment (répartition GreenFin, part verte selon la Taxonomie, alignement +2°C). Cela correspond à des indicateurs spécifiques (KPI) de durabilité fixés pour mesurer et suivre l’objectif lié au « Changement Climatique ».",
   "sources": [
     {
       "region_id": 2,
@@ -10,12 +10,17 @@
     {
       "region_id": 2,
       "pages": "62",
-      "quote": "Mesure comparative de la répartition des émetteurs du portefeuille du Compartiment et de son indice de référence suivant la typologie « GreenFin »."
+      "quote": "Mesure comparative de la répartition des émetteurs du portefeuille du Compartiment et de son indice de référence suivant la typologie « GreenFin » (répartition du portefeuille du Fonds entre les émetteurs de types I, II, III)"
     },
     {
       "region_id": 2,
       "pages": "62",
-      "quote": "Mesure comparative de la « part verte » du Compartiment et de son Indice de Référence suivant la « Taxonomie »."
+      "quote": "Mesure comparative de la « part verte » du Compartiment et de son Indice de Référence suivant la « Taxonomie »"
+    },
+    {
+      "region_id": 2,
+      "pages": "62",
+      "quote": "Mesure d’alignement +2°C accord de Paris"
     }
   ],
   "_meta": {
